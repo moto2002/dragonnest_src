@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <NoWarn>CS8632</NoWarn>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AssemblyName>NewFramework.Version</AssemblyName>
+    <RootNamespace>NewFramework.Version</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Core (Singleton, InterfaceRegistry, HashUtil, GameDebug) -->
+    <ProjectReference Include="..\Core\Core.csproj" />
+    <!-- Pool (TimerMgr, Timer) -->
+    <Compile Include="..\Pool\*.cs" Exclude="*.csproj" />
+    <!-- Update (eUpdatePhase, GameUpdater) -->
+    <Compile Include="..\Update\*.cs" Exclude="*.csproj" />
+    <!-- Platform (IPlatform, HashUtil via Core) -->
+    <Compile Include="..\Platform\*.cs" Exclude="*.csproj" />
+    <!-- Version 自身 -->
+    <Compile Include="*.cs" Exclude="*.csproj" />
+  </ItemGroup>
+</Project>
