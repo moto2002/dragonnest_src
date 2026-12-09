@@ -1,0 +1,45 @@
+--
+--  HotfixHeroBattleDlg.lua.lua
+--  Created by Administrator on 2016/09/30 09:16:37
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+HeroBattleDlg={}
+local this = HeroBattleDlg
+
+function HeroBattleDlg.BeforeRefresh(go)
+	
+	if not IsNil(go) then
+		local str = "BeforeRefresh=>  "..go.name
+		print(str)
+	else
+		print("BeforeRefresh: There is nil lua script ")
+	end
+	
+	return false
+end
+
+
+function HeroBattleDlg.AfterRefresh(go)
+	
+	if not IsNil(go) then
+		local str = "AfterRefresh=>  "..go.name
+		print(str)
+		local RankBtn = go.transform:Find("Bg/Right/RankBtn").gameObject
+		RankBtn.transform.localPosition = Vector3(359, 201, 0)
+		Hotfix.SetClickCallback(RankBtn, this.OnRankClick)
+	else
+		print("AfterRefresh: There is nil lua script ")
+	end
+
+	return false
+end
+
+
+
+function HeroBattleDlg.OnRankClick( ... )
+	-- body
+	print("OnRankClick...")
+
+	LuaUIManager.Instance:Load("UI/GameSystem/HerobattleRankDlg")
+end

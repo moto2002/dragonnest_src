@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_sea_dragon_firstphase_fly</Name>
+  <ClipName>Animation/Monster_sea_dragon/Monster_sea_dragon_secondphase_fly</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_sea_dragon/Monster_sea_dragon_secondphase_fly_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_sea_dragon/Monster_sea_dragon_secondphase_fly_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>3.966667</Not_Move_End>
+    <CanCancelAt>3.966667</CanCancelAt>
+  </Logical>
+  <CoolDown>3.966667</CoolDown>
+  <Time>3.966667</Time>
+</XSkillData>

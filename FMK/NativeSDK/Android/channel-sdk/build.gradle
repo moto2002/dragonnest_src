@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'com.dragonnest.channel'
+    compileSdk 33
+    buildToolsVersion '34.0.0'
+
+    defaultConfig {
+        minSdk 21
+        targetSdk 33
+        consumerProguardFiles 'proguard-rules.pro'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+    // UnityPlayer.UnitySendMessage 依赖；指向 Unity 的 classes.jar
+    def unityJar = project.findProperty('unityClassesJar') ?: 'libs/unity-classes.jar'
+    compileOnly files(unityJar)
+}

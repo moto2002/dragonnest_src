@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_jasmin_weak_start</Name>
+  <ClipName>Animation/Monster_jasmin/Monster_jasmin_weak_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_jasmin/Monster_jasmin_weak_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_jasmin/Monster_jasmin_weak_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>1</End>
+      <Fx>Effects/FX_Particle/Roles/Lzg_Ty/Ty_pbt</Fx>
+      <ScaleX>0.4</ScaleX>
+      <ScaleZ>0.4</ScaleZ>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1</Not_Move_End>
+    <CanCancelAt>1</CanCancelAt>
+  </Logical>
+  <Time>1</Time>
+</XSkillData>

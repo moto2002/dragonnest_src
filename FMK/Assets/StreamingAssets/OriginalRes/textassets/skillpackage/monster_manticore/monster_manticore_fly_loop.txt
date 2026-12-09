@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_manticore_fly_loop</Name>
+  <ClipName>Animation/Monster_manticore/Monster_manticore_fly_loop</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_manticore/Monster_manticore_fly_loop_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_manticore/Monster_manticore_fly_loop_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_manticore/Monster_manticore_fly_loop_up</Curve_Up>
+      <StandOnAtEnd>false</StandOnAtEnd>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.16666675</Not_Move_End>
+    <CanCancelAt>2.16666675</CanCancelAt>
+  </Logical>
+  <CoolDown>3</CoolDown>
+  <Time>3</Time>
+</XSkillData>

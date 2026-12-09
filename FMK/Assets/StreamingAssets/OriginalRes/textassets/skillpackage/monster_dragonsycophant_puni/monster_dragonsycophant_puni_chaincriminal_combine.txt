@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_dragonsycophant_puni_chaincriminal_combine</Name>
+  <TypeToken>3</TypeToken>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_dragonsycophant_puni/Monster_dragonsycophant_puni_chaincriminal_combine</Clip>
+      <Channel>SkillCombine</Channel>
+    </XAudioData>
+  </Audio>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_dragonsycophant_puni_chaincriminal_nest</Name>
+      <End>2.50000024</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_dragonsycophant_puni_attack_nest</Name>
+      <At>0.333333373</At>
+      <End>2.4</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>4.567</Not_Move_End>
+    <CanCancelAt>4.567</CanCancelAt>
+  </Logical>
+  <Time>4.567</Time>
+  <Cast_Range_Upper>10</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

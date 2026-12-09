@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_troll_summon</Name>
+  <ClipName>Animation/Monster_troll/Monster_troll_summon</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_troll_black/Monster_troll_summon</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.66666675</Not_Move_End>
+    <CanCancelAt>2.66666675</CanCancelAt>
+  </Logical>
+  <CoolDown>3600</CoolDown>
+  <Time>2.66666675</Time>
+</XSkillData>

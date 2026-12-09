@@ -1,0 +1,31 @@
+start tutorial
+
+step 点击日常玩法
+scond nostackui
+scond inlevel 1
+scond MainUI
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel2/SysGridV1/SysAActivity 1 1 0 25
+internaldelay 0.2
+text 点击这里进入日常玩法 -200 0
+
+step 点击日常活动
+scond inlevel 1
+forceclick DailyActivityDlg Bg/Tabs/XSys_Activity/Bg 1
+internaldelay 0.2
+
+step 打开女神的试炼界面
+scond inlevel 1
+scond activityopen
+scroll Activity 529
+forceclick DailyActivityDlg Bg/ActivityHandler/Bg/ActivityPanel/Item529/JoinBtn 1
+internaldelay 0.2
+text 女神的试炼在这里 -200 0
+
+step 引导
+scond inlevel 1
+empty
+ailin [301b0a]组队随机副本，收集女神之泪，可以兑换珍稀龙玉呢[-] -200
+audio Audio/VO/guide/guide19
+internaldelay 0.3
+
+end tutorial

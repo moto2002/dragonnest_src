@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Scene_614_wujing>
+  <EntryTask F_heartrate="0.3" B_IsPlayerBuffed="0" B_IsEnemyBuffed="0" F_random="0" I_typeid="0" V_eventpos="0:0:0" I_monsternum="0" I_compres="0">
+    <Selector>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <Selector>
+          <Sequence>
+            <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="call" Shared_ResultName="compres" />
+            <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          </Sequence>
+          <Sequence>
+            <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="Dead" Shared_ResultName="compres" />
+            <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          </Sequence>
+        </Selector>
+        <Selector>
+          <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="153621" />
+          <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="153621" />
+          <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="153621" />
+          <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="153618" />
+        </Selector>
+        <RandomFloat Shared_MinName="" minValue="0" Shared_MaxName="" maxValue="6" inclusive="0" Shared_StoredResultName="random" />
+        <CallScript FuncName="numble" DelayTime="0" />
+        <Selector>
+          <Sequence>
+            <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="1" />
+            <Selector>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="0.33" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="109.65:8.05:101" Pos2="109.65:8.05:101" Pos3="109.65:8.05:101" Pos4="109.65:8.05:101" FinalPos="109.65:8.05:101" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="0.66" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="109.65:8.05:101" Pos2="109.65:8.05:101" Pos3="109.65:8.05:101" Pos4="109.65:8.05:101" FinalPos="109.65:8.05:101" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="1" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="109.65:8.05:101" Pos2="109.65:8.05:101" Pos3="109.65:8.05:101" Pos4="109.65:8.05:101" FinalPos="109.65:8.05:101" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+            </Selector>
+          </Sequence>
+          <Sequence>
+            <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="2" />
+            <Selector>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="1.33" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="103.13:8.05:92" Pos2="103.13:8.05:92" Pos3="103.13:8.05:92" Pos4="103.13:8.05:92" FinalPos="103.13:8.05:92" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="1.66" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="103.13:8.05:92" Pos2="103.13:8.05:92" Pos3="103.13:8.05:92" Pos4="103.13:8.05:92" FinalPos="103.13:8.05:92" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="2" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="103.13:8.05:92" Pos2="103.13:8.05:92" Pos3="103.13:8.05:92" Pos4="103.13:8.05:92" FinalPos="103.13:8.05:92" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+            </Selector>
+          </Sequence>
+          <Sequence>
+            <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="3" />
+            <Selector>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="2.33" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="103.49:8.05:83.82" Pos2="103.49:8.05:83.82" Pos3="103.49:8.05:83.82" Pos4="103.49:8.05:83.82" FinalPos="103.49:8.05:83.82" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="2.66" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="103.49:8.05:83.82" Pos2="103.49:8.05:83.82" Pos3="103.49:8.05:83.82" Pos4="103.49:8.05:83.82" FinalPos="103.49:8.05:83.82" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="3" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="103.49:8.05:83.82" Pos2="103.49:8.05:83.82" Pos3="103.49:8.05:83.82" Pos4="103.49:8.05:83.82" FinalPos="103.49:8.05:83.82" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+            </Selector>
+          </Sequence>
+          <Sequence>
+            <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="4" />
+            <Selector>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="3.33" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="111.3:8.05:84.5" Pos2="111.3:8.05:84.5" Pos3="111.3:8.05:84.5" Pos4="111.3:8.05:84.5" FinalPos="111.3:8.05:84.5" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="3.66" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="111.3:8.05:84.5" Pos2="111.3:8.05:84.5" Pos3="111.3:8.05:84.5" Pos4="111.3:8.05:84.5" FinalPos="111.3:8.05:84.5" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="4" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="111.3:8.05:84.5" Pos2="111.3:8.05:84.5" Pos3="111.3:8.05:84.5" Pos4="111.3:8.05:84.5" FinalPos="111.3:8.05:84.5" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+            </Selector>
+          </Sequence>
+          <Sequence>
+            <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="5" />
+            <Selector>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="4.33" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="109.5:8.05:93.3" Pos2="109.5:8.05:93.3" Pos3="109.5:8.05:93.3" Pos4="109.5:8.05:93.3" FinalPos="109.5:8.05:93.3" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="4.66" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="109.5:8.05:93.3" Pos2="109.5:8.05:93.3" Pos3="109.5:8.05:93.3" Pos4="109.5:8.05:93.3" FinalPos="109.5:8.05:93.3" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="5" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="109.5:8.05:93.3" Pos2="109.5:8.05:93.3" Pos3="109.5:8.05:93.3" Pos4="109.5:8.05:93.3" FinalPos="109.5:8.05:93.3" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+            </Selector>
+          </Sequence>
+          <Sequence>
+            <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="6" />
+            <Selector>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="5.33" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="116.9:8.05:92.7" Pos2="116.9:8.05:92.7" Pos3="116.9:8.05:92.7" Pos4="116.9:8.05:92.7" FinalPos="116.9:8.05:92.7" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="5.66" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="116.9:8.05:92.7" Pos2="116.9:8.05:92.7" Pos3="116.9:8.05:92.7" Pos4="116.9:8.05:92.7" FinalPos="116.9:8.05:92.7" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+              <Sequence>
+                <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="6" />
+                <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153621" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="0" DelayTime="16" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="116.9:8.05:92.7" Pos2="116.9:8.05:92.7" Pos3="116.9:8.05:92.7" Pos4="116.9:8.05:92.7" FinalPos="116.9:8.05:92.7" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+              </Sequence>
+            </Selector>
+          </Sequence>
+        </Selector>
+        <Sequence>
+          <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="Dead" Shared_ResultName="compres" />
+          <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          <CallScript FuncName="remove" DelayTime="0" />
+          <RandomFloat Shared_MinName="" minValue="0" Shared_MaxName="" maxValue="3" inclusive="0" Shared_StoredResultName="random" />
+          <Selector>
+            <Sequence>
+              <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="1" />
+              <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153622" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="10" DelayTime="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="0" Pos1="0:0:0" Pos2="0:0:0" Pos3="0:0:0" Pos4="0:0:0" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+            </Sequence>
+            <Sequence>
+              <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="2" />
+              <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153623" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="10" DelayTime="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="0" Pos1="0:0:0" Pos2="0:0:0" Pos3="0:0:0" Pos4="0:0:0" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+            </Sequence>
+            <Sequence>
+              <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="3" />
+              <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="153624" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="10" DelayTime="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="0" Pos1="0:0:0" Pos2="0:0:0" Pos3="0:0:0" Pos4="0:0:0" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+            </Sequence>
+          </Selector>
+          <CallScript FuncName="addbuff" DelayTime="16" />
+        </Sequence>
+      </Sequence>
+    </Selector>
+  </EntryTask>
+</Scene_614_wujing>

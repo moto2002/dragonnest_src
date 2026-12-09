@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_unstable_summon</Name>
+  <ClipName>Animation/Monster_unstable/Monster_unstable_summon</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/monster_unstable/Monster_unstable_summon</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.16666675</Not_Move_End>
+    <CanCancelAt>2.16666675</CanCancelAt>
+  </Logical>
+  <CoolDown>2.166667</CoolDown>
+  <Time>2.16666675</Time>
+  <Cast_Range_Upper>60</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

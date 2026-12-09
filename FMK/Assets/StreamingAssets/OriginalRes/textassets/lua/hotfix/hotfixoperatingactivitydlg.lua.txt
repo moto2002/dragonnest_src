@@ -1,0 +1,495 @@
+--
+--  HotfixOperatingActivityDlg.lua.lua
+--  Created by Administrator on 2016/09/30 09:16:37
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+require "HotfixCollectWordsDocument.lua"
+require "HotfixPartnerDayDocument.lua"
+require "HotfixPandoraDocument.lua"
+require "LuaOperatingActivityTable.lua"
+require "LuaCDKeyExchangeFrame.lua"
+require "LuaOldPlayerRewardFrame.lua"
+require "LuaOldPlayerDesignationFrame.lua"
+require "LuaIOSCommentFrame.lua"
+require "LuaPandoraFrame.lua"
+
+OperatingActivityDlg={}
+local this = OperatingActivityDlg
+
+local m_OperatingActivityTable
+local m_Go
+
+local m_CollectWordsText
+local m_CollectWordsFrame = nil
+local m_CollectWordsRedPoint = nil
+
+local m_PartnerDayText
+local m_PartnerDayFrame = nil
+local m_PartnerDayRedPoint = nil
+
+local m_CDKeyText
+local m_CDKeyFrame = nil
+
+local m_OldPlayerRewardText
+local m_OldPlayerRewardFrame = nil
+
+local m_OldPlayerDesignationText
+local m_OldPlayerDesignationFrame = nil
+
+local m_IOSCommentText
+local m_IOSCommentFrame = nil
+
+
+--潘多拉活动相关begin
+currPandoraTabSysID = 0
+local m_PandoraRabbitText
+local m_PandoraRabbitRedpoint
+--PandoraRabbitTabShow = false
+local m_PandoraSpriteText
+local m_PandoraSpriteRedpoint
+--PandoraSpriteTabShow = false
+local m_PandoraFrame = nil
+--潘多拉活动相关end
+
+function OperatingActivityDlg.BeforeRefresh(go)
+	if not IsNil(go) then
+		local str = "BeforeRefresh=>  "..go.name
+		print(str)
+
+		m_Go = go
+
+		if IsNil(operatingActivityTable) then
+			m_OperatingActivityTable = ReadOperatingActivityTable("Table/OperatingActivity")
+			for i = 1, #m_OperatingActivityTable, 1 do
+				print(m_OperatingActivityTable[i].SysID.." "..m_OperatingActivityTable[i].TabName)--.." "..m_OperatingActivityTable[i].TabIcon)
+				if tonumber(m_OperatingActivityTable[i].SysID) == SYS_COLLECTWORDS then
+					m_CollectWordsText = m_OperatingActivityTable[i].TabName
+				end
+				if tonumber(m_OperatingActivityTable[i].SysID) == SYS_PARTNERDAY then
+					print("BeforeRefresh SYS_PARTNERDAY")
+					m_PartnerDayText = m_OperatingActivityTable[i].TabName
+				end
+				if tonumber(m_OperatingActivityTable[i].SysID) == SYS_CDKey then
+					m_CDKeyText = m_OperatingActivityTable[i].TabName
+				end
+				if tonumber(m_OperatingActivityTable[i].SysID) == SYS_OldPlayerReward then
+					m_OldPlayerRewardText = m_OperatingActivityTable[i].TabName
+				end
+				if tonumber(m_OperatingActivityTable[i].SysID) == SYS_OldPlayerDesignation then
+					m_OldPlayerDesignationText = m_OperatingActivityTable[i].TabName
+				end
+				if tonumber(m_OperatingActivityTable[i].SysID) == SYS_IOSComment then
+					m_IOSCommentText = m_OperatingActivityTable[i].TabName
+				end
+				if tonumber(m_OperatingActivityTable[i].SysID) == XSys_PandoraRabbit then
+					m_PandoraRabbitText = m_OperatingActivityTable[i].TabName
+				end
+				if tonumber(m_OperatingActivityTable[i].SysID) == XSys_PandoraSprite then
+					m_PandoraSpriteText = m_OperatingActivityTable[i].TabName
+				end
+			end
+			print(SYS_OldPlayerDesignation)
+			print(m_CollectWordsText)
+			print(m_PartnerDayText)
+			print(m_CDKeyText)
+			print(m_OldPlayerRewardText)
+			print(m_OldPlayerDesignationText)
+			print(m_IOSCommentText)
+		end
+
+		HotfixCollectWordsDocument.SetOperatingActivityDlg(this)
+
+		HotfixPartnerDayDocument.SetOperatingActivityDlg(this)
+
+		HotfixPandoraDocument.SetOperatingActivityDlg(this)
+	else
+		print("BeforeRefresh: There is nil lua script ")
+	end
+	return false
+end
+
+
+function OperatingActivityDlg.AfterRefresh(go)
+	if not IsNil(go) then
+		local str = "AfterRefresh=>  "..go.name
+		print(str)
+
+		m_CollectWordsRedPoint = nil
+		m_PartnerDayRedPoint = nil
+
+		for i=0,20 do
+			local tabTrans = go.transform:Find("Bg/Left/padTabs/Grid/item"..i.."/Bg")
+			if IsNil(tabTrans) then
+				break
+			end
+
+			local tabText = tabTrans:Find("TextLabel"):GetComponent("UILabel")
+			if tabText.text == m_CollectWordsText then
+				Hotfix.SetClickCallback(tabTrans.gameObject,this.OnCollectWordsClick)
+				m_CollectWordsRedPoint = tabTrans:Find("RedPoint").gameObject
+			elseif tabText.text == m_PartnerDayText then
+				Hotfix.SetClickCallback(tabTrans.gameObject,this.OnPartnerDayClick)
+				m_PartnerDayRedPoint = tabTrans:Find("RedPoint").gameObject
+			elseif tabText.text == m_CDKeyText then
+				Hotfix.SetClickCallback(tabTrans.gameObject,this.OnCDKeyClick)
+			elseif tabText.text == m_OldPlayerRewardText then
+				Hotfix.SetClickCallback(tabTrans.gameObject, this.OnOldPlayerRewardClick)
+			elseif tabText.text == m_OldPlayerDesignationText then
+				Hotfix.SetClickCallback(tabTrans.gameObject, this.OnOldPlayerDesignationClick)
+			elseif tabText.text == m_IOSCommentText then
+				Hotfix.SetClickCallback(tabTrans.gameObject, this.OnIOSCommentClick)
+			elseif tabText.text == m_PandoraRabbitText then
+				m_PandoraRabbitRedpoint = tabTrans:Find("RedPoint")
+				Hotfix.SetClickCallback(tabTrans.gameObject, this.OnPandoraRabbitClick)
+				local isShow = Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "IsActivityTabShow", m_PandoraRabbitText)
+				--PandoraRabbitTabShow = isShow
+				local tab = go.transform:Find("Bg/Left/padTabs/Grid/item"..i)
+				tab.gameObject:SetActive(isShow)	
+				local grid = go.transform:Find("Bg/Left/padTabs/Grid"):GetComponent("UIGrid")	
+				grid:Reposition()
+			elseif tabText.text == m_PandoraSpriteText then
+				m_PandoraSpriteRedpoint = tabTrans:Find("RedPoint")				
+				Hotfix.SetClickCallback(tabTrans.gameObject, this.OnPandoraSpriteClick)
+				local isShow = Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "IsActivityTabShow", m_PandoraSpriteText)
+				--PandoraSpriteTabShow = isShow
+				local tab = go.transform:Find("Bg/Left/padTabs/Grid/item"..i)
+				tab.gameObject:SetActive(isShow)
+				local grid = go.transform:Find("Bg/Left/padTabs/Grid"):GetComponent("UIGrid")	
+				grid:Reposition()	
+			else
+				Hotfix.SetClickCallback(tabTrans.gameObject,this.OnTabClick)
+			end
+		end
+		
+		if not IsNil(m_CollectWordsFrame) then
+			m_CollectWordsFrame:SetActive(false)
+		end
+
+		if not IsNil(m_PartnerDayFrame) then
+			m_PartnerDayFrame:SetActive(false)
+		end
+		
+		if not IsNil(m_CDKeyFrame) then
+			m_CDKeyFrame:SetActive(false)
+		end
+
+		if not IsNil(m_OldPlayerRewardFrame) then
+			m_OldPlayerRewardFrame:SetActive(false)
+		end
+		
+		if not IsNil(m_OldPlayerDesignationFrame) then
+			m_OldPlayerDesignationFrame:SetActive(false)
+		end
+		
+		if not IsNil(m_IOSCommentFrame) then
+			m_IOSCommentFrame:SetActive(false)
+		end
+
+		if not IsNil(m_PandoraFrame) then
+			m_PandoraFrame:SetActive(false)
+		end
+
+		this.RefreshRedPoint()
+		--if IsNil(m_goRename) then
+		--	local goVip = go.transform:Find("Bg/UserInfoPanel/BottomButtons/SwitchAccount").gameObject
+		--	local tranUser = go.transform:Find("Bg/UserInfoPanel")
+		--	if not IsNil(goVip) then 
+		--		m_goRename = GameObject.Instantiate(goVip)
+		--		m_goRename.name = "RenameBtn"
+		--		m_goRename.transform.parent = tranUser
+		--		m_goRename.transform.localPosition = Vector3(180,230,0)
+		--		m_goRename.transform.localScale = Vector3.one
+		--		Hotfix.SetClickCallback(m_goRename,this.OnRenameClick)
+
+		--		local  lbl = m_goRename.transform:Find("Label"):GetComponent("UILabel")
+		--		lbl.text = "改 名"
+		--	else 
+		--		print("goVip is Nil")
+		--	end
+		--end
+
+		--if IsNil(m_goName) then
+		--	m_goName = go.transform:Find("Bg/UserInfoPanel/BaseInfo/Username").gameObject
+		--end
+	else
+		print("AfterRefresh: There is nil lua script ")
+	end
+
+	return false
+end
+
+function OperatingActivityDlg.Hide(go)
+	LuaUIManager.Instance:Hide("UI/OperatingActivity/CollectWordsFrame")
+	LuaUIManager.Instance:Hide("UI/OperatingActivity/CDKeyExchangeFrame")
+	LuaUIManager.Instance:Hide("UI/OperatingActivity/OldPlayerRewardFrame")
+	LuaUIManager.Instance:Hide("UI/OperatingActivity/OldPlayerDesignationFrame")
+	LuaUIManager.Instance:Hide("UI/OperatingActivity/IOSCommentFrame")
+	LuaUIManager.Instance:Hide("UI/OperatingActivity/PartnerDayFrame")
+	LuaUIManager.Instance:Hide("UI/OperatingActivity/PandoraFrame")
+
+	m_OldPlayerRewardFrame = nil
+	m_IOSCommentFrame = nil
+	m_CDKeyFrame = nil
+	m_OldPlayerDesignationFrame = nil
+	m_CollectWordsFrame = nil
+	m_PandoraFrame = nil
+	m_PartnerDayFrame = nil
+	return true
+end
+
+function OperatingActivityDlg.OnCollectWordsClick( ... )
+	-- body
+	print("OnCollectWordsClick...")
+
+	if IsNil(m_CollectWordsFrame) then
+		--print("Load CollectWordsFrame")
+		LuaUIManager.Instance:Load("UI/OperatingActivity/CollectWordsFrame")
+		m_CollectWordsFrame = GameObject.Find("CollectWordsFrame")
+		--m_CollectWordsFrame.name = "CollectWordsFrame"
+		m_CollectWordsFrame.transform.parent = m_Go.transform:Find("Bg/Right")
+		m_CollectWordsFrame.transform.localPosition = Vector3.zero
+		m_CollectWordsFrame.transform.localScale = Vector3.one
+	else
+		m_CollectWordsFrame:SetActive(true)
+	end
+
+	local childCount = m_CollectWordsFrame.transform.parent.childCount
+	for i=0,childCount-1 do
+		local child = m_CollectWordsFrame.transform.parent:GetChild(i)
+		child.gameObject:SetActive(child.gameObject == m_CollectWordsFrame)
+	end
+end
+
+function OperatingActivityDlg.OnPartnerDayClick( ... )
+	-- body
+	print("OnPartnerDayClick...")
+
+	if IsNil(m_PartnerDayFrame) then
+		--print("Load PartnerDayFrame")
+		LuaUIManager.Instance:Load("UI/OperatingActivity/PartnerDayFrame")
+		m_PartnerDayFrame = GameObject.Find("PartnerDayFrame")
+		--m_PartnerDayFrame.name = "PartnerDayFrame"
+		m_PartnerDayFrame.transform.parent = m_Go.transform:Find("Bg/Right")
+		m_PartnerDayFrame.transform.localPosition = Vector3.zero
+		m_PartnerDayFrame.transform.localScale = Vector3.one
+	else
+		m_PartnerDayFrame:SetActive(true)
+	end
+
+	local childCount = m_PartnerDayFrame.transform.parent.childCount
+	for i=0,childCount-1 do
+		local child = m_PartnerDayFrame.transform.parent:GetChild(i)
+		child.gameObject:SetActive(child.gameObject == m_PartnerDayFrame)
+	end
+end
+
+function OperatingActivityDlg.OnCDKeyClick( ... )
+	-- body
+	print("OnCDKeyClick...")
+
+	if IsNil(m_CDKeyFrame) then
+		LuaUIManager.Instance:Load("UI/OperatingActivity/CDKeyExchangeFrame")
+		m_CDKeyFrame = GameObject.Find("CDKeyExchangeFrame")
+		m_CDKeyFrame.transform.parent = m_Go.transform:Find("Bg/Right")
+		m_CDKeyFrame.transform.localPosition = Vector3.zero
+		m_CDKeyFrame.transform.localScale = Vector3.one
+	else
+		m_CDKeyFrame:SetActive(true)
+	end
+
+	local childCount = m_CDKeyFrame.transform.parent.childCount
+	for i=0,childCount-1 do
+		local child = m_CDKeyFrame.transform.parent:GetChild(i)
+		child.gameObject:SetActive(child.gameObject == m_CDKeyFrame)
+	end
+end
+
+function OperatingActivityDlg.OnOldPlayerRewardClick( ... )
+	-- body
+	print("OnOldPlayerRewardClick...")
+
+	if IsNil(m_OldPlayerRewardFrame) then
+		LuaUIManager.Instance:Load("UI/OperatingActivity/OldPlayerRewardFrame")
+		m_OldPlayerRewardFrame = GameObject.Find("OldPlayerRewardFrame")
+		m_OldPlayerRewardFrame.transform.parent = m_Go.transform:Find("Bg/Right")
+		m_OldPlayerRewardFrame.transform.localPosition = Vector3.zero
+		m_OldPlayerRewardFrame.transform.localScale = Vector3.one
+	else
+		m_OldPlayerRewardFrame:SetActive(true)
+	end
+
+	local childCount = m_OldPlayerRewardFrame.transform.parent.childCount
+	for i=0,childCount-1 do
+		local child = m_OldPlayerRewardFrame.transform.parent:GetChild(i)
+		child.gameObject:SetActive(child.gameObject == m_OldPlayerRewardFrame)
+	end
+end
+
+function OperatingActivityDlg.OnOldPlayerDesignationClick( ... )
+	-- body
+	print("OnOldPlayerDesignationClick...")
+
+	if IsNil(m_OldPlayerDesignationFrame) then
+		LuaUIManager.Instance:Load("UI/OperatingActivity/OldPlayerDesignationFrame")
+		m_OldPlayerDesignationFrame = GameObject.Find("OldPlayerDesignationFrame")
+		m_OldPlayerDesignationFrame.transform.parent = m_Go.transform:Find("Bg/Right")
+		m_OldPlayerDesignationFrame.transform.localPosition = Vector3.zero
+		m_OldPlayerDesignationFrame.transform.localScale = Vector3.one
+	else
+		m_OldPlayerDesignationFrame:SetActive(true)
+	end
+
+	local childCount = m_OldPlayerDesignationFrame.transform.parent.childCount
+	for i=0,childCount-1 do
+		local child = m_OldPlayerDesignationFrame.transform.parent:GetChild(i)
+		child.gameObject:SetActive(child.gameObject == m_OldPlayerDesignationFrame)
+	end
+end
+
+function OperatingActivityDlg.OnIOSCommentClick( ... )
+	-- body
+	print("OnIOSCommentClick...")
+
+	if IsNil(m_IOSCommentFrame) then
+		LuaUIManager.Instance:Load("UI/OperatingActivity/IOSCommentFrame")
+		m_IOSCommentFrame = GameObject.Find("IOSCommentFrame")
+		m_IOSCommentFrame.transform.parent = m_Go.transform:Find("Bg/Right")
+		m_IOSCommentFrame.transform.localPosition = Vector3.zero
+		m_IOSCommentFrame.transform.localScale = Vector3.one
+	else
+		m_IOSCommentFrame:SetActive(true)
+	end
+
+	local childCount = m_IOSCommentFrame.transform.parent.childCount
+	for i=0,childCount-1 do
+		local child = m_IOSCommentFrame.transform.parent:GetChild(i)
+		child.gameObject:SetActive(child.gameObject == m_IOSCommentFrame)
+	end
+end
+
+
+function OperatingActivityDlg.OnValentineDayClick( ... )
+end
+
+--潘多拉活动
+function OperatingActivityDlg.OnPandoraRabbitClick( ... )
+	print("OnPandoraRabbitClick...")	
+
+	local childCount = m_Go.transform:Find("Bg/Right").childCount
+	for i=0,childCount-1 do
+		local child = m_Go.transform:Find("Bg/Right"):GetChild(i)
+		child.gameObject:SetActive(child.gameObject == m_PandoraFrame)
+	end
+
+	if not IsNil(m_PandoraFrame) and m_PandoraFrame.activeSelf == true then 
+		LuaPandoraFrame:OnHide()
+	end
+
+	currPandoraTabSysID = XSys_PandoraRabbit
+
+	if IsNil(m_PandoraFrame) then
+		LuaUIManager.Instance:Load("UI/OperatingActivity/PandoraFrame")
+		m_PandoraFrame = GameObject.Find("PandoraFrame")
+		m_PandoraFrame.transform.parent = m_Go.transform:Find("Bg/Right")
+		m_PandoraFrame.transform.localPosition = Vector3.zero
+		m_PandoraFrame.transform.localScale = Vector3.one
+	else
+		m_PandoraFrame:SetActive(true)
+		LuaPandoraFrame:OnShow()
+	end
+
+	--if not IsNil(m_PandoraRabbitRedpoint) then  
+		--m_PandoraRabbitRedpoint.gameObject:SetActive(false) 
+	--end
+end
+
+--潘多拉活动
+function OperatingActivityDlg.OnPandoraSpriteClick( ... )
+	print("OnPandoraSpriteClick...")	
+
+	local childCount = m_Go.transform:Find("Bg/Right").childCount
+	for i=0,childCount-1 do
+		local child = m_Go.transform:Find("Bg/Right"):GetChild(i)
+		child.gameObject:SetActive(child.gameObject == m_PandoraFrame)
+	end
+
+	if not IsNil(m_PandoraFrame) and m_PandoraFrame.activeSelf == true then 
+		LuaPandoraFrame:OnHide()
+	end
+
+	currPandoraTabSysID = XSys_PandoraSprite
+
+	if IsNil(m_PandoraFrame) then
+		LuaUIManager.Instance:Load("UI/OperatingActivity/PandoraFrame")
+		m_PandoraFrame = GameObject.Find("PandoraFrame")
+		m_PandoraFrame.transform.parent = m_Go.transform:Find("Bg/Right")
+		m_PandoraFrame.transform.localPosition = Vector3.zero
+		m_PandoraFrame.transform.localScale = Vector3.one
+	else 
+		m_PandoraFrame:SetActive(true)
+		LuaPandoraFrame:OnShow()
+	end
+
+	--if not IsNil(m_PandoraSpriteRedpoint) then  
+		--m_PandoraSpriteRedpoint.gameObject:SetActive(false) 
+	--end
+end
+
+--潘多拉活动的红点是潘多拉消息控制的
+function OperatingActivityDlg.HidePandoraRabbitRedpoint( ... )
+	if not IsNil(m_PandoraRabbitRedpoint) then  
+		m_PandoraRabbitRedpoint.gameObject:SetActive(false) 
+	end
+end
+
+--潘多拉活动的红点是潘多拉消息控制的
+function OperatingActivityDlg.HidePandoraSpriteRedpoint( ... )
+	if not IsNil(m_PandoraSpriteRedpoint) then  
+		m_PandoraSpriteRedpoint.gameObject:SetActive(false) 
+	end
+end
+
+
+function OperatingActivityDlg.OnTabClick( ... )
+	-- body
+	print("OnTabClick...")
+
+	if not IsNil(m_CollectWordsFrame) then
+		m_CollectWordsFrame:SetActive(false)
+	end
+
+	if not IsNil(m_PartnerDayFrame) then
+		m_PartnerDayFrame:SetActive(false)
+	end
+	
+	if not IsNil(m_CDKeyFrame) then
+		m_CDKeyFrame:SetActive(false)
+	end
+
+	if not IsNil(m_OldPlayerRewardFrame) then
+		m_OldPlayerRewardFrame:SetActive(false)
+	end
+	
+	if not IsNil(m_OldPlayerDesignationFrame) then
+		m_OldPlayerDesignationFrame:SetActive(false)
+	end
+	
+	if not IsNil(m_IOSCommentFrame) then
+		m_IOSCommentFrame:SetActive(false)
+	end
+
+	if not IsNil(m_PandoraFrame) then
+		m_PandoraFrame:SetActive(false)
+	end
+	--LuaUIManager.Instance:Load("UI/GameSystem/ReNameDlg")
+end
+
+function OperatingActivityDlg.RefreshRedPoint()
+	if not IsNil(m_CollectWordsRedPoint) then
+		m_CollectWordsRedPoint:SetActive(Hotfix.GetSysRedPointState(SYS_COLLECTWORDS))
+	end
+
+	if not IsNil(m_PartnerDayRedPoint) then
+		m_PartnerDayRedPoint:SetActive(Hotfix.GetSysRedPointState(SYS_PARTNERDAY))
+	end
+end

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_jasmin_poisonpool_end</Name>
+  <ClipName>Animation/Monster_jasmin/Monster_jasmin_poisonpool_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_jasmin/Monster_jasmin_poisonpool_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_jasmin/Monster_jasmin_poisonpool_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.5</Not_Move_End>
+    <CanCancelAt>2.5</CanCancelAt>
+  </Logical>
+  <Time>2.50000024</Time>
+</XSkillData>

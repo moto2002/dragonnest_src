@@ -1,0 +1,242 @@
+--
+--  LuaHerobattleRankDlgDlg.lua
+--  Created by alexpeng on 2016/10/01 08:47:32
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+require "XHerobattleRank_pb.lua"
+
+XHeroRankData = XDatabase:new()
+function XHeroRankData:Constructor()
+	XDatabase.Constructor(self)
+	self.roleID = "0"
+	self.name = "..."
+	self.rank = 0
+	self.winTotal = 0
+	self.fightTotal = 0
+end
+
+function XHeroRankData:Recycle()
+	XDataPool:Recycle(XHeroRankData, self)
+end
+
+
+LuaHerobattleRankDlg={}
+local this = LuaHerobattleRankDlg
+
+local m_bIsVisible = false
+
+local m_Go
+local m_closeBtn
+local m_uiWrapContent
+local m_uiScrollView
+local m_rankPool
+local m_Bg
+local timetoken = 0
+
+local m_OutOfRank
+local m_MyRank
+
+local m_DataList = {}
+
+--called by MonoBehaviour.Awake
+function LuaHerobattleRankDlg.Awake(go)
+	m_Go = go
+	m_rankPool = Hotfix.SetupPool(
+			m_Go.transform:Find("Bg/Panel/QualifyList").gameObject, 
+			m_Go.transform:Find("Bg/Panel/QualifyList/Tpl").gameObject,
+			10)
+
+	m_uiScrollView = m_Go.transform:Find("Bg/Panel"):GetComponent("UIScrollView")
+	m_uiWrapContent = m_Go.transform:Find("Bg/Panel/QualifyList").gameObject
+	m_closeBtn = go.transform:Find("Bg/Close").gameObject
+	m_Bg = go.transform:Find("Bg").gameObject
+	
+	m_OutOfRank = go.transform:Find("Bg/MyRankFrame/QualifyList/OutOfRange").gameObject
+	m_MyRank = go.transform:Find("Bg/MyRankFrame/QualifyList/Tpl").gameObject
+	m_MyRank:SetActive(false)
+	
+	Hotfix.InitWrapContent(m_uiWrapContent, this.WrapContentItemUpdated)
+end
+
+function LuaHerobattleRankDlg.Start()
+	Hotfix.SetClickCallback(m_closeBtn, this.Close)
+end
+
+
+function LuaHerobattleRankDlg.OnEnable()
+	m_bIsVisible = true
+	print("LuaHerobattleRankDlg.OnEnable")
+end
+
+
+function LuaHerobattleRankDlg.OnDisable()
+	m_bIsVisible = false
+	print("LuaHerobattleRankDlg.OnDisable")
+end
+
+
+function LuaHerobattleRankDlg.OnDestroy()
+	Hotfix.RemoveTimer(timetoken)
+end
+
+
+function LuaHerobattleRankDlg.OnShow()
+	print("LuaReNameDlg.OnShow")
+	this.QueryData()
+	--this.RequestInfo()
+end
+
+--网络回来刷新
+function LuaHerobattleRankDlg.Refresh( ... )
+end
+
+--关闭界面的入口
+function LuaHerobattleRankDlg.Close( ... )
+	LuaUIManager.Instance:Destroy("UI/GameSystem/HerobattleRankDlg")
+end
+
+function LuaHerobattleRankDlg.QueryData(go)
+	
+	local msg = XHerobattleRank_pb.QueryRankListNewArg()
+	msg.rankType = 24
+
+	--print("send request msg: "..msg.taskid)
+
+	local pb_data = msg:SerializeToString()
+	TestProtol.data = pb_data
+	if TestProtol.data ~= nil then
+		Hotfix.SendLuaRPC(53654, TestProtol.data, this.RefreshData, this.OnErr)
+	else
+		print("test proto data is nil")
+	end
+
+end
+
+function LuaHerobattleRankDlg.RefreshData(data,length)
+	local  res = XHerobattleRank_pb.QueryRankListNewRes()
+	if res ~= nil then
+		res:ParseFromString(data,length)
+		print("errorcode is: "..tostring(res.errorcode))
+		if res.errorcode ~= 0 then
+			-- exclude INVALID_REQUEST
+			if res.errorcode ~= ERR_INVALID_REQUEST then
+				Hotfix.LuaShowSystemTipErrCode(res.errorcode)
+			end
+		else
+			print("get data cout from server is "..#res.rankList.RankData)
+			for i=#m_DataList,1,-1 do
+				m_DataList[i]:Recycle()
+				m_DataList[i] = nil
+			end
+			
+			for i=1,#res.rankList.RankData,1 do
+				local info = XDataPool:GetData(XHeroRankData)
+				info.roleID = res.rankList.RankData[i].strRoleid
+				info.name = res.rankList.RankData[i].RoleName
+				info.rank = i
+				info.winTotal = res.rankList.RankData[i].heroinfo.winNum
+				info.fightTotal = res.rankList.RankData[i].heroinfo.totalNum
+				m_DataList[#m_DataList + 1] = info
+			end
+			
+			local myInfo = XDataPool:GetData(XHeroRankData)
+				myInfo.roleID = "0"
+				myInfo.name = res.roleRankData.RoleName
+				myInfo.rank = res.roleRankData.Rank
+				myInfo.winTotal = Hotfix.GetDocumentMember("HeroBattleDocument", "BattleWin", true, true)
+				myInfo.fightTotal = Hotfix.GetDocumentMember("HeroBattleDocument", "BattleTotal", true, true)
+			
+			if m_bIsVisible == true then
+				m_MyRank:SetActive(true)
+				m_uiScrollView:ResetPosition()
+				this.SetTpl(myInfo, m_MyRank)
+				Hotfix.SetWrapContentCount(m_uiWrapContent, #m_DataList, false)
+			end
+		end
+	else
+		print("change name reply msg is nil")
+	end
+end
+
+function LuaHerobattleRankDlg.OnErr( ... )
+ 	print("LuaHerobattleRankDlg OnErr!")
+end
+
+	
+
+function LuaHerobattleRankDlg.WrapContentItemUpdated(t, index)
+	
+	local data = m_DataList[index + 1]
+	this.SetTpl(data, t)
+end
+
+function LuaHerobattleRankDlg.SetTpl(data, go)
+	
+	local rankLabel = go.transform:Find("Rank"):GetComponent("UILabel")
+	local rankImage = go.transform:Find("RankImage"):GetComponent("UISprite")
+	local nameLabel = go.transform:Find("Name"):GetComponent("UILabel")
+	local winLabel = go.transform:Find("Value1"):GetComponent("UILabel")
+	local totalLabel = go.transform:Find("Value2"):GetComponent("UILabel")
+	
+	if data.rank < 4 then
+		rankImage.gameObject:SetActive(true)
+		rankLabel.gameObject:SetActive(false)
+		rankImage.spriteName = "N"..data.rank
+	else
+		rankImage.gameObject:SetActive(false)
+		rankLabel.gameObject:SetActive(true)
+		rankLabel.text = data.rank
+	end
+	
+	if data.roleID == "0" then
+		if data.rank == 4294967295 then
+			print(data.rank)
+			rankImage.gameObject:SetActive(false)
+			rankLabel.gameObject:SetActive(false)
+			m_OutOfRank:SetActive(true)
+		else
+			m_OutOfRank:SetActive(false)
+		end
+	else
+		nameLabel.sid = data.roleID
+		print("role ID = "..data.roleID)
+		Hotfix.SetClickCallback(nameLabel.gameObject, this.OnPlayerInfoClick)
+	end
+	
+	nameLabel.text = data.name
+	local rate
+	if data.fightTotal == 0 then
+		rate = 0
+	else
+		rate = math.floor(data.winTotal * 100 / data.fightTotal)
+	end 
+	winLabel.text = rate.."%"
+	totalLabel.text = data.fightTotal
+end
+
+function  LuaHerobattleRankDlg.OnPlayerInfoClick(go)
+	
+	Hotfix.RemoveTimer(timetoken)
+	timetoken = Hotfix.LuaLoop(1000, 1, this.SetBgPosition)
+	
+	local nameLabel = go:GetComponent("UILabel")
+	print("OnPlayerInfoClick.."..nameLabel.uid)
+	--Hotfix.CallDocumentStaticMethod("XCharacterCommonMenuDocument", true, "ReqCharacterMenuInfo", nameLabel.sid)
+	local xlulong = Hotfix.GetLuaLong(nameLabel.sid)
+	Hotfix.CallDocumentStaticMethod("XCharacterCommonMenuDocument", true, "ReqCharacterMenuInfo", xlulong)
+end
+
+function  LuaHerobattleRankDlg.SetBgPosition()
+	if m_Bg.transform.localPosition.z < 500 then
+		m_Bg.transform.localPosition = Vector3(m_Bg.transform.localPosition.x, m_Bg.transform.localPosition.y, m_Bg.transform.localPosition.z + 800)
+	end
+end
+
+
+
+
+
+
+
+

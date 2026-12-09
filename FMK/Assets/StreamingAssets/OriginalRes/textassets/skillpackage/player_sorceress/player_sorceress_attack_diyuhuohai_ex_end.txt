@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_sorceress_attack_diyuhuohai_ex_end</Name>
+  <ClipName>Animation/Player_sorceress/Player_sorceress_attack_inferno_end_ex</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Result>
+    <XResultData>
+      <At>0.13333334</At>
+      <Range>3.5</Range>
+      <Scope>360</Scope>
+      <Offset_Z>3.5</Offset_Z>
+      <Affect_Direction>ChargeDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_sorceress/Player_sorceress_attack_inferno_end_ex_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_sorceress/Player_sorceress_attack_inferno_end_ex_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.1333</Time_Present_Straight>
+      <Time_Hard_Straight>0.5</Time_Hard_Straight>
+      <Offset>0.2</Offset>
+      <State>Hit_Back</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/NPC/xiaobing/Jz_putong</Fx>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>0.6666667</Time>
+</XSkillData>

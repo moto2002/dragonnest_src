@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<GreatAdventure_seek1>
+  <EntryTask F_heartrate="1" B_IsPlayerBuffed="0" B_IsEnemyBuffed="0" I_compres="0" I_typeid="0" V_eventpos="0:0:0">
+    <Selector>
+      <Sequence>
+        <BoolComparison Shared_Bool1Name="IsPlayerBuffed" bool1Value="0" Shared_Bool2Name="" bool2Value="0" />
+        <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="0" MsgStr="trap" Shared_PosName="" Shared_PosmValue="0:0:0" DelayTime="0" />
+        <SetBool Shared_ValueName="" value="1" Shared_StoredResultName="IsPlayerBuffed" />
+      </Sequence>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventstr" Shared_TypeIdName="" Shared_TypeIdmValue="0" Shared_PosName="" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventstr" Shared_SecondStringName="" secondString="trap" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <Sequence>
+          <RandomEntityPos TemplateId="45007" Radius="35" CenterPos="150.5:0:161.6" FinalPos="163.5:0:148.18" />
+          <RandomEntityPos TemplateId="45037" Radius="35" CenterPos="150.5:0:161.6" FinalPos="163.5:0:148.18" />
+          <RandomEntityPos TemplateId="45038" Radius="35" CenterPos="150.5:0:161.6" FinalPos="163.5:0:148.18" />
+        </Sequence>
+        <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="0" MsgStr="trap" Shared_PosName="" Shared_PosmValue="0:0:0" DelayTime="20" />
+      </Sequence>
+    </Selector>
+  </EntryTask>
+</GreatAdventure_seek1>

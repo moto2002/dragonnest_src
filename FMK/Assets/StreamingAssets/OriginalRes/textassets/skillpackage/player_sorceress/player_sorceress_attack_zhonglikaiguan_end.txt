@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_sorceress_attack_zhonglikaiguan_end</Name>
+  <ClipName>Animation/Player_sorceress/Player_sorceress_attack_switchgravity_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_sorceress/Player_sorceress_attack_switchgravity_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_sorceress/Player_sorceress_attack_switchgravity_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+  </Logical>
+  <CoolDown>0.7000002</CoolDown>
+  <Time>0.700000167</Time>
+</XSkillData>

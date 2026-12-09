@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_karahan_dark_freezingfield_loop</Name>
+  <ClipName>Animation/Monster_karahan/Monster_karahan_dark_freezingfield_loop</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_karahan/Monster_karahan_dark_freezingfield_loop_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_karahan/Monster_karahan_dark_freezingfield_loop_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_karahan/Monster_karahan_dark_freezingfield_loop_up</Curve_Up>
+      <StandOnAtEnd>false</StandOnAtEnd>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.49999976</Not_Move_End>
+    <CanCancelAt>1.49999976</CanCancelAt>
+  </Logical>
+  <CoolDown>1.5</CoolDown>
+  <Time>1.5</Time>
+</XSkillData>

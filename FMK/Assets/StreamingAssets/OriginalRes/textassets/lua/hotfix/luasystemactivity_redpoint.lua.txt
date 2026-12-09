@@ -1,0 +1,71 @@
+--
+--  LuaSystemActivity_zjfl.lua
+--  Created by kaguraliu on 2016/06/02 10:10:53
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+LuaSystemActivity_redpoint={}
+local this = LuaSystemActivity_redpoint
+
+local Go
+
+function LuaSystemActivity_redpoint.OnAwake(go)
+	-- body
+	LuaSystemActivity_redpoint.redPointArr = {}
+	LuaSystemActivity_redpoint.redPointArr[1] = go.transform:Find("padTabs/Grid/TabTpl0/Bg/RedPoint").gameObject
+	LuaSystemActivity_redpoint.redPointArr[2] = go.transform:Find("padTabs/Grid/TabTpl1/Bg/RedPoint").gameObject
+	LuaSystemActivity_redpoint.redPointArr[3] = go.transform:Find("padTabs/Grid/TabTpl2/Bg/RedPoint").gameObject
+	LuaSystemActivity_redpoint.redPointArr[4] = go.transform:Find("padTabs/Grid/TabTpl3/Bg/RedPoint").gameObject
+	LuaSystemActivity_redpoint.redPointArr[5] = go.transform:Find("padTabs/Grid/TabTpl4/Bg/RedPoint").gameObject
+	LuaSystemActivity_redpoint.redPointArr[6] = go.transform:Find("padTabs/Grid/TabTpl5/Bg/RedPoint").gameObject
+	LuaSystemActivity_redpoint.redPointArr[7] = go.transform:Find("padTabs/Grid/TabTpl6/Bg/RedPoint").gameObject
+	LuaSystemActivity_redpoint.redPointArr[8] = go.transform:Find("padTabs/Grid/TabTpl7/Bg/RedPoint").gameObject
+
+	Hotfix.AttachSysRedPointRelativeUI(38, LuaSystemActivity_redpoint.redPointArr[2])
+	Hotfix.AttachSysRedPointRelativeUI(39, LuaSystemActivity_redpoint.redPointArr[3])
+end
+
+function LuaSystemActivity_redpoint.SetRedPoint(index, isShow)
+	-- body
+	if nil ~= this.redPointArr[1] then
+		if index > 0 and index < 9 then
+			this.redPointArr[index]:SetActive(isShow)
+
+			local _sys = false
+
+			-- --[====[
+
+			for i = 1,8,1 do
+				--if true == this.redPointLogicArr[i] then
+				if (2 ~= i and 3 ~= i) then
+					if true == this.redPointArr[i].activeSelf then
+						_sys = true
+						break
+					end
+				end
+			end
+
+			-- ]====]
+
+			LuaSystemActivity_redpoint.SetSysRedPoint(_sys)
+		end
+	end
+end
+
+
+function LuaSystemActivity_redpoint.SetSysRedPoint(isShow)
+	-- body
+	Hotfix.ForceUpdateSysRedPointImmediately(460, isShow)
+end
+
+
+function LuaSystemActivity_redpoint.OnDestroy(go)
+	-- body
+	print("LuaSystemActivity_redpoint.OnDestroy")
+	
+	LuaSystemActivity_redpoint.redPointArr = {}
+
+	Hotfix.DetachSysRedPointRelativeUI(38)
+	Hotfix.DetachSysRedPointRelativeUI(39)
+end
+

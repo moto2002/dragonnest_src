@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_sorceress_attack_nengliangfanshe_ex_preview</Name>
+  <ClipName>Animation/Player_sorceress/Player_sorceress_attack_throw</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.6</At>
+      <End>1.4333334</End>
+      <Fx>Effects/High_Resources/Prefabs/Soceress/Player_sorceress_attack_nengliangfanshe_ex_Clip02</Fx>
+      <OffsetZ>3</OffsetZ>
+      <Follow>false</Follow>
+      <Destroy_Delay>5</Destroy_Delay>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <At>1</At>
+      <End>1.4333334</End>
+      <Fx>Effects/High_Resources/Prefabs/Soceress/Player_sorceress_attack_nengliangfanshe_ex_Clip01_preview</Fx>
+      <OffsetZ>3</OffsetZ>
+      <Follow>false</Follow>
+      <Destroy_Delay>5</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>6.5</Time>
+</XSkillData>

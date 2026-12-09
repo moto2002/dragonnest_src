@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Monster_following>
+  <EntryTask T_target="" T_master="" F_heartrate="0.1" T_navtarget="" F_movespeed="1" V_movedir="0:0:0" V_movedest="0:0:0" F_target_distance="0" F_master_distance="0" F_normal_attack_prob="0" F_enter_fight_range="0" F_fight_together_dis="0" B_is_wander="0" I_type="0" F_target_rotation="0" F_attack_range="0" F_min_keep_range="0" B_is_casting_skill="0" B_is_fighting="0" B_is_qte_state="0" I_compres="0" B_SubTreeBool1="0">
+    <Selector>
+      <ReturnFailure>
+        <Sequence>
+          <ResetTargets />
+          <FindTargetByDistance Shared_DistanceName="" Shared_DistancemValue="5" FilterImmortal="0" />
+          <DoSelectNearest />
+        </Sequence>
+      </ReturnFailure>
+      <Sequence>
+        <FloatComparison type="0" Shared_Float1Name="target_distance" float1Value="0" Shared_Float2Name="" float2Value="2" />
+        <SetBool Shared_ValueName="" value="1" Shared_StoredResultName="SubTreeBool1" />
+        <CallScript FuncName="bosstalk" DelayTime="0" />
+      </Sequence>
+      <Sequence>
+        <BoolComparison Shared_Bool1Name="SubTreeBool1" bool1Value="0" Shared_Bool2Name="" bool2Value="1" />
+        <FloatComparison type="5" Shared_Float1Name="target_distance" float1Value="0" Shared_Float2Name="" float2Value="0.2" />
+        <Selector>
+          <Sequence>
+            <SetDest Shared_FinalDestName="movedest" Shared_FinalDestmValue="0:0:0" Shared_TargetName="target" Shared_NavName="" Shared_BornPosName="" Shared_BornPosmValue="0:0:0" Shared_TickCountName="" Shared_TickCountmValue="0" RandomMax="1" AdjustAngle="0" Shared_AdjustLengthName="" Shared_AdjustLengthmValue="2" AdjustDir="2" SetDestType="1" />
+            <ActionMove Shared_MoveDirName="movedir" Shared_MoveDirmValue="0:0:0" Shared_MoveDestName="movedest" Shared_MoveDestmValue="0:0:0" Shared_MoveSpeedName="movespeed" Shared_MoveSpeedmValue="1" />
+          </Sequence>
+          <NavToTarget Shared_TargetName="target" Shared_NavTargetName="target" Shared_NavPosName="" Shared_NavPosmValue="0:0:0" />
+          <Sequence>
+            <FindNavPath />
+            <NavToTarget Shared_TargetName="target" Shared_NavTargetName="navtarget" Shared_NavPosName="" Shared_NavPosmValue="0:0:0" />
+          </Sequence>
+        </Selector>
+      </Sequence>
+    </Selector>
+  </EntryTask>
+</Monster_following>

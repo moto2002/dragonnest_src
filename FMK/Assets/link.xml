@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <!-- xLua（P9-2.1 选型 B）：IL2CPP 裁剪保底。
+       Editor/Mono 下反射模式完整可用；IL2CPP 建议先跑 XLua/Generate Code 生成本地 wrap，
+       link.xml 在此之上保留运行时反射访问所需的类型成员。 -->
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="XLua.LuaEnv" preserve="all" />
+    <type fullname="XLua.ObjectTranslator" preserve="all" />
+    <type fullname="XLua.LuaFunction" preserve="all" />
+    <type fullname="XLua.LuaTable" preserve="all" />
+    <type fullname="XLua.DelegateBridge" preserve="all" />
+    <type fullname="XLua.StaticLuaCallbacks" preserve="all" />
+    <type fullname="XLua.Utils" preserve="all" />
+    <type fullname="NewFramework.Lua.ILuaVM" preserve="all" />
+    <type fullname="NewFramework.Lua.XLuaLuaVM" preserve="all" />
+    <type fullname="NewFramework.Lua.LuaScriptService" preserve="all" />
+    <type fullname="NewFramework.Lua.LuaBinder" preserve="all" />
+    <type fullname="NewFramework.Lua.LuaTypeRegistry" preserve="all" />
+    <type fullname="NewFramework.UI.UIMgr" preserve="all" />
+    <type fullname="NewFramework.Scene.XSceneMgr" preserve="all" />
+    <type fullname="GameUI.TaskService" preserve="all" />
+    <type fullname="NewFramework.Core.XDebug" preserve="all" />
+  </assembly>
+</linker>

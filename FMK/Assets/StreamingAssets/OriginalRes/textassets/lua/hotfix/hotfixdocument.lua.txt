@@ -1,0 +1,86 @@
+--
+--  HotfixDocument.lua
+--  Created by huailiang.peng on 2016/10/25 12:18:23
+--
+require "HotfixCollectWordsDocument.lua"
+require "HotfixPartnerDayDocument.lua"
+require "LuaBackflowDocument.lua"
+require "HotfixPandoraDocument.lua"
+HotfixDocument = {}
+local this = HotfixDocument
+
+--local sceneID = 0
+
+LastExperienceProfID = 1
+
+function HotfixDocument.EnterScene()
+	--print("EnterScene")
+	LuaGC()
+	HotfixCollectWordsDocument.EnterScene()
+	HotfixPartnerDayDocument.EnterScene()
+
+	LuaBackflowDocument.EnterScene()
+	HotfixPandoraDocument.EnterScene()
+	Hotfix.CallSingleMethod("XUICacheMgr", true, false, "RemoveCachedUI", Hotfix.GetEnumType("XSysDefine","855"))
+
+	-- 服务器可以热更StageRank了，418先注掉
+	-- if sceneID == 50007 or sceneID == 50008 or sceneID == 50009 or sceneID == 50010 then
+	-- 	Hotfix.CallSingleMethod("XUICacheMgr", true, false, "RemoveCachedUI", Hotfix.GetEnumType("XSysDefine","345"))
+	-- end
+	-- sceneID = Hotfix.GetSingleMember("XScene", "SceneID", true, false, false)
+
+end
+
+
+function HotfixDocument.EnterSceneFinally()
+	--print("EnterSceneFinally")
+	HotfixCollectWordsDocument.EnterSceneFinally()
+	HotfixPartnerDayDocument.EnterSceneFinally()
+
+	LuaBackflowDocument.EnterSceneFinally()
+	HotfixPandoraDocument.EnterSceneFinally()
+	
+end
+
+
+function HotfixDocument.Attach()
+	print("Attach")
+	HotfixCollectWordsDocument.Attach()
+	HotfixPartnerDayDocument.Attach()
+	LuaBackflowDocument.Attach()
+	HotfixPandoraDocument.Attach()	
+end
+
+
+function HotfixDocument.Detach()
+	--print("Detach")
+	HotfixCollectWordsDocument.Detach()
+	HotfixPartnerDayDocument.Detach()	
+	LuaBackflowDocument.Detach()
+	HotfixPandoraDocument.Detach()	
+end
+
+
+function HotfixDocument.Reconnect()
+	print("Reconnect")
+	HotfixCollectWordsDocument.Reconnect()
+	HotfixPartnerDayDocument.Reconnect()
+
+	LuaBackflowDocument.Reconnect()
+	LuaBackflowDocument.Reconnect()
+	HotfixPandoraDocument.Reconnect()	
+end
+
+
+function HotfixDocument.Pause(pause)
+	print("pause=>"..tostring(pause))
+end
+
+function HotfixDocument.FadeShow(show)
+	print("FadeShow=> "..tostring(show))
+end
+
+function HotfixDocument.PandoraCallback(json)
+	print("HotfixDocument PandoraCallback=> "..tostring(json))
+	HotfixPandoraDocument.PandoraCallback(json)	
+end

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_golem_black_cyclone_dragon</Name>
+  <ClipName>Animation/Monster_golem_lotus/Monster_golem_lotus_centerlaser</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>1.16666675</At>
+      <End>11.000001</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_golem_black_cyclone_dragon_01</Fx>
+      <OffsetZ>1</OffsetZ>
+      <Follow>false</Follow>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>11</Not_Move_End>
+    <CanCancelAt>11</CanCancelAt>
+  </Logical>
+  <Time>11.000001</Time>
+</XSkillData>

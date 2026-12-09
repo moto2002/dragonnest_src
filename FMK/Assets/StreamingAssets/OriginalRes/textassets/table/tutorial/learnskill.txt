@@ -1,0 +1,86 @@
+start tutorial
+
+step 切换
+skip MenuBtnInState1
+scond inlevel 1
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/MenuSwitchBtn 1.4
+
+step 开放技能系统
+scond nostackui
+scond inlevel 1
+directsys 13
+econd SysOpened
+
+step 打开技能界面
+scond inlevel 1
+scond item 5=1
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel1/SysGridH1/SysBSkill 1
+internaldelay 0.5
+--text 打开技能界面 -200 0
+
+step 选择技能3
+scond inlevel 1
+forceclick SkillTree Bg/SkillTreeFrame/SkillTree/Skill/Skill4 1 1 0 1
+text 选择一个技能 210 0
+internaldelay 0.3
+
+step 隐藏学习技能按钮
+scond inlevel 1
+showbutton LearnSkillButton 0
+
+step 点击预览技能
+scond inlevel 1
+forceclick SkillTree Bg/SkillTreeFrame/DetailWindow/DetailSkillBg/Snapshot/Play 2
+text 点击打开技能预览 -210 0
+internaldelay 0.3
+
+step 显示学习技能按钮
+scond inlevel 1
+showbutton LearnSkillButton 1
+
+step 点击学习
+scond inlevel 1
+forceclick SkillTree Bg/SkillTreeFrame/DetailWindow/DetailSkillBg/LearnButton 1
+nodestroyoverlay
+text 消耗技能点学习 -210 0
+internaldelay 2.0
+econd SkillLevelup
+
+step 点击装备按钮
+scond inlevel 1
+forceclick SkillTree Bg/SkillTreeFrame/DetailWindow/DetailSkillBg/CatchButton 1
+--text 消耗技能点学习 -210 0
+internaldelay 0.3
+
+step 装备
+scond inlevel 1
+forceclick SkillTree Bg/SkillTreeFrame/CatchWindow/BaseSkill/Skill4 1
+audio Audio/VO/guide/guide31
+internaldelay 1.5
+--text 点击装备技能 -210 0
+econd SkillBind
+
+--step 点击升级技能
+--scond inlevel 1
+--forceclick SkillTree Bg/DetailFrame/Bg1/LevelUpButton 1
+--internaldelay 0.3
+--text 消耗技能点升级以提升技能威力 -200 0
+--econd SkillLevelup
+
+--step 关闭技能详情界面
+--scond inlevel 1
+--forceclick SkillTree Bg/DetailFrame/Bg3/Close 1
+--internaldelay 0.2
+--text 关闭学习界面 -210 0
+
+step 关闭技能界面
+scond inlevel 1
+forceclick SkillTree Bg/Close 1
+internaldelay 0.2
+text 返回主城 210 0
+
+step 点任务
+scond inlevel 1
+noforceclick HallDlg _canvas/TaskNaviPanel/HallTaskNaviFrame/Main/TaskFrame/Bg 1.4
+
+end tutorial

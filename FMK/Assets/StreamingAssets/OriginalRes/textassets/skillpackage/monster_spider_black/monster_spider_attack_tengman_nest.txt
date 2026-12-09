@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spider_attack_tengman_nest</Name>
+  <TypeToken>3</TypeToken>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_spider_attack_tengman_hit</Name>
+      <End>3.50000024</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_spider_attack_tengman_free</Name>
+      <End>3.50000024</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_spider_attack_tengman</Name>
+      <End>3.50000024</End>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>10.499999</Not_Move_End>
+    <CanCancelAt>10.499999</CanCancelAt>
+  </Logical>
+  <Time>10.5</Time>
+  <Cast_Range_Upper>3</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

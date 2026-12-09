@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_skeleton_weak_start</Name>
+  <ClipName>Animation/Monster_skeleton/Monster_skeleton_weak_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_skeleton/Monster_skeleton_weak_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_skeleton/Monster_skeleton_weak_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>2.666667</End>
+      <Fx>Effects/FX_Particle/Roles/Lzg_Ty/Ty_pbt</Fx>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_skeleton/Monster_skeleton_weak_start</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>2.666667</CoolDown>
+  <Time>2.666667</Time>
+</XSkillData>

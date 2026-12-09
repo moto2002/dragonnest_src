@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Scene_102>
+  <EntryTask F_heartrate="1" I_monsternum1="0" I_monsternum2="0" I_monsternum3="0" I_totalnum="0" I_compres="0" I_typeid="0" V_eventpos="0:0:0" B_IsInitialized="0" B_SubTreeBool1="0">
+    <Selector>
+      <Sequence>
+        <BoolComparison Shared_Bool1Name="IsInitialized" bool1Value="0" Shared_Bool2Name="" bool2Value="0" />
+        <SetInt Shared_ValueName="" value="4" Shared_StoredResultName="totalnum" />
+        <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="0" MsgStr="announcement" Shared_PosName="" Shared_PosmValue="0:0:0" DelayTime="9" />
+        <SetBool Shared_ValueName="" value="1" Shared_StoredResultName="IsInitialized" />
+      </Sequence>
+      <ReturnFailure>
+        <Sequence>
+          <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+          <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="count1" Shared_ResultName="compres" />
+          <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          <SetInt Shared_ValueName="" value="0" Shared_StoredResultName="totalnum" />
+        </Sequence>
+      </ReturnFailure>
+      <Sequence>
+        <BoolComparison Shared_Bool1Name="SubTreeBool1" bool1Value="0" Shared_Bool2Name="" bool2Value="0" />
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="announcement" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <ReturnSuccess>
+          <Selector>
+            <Sequence>
+              <IntComparison type="2" Shared_Int1Name="totalnum" int1Value="0" Shared_Int2Name="" int2Value="4" />
+              <CallScript FuncName="announcement3" DelayTime="0" />
+            </Sequence>
+            <Sequence>
+              <IntComparison type="0" Shared_Int1Name="totalnum" int1Value="0" Shared_Int2Name="" int2Value="4" />
+              <CallScript FuncName="announcement0" DelayTime="0" />
+              <SetBool Shared_ValueName="" value="1" Shared_StoredResultName="SubTreeBool1" />
+            </Sequence>
+          </Selector>
+        </ReturnSuccess>
+        <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="0" MsgStr="announcement" Shared_PosName="" Shared_PosmValue="0:0:0" DelayTime="3" />
+      </Sequence>
+    </Selector>
+  </EntryTask>
+</Scene_102>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_darkelf_desertdragon_flowerfocus_end</Name>
+  <ClipName>Animation/Monster_darkelf/Monster_darkelf_flowerfocus_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Result>
+    <XResultData>
+      <At>0.933333337</At>
+      <Range>5</Range>
+      <Scope>360</Scope>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.5</Time_Present_Straight>
+      <Time_Hard_Straight>0.5</Time_Hard_Straight>
+      <Offset>0.5</Offset>
+      <Height>2.5</Height>
+      <State>Hit_Fly</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Gw/Jz_play_red_U</Fx>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.83333337</Not_Move_End>
+    <CanCancelAt>1.83333337</CanCancelAt>
+  </Logical>
+  <CoolDown>1.833333</CoolDown>
+  <Time>1.83333337</Time>
+</XSkillData>

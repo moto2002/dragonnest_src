@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_cyclops_electricline_start</Name>
+  <ClipName>Animation/Monster_cyclops/Monster_cyclops_electricline_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_cyclops/Monster_cyclops_electricline_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_cyclops/Monster_cyclops_electricline_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.9000001</Not_Move_End>
+    <CanCancelAt>1.9000001</CanCancelAt>
+  </Logical>
+  <CoolDown>1.9</CoolDown>
+  <Time>1.9000001</Time>
+</XSkillData>

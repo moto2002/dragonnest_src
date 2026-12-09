@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_apocalypse_callsmall_nest</Name>
+  <ClipName>Animation/Monster_apocalypse/Monster_apocalypse_callguys</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_apocalypse/Monster_apocalypse_callguys_nest</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <CameraEffect>
+    <XCameraEffectData>
+      <Time>2.1</Time>
+      <Frequency>60</Frequency>
+      <Coordinate>World</Coordinate>
+      <AmplitudeX>0.06</AmplitudeX>
+      <AmplitudeY>0.06</AmplitudeY>
+      <AmplitudeZ>0.06</AmplitudeZ>
+      <At>1.4000001</At>
+    </XCameraEffectData>
+  </CameraEffect>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>4</Not_Move_End>
+    <CanCancelAt>4</CanCancelAt>
+    <Exstring>callsmall</Exstring>
+  </Logical>
+  <Time>4</Time>
+  <Cast_Range_Upper>50</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

@@ -1,0 +1,27 @@
+require "HotfixGlobal.lua"
+
+--generate by ProtoGen at date: 2017/1/14 16:42:40
+
+--读取表格
+function ReadFpGoToLevelUpTable(table)
+	local reader = Hotfix.LuaTableBin(table)
+	if not IsNil(reader) then
+		local rows = {}
+		local lineCount = reader:ReadInt32()
+		for i = 1, lineCount, 1 
+		do
+			rows[i] = {};	
+			rows[i].Id = reader:ReadUInt32()
+			rows[i].Name = reader:ReadString()
+			rows[i].SystemId = reader:ReadUInt32()
+			rows[i].Tips = reader:ReadString()
+			rows[i].IconName = reader:ReadString()
+			rows[i].StarNum = reader:ReadUInt32()
+			rows[i].IsRecommond = reader:ReadUInt32()
+
+		end
+		Hotfix.ReturnableStream(reader)
+		return rows
+	end
+	return nil
+end

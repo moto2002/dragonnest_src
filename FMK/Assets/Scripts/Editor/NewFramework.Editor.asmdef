@@ -1,0 +1,20 @@
+{
+    "name": "NewFramework.Editor",
+    "rootNamespace": "NewFramework.EditorTools",
+    "references": [
+        "NewFramework.Data",
+        "NewFramework.Runtime",
+        "NewFramework.Lua",
+        "GameUI",
+        "GameLogin",
+        "Bootstrap",
+        "BehaviorDesigner.Runtime",
+        "BehaviorDesigner.Editor",
+        "XLua"
+    ],
+    "autoReferenced": true,
+    "includePlatforms": [
+        "Editor"
+    ],
+    "noEngineReferences": false
+}

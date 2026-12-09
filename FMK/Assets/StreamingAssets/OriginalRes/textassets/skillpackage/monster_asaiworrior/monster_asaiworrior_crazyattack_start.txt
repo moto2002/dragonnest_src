@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_asaiworrior_crazyattack_start</Name>
+  <ClipName>Animation/Monster_asaiworrior/Monster_asaiworrior_crazyattack_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_asaiworrior/Monster_asaiworrior_crazyattack_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_asaiworrior/Monster_asaiworrior_crazyattack_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.4333334</Not_Move_End>
+    <CanCancelAt>1.4333334</CanCancelAt>
+  </Logical>
+  <CoolDown>1.433333</CoolDown>
+  <Time>1.4333334</Time>
+  <Cast_Range_Upper>6</Cast_Range_Upper>
+  <Cast_Scope>180</Cast_Scope>
+</XSkillData>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spittler_red_aroundattack_dragon</Name>
+  <TypeToken>3</TypeToken>
+  <NeedTarget>false</NeedTarget>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_spittler_red_aroundattack_start</Name>
+      <End>2.50000024</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_spittler_red_aroundattack_loop</Name>
+      <End>4</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_spittler_red_aroundattack_end</Name>
+      <End>4.866667</End>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>11.367</Not_Move_End>
+    <CanCancelAt>11.367</CanCancelAt>
+  </Logical>
+  <Time>11.367</Time>
+</XSkillData>

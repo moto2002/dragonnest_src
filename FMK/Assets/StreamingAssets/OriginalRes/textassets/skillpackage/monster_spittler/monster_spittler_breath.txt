@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spittler_breath</Name>
+  <ClipName>Animation/Monster_spittler/Monster_spittler_breath</ClipName>
+  <Result>
+    <XResultData>
+      <At>1.70000017</At>
+      <Range>8</Range>
+      <Scope>30</Scope>
+      <Loop>true</Loop>
+      <Group>true</Group>
+      <Cycle>0.166666672</Cycle>
+      <Loop_Count>3</Loop_Count>
+      <Deviation_Angle>-30</Deviation_Angle>
+      <Angle_Step>30</Angle_Step>
+      <Time_Step>0.5666667</Time_Step>
+      <Group_Count>4</Group_Count>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.1332</Time_Present_Straight>
+      <Time_Hard_Straight>0.3</Time_Hard_Straight>
+      <Offset>0.5</Offset>
+      <State>Hit_Back</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Gw/Jz_play_red_U</Fx>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>1.66666675</At>
+      <End>5.166667</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_spittler_breath_01</Fx>
+      <Bone>Bip01_spittler/Bip01 Pelvis_spittler/Bip01 Spine_spittler/Bip01 Spine1_spittler/Bip01 Spine2_spittler/Bip01 Neck_spittler/Bip01 Head_spittler</Bone>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_spittler/Monster_spittler_breath</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>5.166667</Not_Move_End>
+    <CanCancelAt>5.166667</CanCancelAt>
+  </Logical>
+  <CoolDown>20</CoolDown>
+  <Time>5.166667</Time>
+  <Cast_Range_Upper>7</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

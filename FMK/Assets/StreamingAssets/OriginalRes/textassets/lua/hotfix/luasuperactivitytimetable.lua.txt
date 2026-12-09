@@ -1,0 +1,33 @@
+require "HotfixGlobal.lua"
+
+--generate by ProtoGen at date: 2017/2/24 11:38:40
+
+--读取表格
+function ReadSuperActivityTimeTable(table)
+	local reader = Hotfix.LuaTableBin(table)
+	if not IsNil(reader) then
+		local rows = {}
+		local lineCount = reader:ReadInt32()
+		for i = 1, lineCount, 1 
+		do
+			rows[i] = {};	
+			rows[i].actid = reader:ReadUInt32()
+			rows[i].systemid = reader:ReadUInt32()
+			rows[i].minlevel = reader:ReadUInt32()
+			rows[i].starttime = reader:ReadUInt32()
+			rows[i].duration = reader:ReadUInt32()
+			rows[i].rewardtime = reader:ReadUInt32()
+			rows[i].pointid = reader:ReadUInt32()
+			rows[i].needpoint = reader:ReadUInt32()
+			rows[i].bigprize = ReadUIntSeqList(reader,2)
+			rows[i].rate = reader:ReadSingle()
+			rows[i].starthour = reader:ReadUInt32()
+			rows[i].durationhour = reader:ReadUInt32()
+			rows[i].isdate = reader:ReadBoolean()
+
+		end
+		Hotfix.ReturnableStream(reader)
+		return rows
+	end
+	return nil
+end

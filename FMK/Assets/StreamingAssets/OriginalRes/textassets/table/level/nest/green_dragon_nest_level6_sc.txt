@@ -1,0 +1,45 @@
+
+func:transferWall
+opendoor TransferWall5 on 77.09|16.03|145.06|2 130.3453|15.99982|130.2076|0
+
+func:notice
+notice 弱小的凡人，好戏才刚刚开始！ 6
+
+func:notice1
+notice 居然能坚持这么久，就让汝等小儿感受一下绿龙之玉真正的力量！ 6
+
+func:notice2
+notice 唔！这美丽的龙之力量，请完全绽放吧！ 6
+
+func:notice3
+notice 居然能让汝等凡人看到吾的龙心态，此等亵渎，不能饶恕！ 6
+
+func:iceeyes
+notice [ffdc00]5秒以后，绿龙释放剧毒之力|[ffdc00]4秒以后，绿龙释放剧毒之力|[ffdc00]3秒以后，绿龙释放剧毒之力|[ffdc00]2秒以后，绿龙释放剧毒之力|[ffdc00]1秒以后，绿龙释放剧毒之力|[ffdc00]绿龙释放剧毒之力
+
+func:flyattack
+notice [ffdc00]翡翠龙柱已出现|[ffdc00]翡翠龙柱已出现|[ffdc00]翡翠龙柱已出现|[ffdc00]翡翠龙柱已出现|[ffdc00]10秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]9秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]8秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]7秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]6秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]5秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]4秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]3秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]2秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]1秒以后，绿龙冲向地面，请破坏翡翠龙柱|[ffdc00]绿龙俯冲向地面
+
+func:showcutscene
+showcutscene CutScene/greendragon_start_cutscene
+
+func:aicommand
+aicommand -1 trap 43102
+
+func:aicommand1
+aicommand -1 flyattack 43102
+
+func:aicommand2
+aicommand -1 protectarea 43129
+
+func:wall
+opendoor wall
+opendoor wall1
+
+
+
+
+
+
+info:wall 127.3958|-8.054202|120.1983|0 on 50 16.9458 0.1
+info:wall1 76.76|12.39|145.18|0 on 50 37.39 0.1

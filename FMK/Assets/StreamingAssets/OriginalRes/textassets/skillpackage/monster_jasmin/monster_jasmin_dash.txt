@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_jasmin_dash</Name>
+  <ClipName>Animation/Monster_jasmin/Monster_jasmin_dash</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_jasmin/Monster_jasmin_dash_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_jasmin/Monster_jasmin_dash_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_jasmin/Monster_jasmin_dash</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.5666667</Not_Move_End>
+    <CanCastAt_QTE>1048576</CanCastAt_QTE>
+    <QTE_Key>1</QTE_Key>
+    <CanCancelAt>0.5666667</CanCancelAt>
+  </Logical>
+  <Time>0.6333334</Time>
+</XSkillData>

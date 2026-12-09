@@ -1,0 +1,109 @@
+--
+--  LuaNextDayReward_data.lua
+--  Created by alexpeng on 2016/06/08 18:47:32
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+--次日 五日奖励 数据相关
+LuaNextDayReward_data={}
+local this = LuaNextDayReward_data
+
+require "XNextDayRewd_pb.lua"
+
+local next_login_day  = 10
+local next_two_rs = 1
+local next_five_rs = 1
+local next_three_rs = 1 
+local next_seven_rs = 1
+
+local tbNextDayReward 
+local tbHallDlg
+local tbLuaSystemActivity_xkcb
+
+--领取奖励msg
+function LuaNextDayReward_data.Claims()
+	print("LuaNextDayReward_data.Claims")
+	if next_three_rs == 2 then
+		print("next_two_rs")
+		local msg = XNextDayRewd_pb.FiveRewardRes()
+		msg.twoday  = false
+		msg.fiveday = false
+		msg.threeday = true
+		msg.sevenday = false
+		local pb_data=msg:SerializeToString()
+		TestProtol.data = pb_data
+		if TestProtol.data ~= nil then
+			Hotfix.SendLuaRPC(63999, TestProtol.data, this.OnClaimed, this.OnErr)
+		else
+			print("test proto data is nil")
+		end
+	elseif next_seven_rs == 2 then
+		print("next_seven_rs")
+		local msg = XNextDayRewd_pb.FiveRewardRes()
+		msg.twoday  = false
+		msg.fiveday = false
+		msg.threeday = false
+		msg.sevenday = true
+		local pb_data=msg:SerializeToString()
+		TestProtol.data = pb_data
+		if TestProtol.data ~= nil then
+			Hotfix.SendLuaRPC(63999, TestProtol.data, this.OnClaimed, this.OnErr)
+		else
+			print("test proto data is nil")
+		end
+	end
+end
+
+
+--领取奖励回复
+function LuaNextDayReward_data.OnClaimed(data,length)
+	print("LuaNextDayReward_data.OnClaimed")
+end
+
+
+function LuaNextDayReward_data.OnErr()
+	print("err： claim nextday rwd err")
+end
+
+--推送五日奖励信息
+function LuaNextDayReward_data.SetInfo(loginday,two,five,three,seven)
+	next_login_day=loginday
+	next_five_rs=five
+	next_two_rs=two
+	next_three_rs=three
+	next_seven_rs=seven
+	if tbHallDlg ~= nil then
+		 -- tbHallDlg.RefreshNextDayIcons()
+	end
+	if tbNextDayReward ~= nil then
+		print("start RefreshUI")
+		tbNextDayReward.RefreshUI()
+	else
+		print("tb tbNextDayReward is nil")
+	end
+
+	if tbLuaSystemActivity_xkcb ~= nil then 
+		tbLuaSystemActivity_xkcb.SafeRefreshWingBtn()
+	end
+end
+
+--called by UI
+function LuaNextDayReward_data.GetInfo( ... )
+	return next_login_day,next_two_rs,next_five_rs,next_three_rs,next_seven_rs
+end
+
+
+--传递NextDayReward的table过来
+function LuaNextDayReward_data.SetNextDay(nextday)
+	tbNextDayReward = nextday
+end
+
+
+-- 传递HotfixHallDlg的table过来
+function LuaNextDayReward_data.SetHallDlg(hall)
+	tbHallDlg = hall
+end
+
+function LuaNextDayReward_data.SetXKCB(xkcb)
+	tbLuaSystemActivity_xkcb = xkcb
+end

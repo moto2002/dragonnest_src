@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_broo_continueskill_attackup</Name>
+  <TypeToken>3</TypeToken>
+  <NeedTarget>false</NeedTarget>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_broo_continueskill_start_hit</Name>
+      <End>1.86666679</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_broo_continueskill_loop_30s</Name>
+      <End>15</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_broo_continueskill_end_nonehit</Name>
+      <End>0.833333731</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>17.7</Not_Move_End>
+    <CanCancelAt>17.7</CanCancelAt>
+  </Logical>
+  <Time>17.7</Time>
+  <Cast_Range_Upper>8</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_rhinoman_callreinforcements_stage</Name>
+  <TypeToken>3</TypeToken>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_rhinoman_callreinforcements_stage_start</Name>
+      <End>2.33333349</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_rhinoman_callreinforcements_stage_end</Name>
+      <End>9.999999</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>12.333</Not_Move_End>
+    <CanCancelAt>12.333</CanCancelAt>
+    <Exstring>call</Exstring>
+  </Logical>
+  <CoolDown>3600</CoolDown>
+  <Time>12.333</Time>
+  <Cast_Range_Upper>60</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

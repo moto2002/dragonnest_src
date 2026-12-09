@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_gigantesmaha_rush_loop</Name>
+  <ClipName>Animation/Monster_gigantesmaha/Monster_gigantesmaha_rush_loop</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <End>1.2</End>
+      <Offset>7</Offset>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_gigantesmaha/Monster_gigantesmaha_rush_loop_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_gigantesmaha/Monster_gigantesmaha_rush_loop_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.2</Not_Move_End>
+    <CanCancelAt>1.2</CanCancelAt>
+  </Logical>
+  <CoolDown>1.2</CoolDown>
+  <Time>1.2</Time>
+</XSkillData>

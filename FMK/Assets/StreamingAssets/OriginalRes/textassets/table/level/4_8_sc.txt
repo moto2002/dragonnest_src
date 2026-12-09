@@ -1,0 +1,30 @@
+
+func:tips1
+notice “嘿嘿...我要烧死你们！”
+
+func:TransferWall
+opendoor TransferWall on
+
+func:TransferWall1
+opendoor TransferWall1 on
+
+func:TransferWall2
+opendoor TransferWall2 on
+
+func:direction
+showdirection direction
+
+func:direction1
+showdirection direction1
+
+func:direction2
+showdirection direction2
+
+func:opentransfer
+opendoor TransferWall
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow_bigguy 178.67 0.07 49.89 0 53701
+
+
+

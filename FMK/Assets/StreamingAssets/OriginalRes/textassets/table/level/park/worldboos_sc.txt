@@ -1,0 +1,44 @@
+
+
+func:aicommand
+aicommand -1 callwudi 1018
+aicommand -1 callwudi 1013
+
+func:aicommand1
+aicommand -1 callxiaobing 1013
+
+func:tips
+notice 快！嘟教授在引导电流脉冲，到它[ff0000]身体底下[-]躲避！ 10
+
+func:tips1
+notice 小心！嘟教授召唤了[ff0000]援军[-]！ 7
+
+func:tips2
+notice 大猩猩准备[ff0000]秒杀[-]你们！快进[ff0000]免疫区域[-]躲避！ 10
+
+func:headspin
+notice “转起来，我要把你们都打飞” 6
+
+func:headspin_1
+notice “头好晕...”，小心！嘟教授要把身体下面的东西压扁！ 6
+
+func:ironman
+notice “我要飞的更高...飞的更高！” 6
+
+func:rush
+notice “开车咯...我要压扁你们，哈哈...” 10
+
+func:underground
+notice “这个世界太危险了...我先躲躲” 7
+
+func:underground_1
+notice 嘟教授钻入地下，大家小心他的偷袭！ 8
+
+func:secondnotice
+notice 5|4|3|2|1
+
+func:beforebuffnotice
+notice 场景中即将出现群体增益 10
+
+func:afterbuffnotice
+notice 群体增益已经出现 15

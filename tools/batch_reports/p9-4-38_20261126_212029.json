@@ -1,0 +1,91 @@
+{
+ "manifest": "tools/manifests/p9-4-38.json",
+ "ok": false,
+ "elapsed_sec": 41.4,
+ "results": [
+  {
+   "job": "批1 音频全库补全（monster+player+UI+MonsterPatch1+Cutscene，VO codec 不支持已移除）",
+   "type": "sounds",
+   "ok": true,
+   "entries": 2645,
+   "by_bank": {
+    "Cutscene.bank": 168,
+    "legacy": 1427,
+    "player.bank": 675,
+    "MonsterPatch1.bank": 247,
+    "UI.bank": 128
+   }
+  },
+  {
+   "job": "批1b 全库贴图扫描验证（不限前缀，限 400 张）",
+   "type": "textures",
+   "ok": false,
+   "scanned": 55,
+   "done": 0,
+   "skipped": 54,
+   "failed": 1,
+   "failures": [
+    {
+     "name": "Font Texture",
+     "err": "ValueError No image data found"
+    }
+   ],
+   "out": "C:\\Users\\moto2\\Desktop\\game_src\\dragonnest_src\\FMK\\Assets\\StreamingAssets\\OriginalRes\\textures_lib"
+  },
+  {
+   "job": "批2 全量动画（rig 前缀自动匹配，增量）",
+   "type": "anims_all",
+   "ok": true,
+   "groups": {
+    "prefabs/monster_goblin_green": {
+     "clips": 33,
+     "done": 11
+    },
+    "prefabs/monster_hopgoblin_green": {
+     "clips": 26,
+     "done": 7
+    },
+    "prefabs/monster_koboldarcher_green": {
+     "clips": 19,
+     "done": 2
+    },
+    "prefabs/monster_koboldwarrior_green": {
+     "clips": 24,
+     "done": 4
+    },
+    "prefabs/monster_orc_green": {
+     "clips": 38,
+     "done": 18
+    },
+    "prefabs/player_warrior_blademaster_master": {
+     "clips": 155,
+     "done": 137
+    }
+   },
+   "total_done": 179,
+   "ungrouped_count": 2451,
+   "ungrouped_sample": [
+    "1-0-start",
+    "1-0_boss",
+    "1-0_end",
+    "1-1",
+    "10_10_cutscene_end",
+    "11_2",
+    "1_0_cutscene_boss_start",
+    "1_0_cutscene_end",
+    "1_0_cutscene_start",
+    "1_1_cutscene_boss_start",
+    "1_2_cutscene_end",
+    "1_4_cutscene_start",
+    "1_5_start",
+    "2-2_End",
+    "2-2_Start",
+    "2-4_End",
+    "2-4_Start",
+    "2-6_End",
+    "2-6_Start",
+    "2-7_Start"
+   ]
+  }
+ ]
+}

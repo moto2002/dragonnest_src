@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_academic_attack_zhongbangzhadan_preview</Name>
+  <ClipName>Animation/Player_academic/Player_academic_xisheng</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>1.66666675</End>
+      <Fx>Effects/High_Resources/Prefabs/Academic/Player_academic_attack_zhongbangzhadan_preview</Fx>
+      <OffsetX>1</OffsetX>
+      <OffsetZ>2</OffsetZ>
+      <Follow>false</Follow>
+      <Destroy_Delay>2.3</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_academic/Player_academic_attack_zhongbangzhadan_preview</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+  </Logical>
+  <CoolDown>10</CoolDown>
+  <Time>1.66666675</Time>
+  <CameraTurnBack>1.5</CameraTurnBack>
+</XSkillData>

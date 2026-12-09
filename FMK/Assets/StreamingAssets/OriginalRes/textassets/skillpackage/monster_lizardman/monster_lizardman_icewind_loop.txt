@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_lizardman_icewind_loop</Name>
+  <ClipName>Animation/Monster_lizardman/Monster_lizardman_icewind_loop</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Result>
+    <XResultData>
+      <Range>15</Range>
+      <Scope>90</Scope>
+      <Loop>true</Loop>
+      <Cycle>0.166666672</Cycle>
+      <Loop_Count>18</Loop_Count>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.1332</Time_Present_Straight>
+      <Time_Hard_Straight>0.3</Time_Hard_Straight>
+      <Offset>0.1</Offset>
+      <State>Hit_Back</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.50000012</Not_Move_End>
+    <CanCancelAt>1.50000012</CanCancelAt>
+  </Logical>
+  <CoolDown>3</CoolDown>
+  <Time>3</Time>
+</XSkillData>

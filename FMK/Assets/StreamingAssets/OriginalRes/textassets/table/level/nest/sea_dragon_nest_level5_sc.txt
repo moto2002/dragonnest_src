@@ -1,0 +1,73 @@
+
+func:opendoor
+opendoor Blockwall4 
+
+func:opendoor1
+opendoor platform on
+
+func:transferWall4
+opendoor TransferWall4 on 243.31|6.68|54.11|2 0|0|0
+
+func:aicommand
+aicommand -1 randombuff 43009
+
+func:aicommand1
+aicommand -1 trap 43009
+
+func:aicommand2
+aicommand -1 callmonster 43009
+
+func:aicommand3
+aicommand -1 cleanbuff 43009
+
+func:trap
+aicommand 43012 trap
+
+func:jiesuan
+notice 5秒以后进入结算界面|4秒以后进入结算界面|3秒以后进入结算界面|2秒以后进入结算界面|1秒以后进入结算界面 2
+
+func:notice1
+notice [ffdc00]小心！独眼巨人已出现
+
+func:notice2
+notice [ffdc00]4秒后石人蒙塔释放全屏毒云|[ffdc00]3秒后石人蒙塔释放全屏毒云|[ffdc00]2秒后石人蒙塔释放全屏毒云|[ffdc00]1秒后石人蒙塔释放全屏毒云|[ffdc00]石人蒙塔释放全屏毒云
+
+func:notice3
+notice [ffdc00]小心！石人蒙塔释放毒孢子
+
+func:notice4
+notice [ffdc00]石人蒙塔释放藤蔓，请注意救援被捆队友
+
+func:notice5
+notice [ffdc00]石人蒙塔狂暴了，攻击力增加50%
+
+func:blockwall50
+opendoor wall50
+
+func:blockwall51
+opendoor wall51
+
+func:blockwall52
+opendoor wall52
+
+func:blockwall53
+opendoor wall53
+
+func:killspawn
+killspawn 0
+
+func:killspawn1
+killspawn 1
+
+func:killspawn2
+killspawn 2
+
+func:killspawn3
+killspawn 3
+
+
+
+
+
+
+info:platform 52.21673|9.537228|46.92384|0 on

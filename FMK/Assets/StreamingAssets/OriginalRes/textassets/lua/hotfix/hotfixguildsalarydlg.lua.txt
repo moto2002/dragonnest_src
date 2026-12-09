@@ -1,0 +1,11 @@
+GuildSalaryDlg = {}
+
+local this = GuildSalaryDlg
+
+function GuildSalaryDlg.BeforeRefresh(go)
+	return false
+end
+
+function GuildSalaryDlg.AfterRefresh(go)
+	return false
+end

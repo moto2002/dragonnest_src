@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spider_attack_cloud_racing</Name>
+  <ClipName>Animation/Monster_spider/Monster_spider_dead</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>3.50000024</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_spider_attack_cloud_racing_01</Fx>
+      <Destroy_Delay>6.5</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/FX/Monster_spider_attack_cloud_racing</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>5.999999</Not_Move_End>
+    <CanCancelAt>5.999999</CanCancelAt>
+  </Logical>
+  <Time>3.5</Time>
+  <Cast_Range_Upper>250</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

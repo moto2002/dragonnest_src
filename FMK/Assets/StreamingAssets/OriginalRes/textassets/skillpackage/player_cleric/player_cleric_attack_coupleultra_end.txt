@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_cleric_attack_coupleultra_end</Name>
+  <ClipName>Animation/Player_cleric/Player_cleric_attack_heavens_judgment_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_cleric/Player_cleric_attack_heavens_judgment_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_cleric/Player_cleric_attack_heavens_judgment_end_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Player_cleric/Player_cleric_attack_heavens_judgment_end_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.33333349</Not_Move_End>
+    <CanCancelAt>1.33333349</CanCancelAt>
+  </Logical>
+  <CoolDown>1.333333</CoolDown>
+  <Time>1.33333349</Time>
+</XSkillData>

@@ -1,0 +1,172 @@
+-- Lua 驱动 UI 示例脚本
+-- C#（GameUIFlow）在进入主界面 / 点击功能按钮时调用这里。
+-- 可用桥接函数：
+--   UI_Open / UI_IsOpen / UI_Close / UI_SetText / UI_GetText / UI_SetActive / UI_BindButton / UI_Log
+--   Game_GetAccount / Game_GetPlayerName / Game_GetPlayerLevel / Game_GetPlayerDiamond
+--   Game_GetTaskCount / Game_GetTaskTitle / Game_GetTaskReward / Game_IsTaskClaimed / Game_ClaimTask
+-- 热重载：脚本内调用 Lua_Reload() 会重新执行本文件
+
+UI_FLOW_VERSION = 1
+
+function on_enter_main(name, level, diamond)
+    UI_Log("on_enter_main name=" .. tostring(name) .. " lv=" .. tostring(level))
+
+    -- 主界面文本由 Lua 接管；C# 先填默认值，Lua 再覆盖
+    UI_SetText("UI/MainWindow", "TopBar/NameText", tostring(name))
+    UI_SetText("UI/MainWindow", "TopBar/LevelText", "Lv." .. tostring(level))
+    UI_SetText("UI/MainWindow", "TopBar/DiamondText", "钻石: " .. tostring(diamond))
+
+    -- 活动按钮 C# 完全没有逻辑，点击完全由 Lua 接管
+    local bound = UI_BindButton("UI/MainWindow", "Functions/ActivityButton", "on_activity_clicked")
+    UI_Log("bind ActivityButton=" .. tostring(bound))
+end
+
+-- 背包示例数据：物品行完全由 Lua 提供，C# 只保留窗口骨架
+local bag_items = {
+    { path = "Panel/Item1", text = "金币 x999" },
+    { path = "Panel/Item2", text = "龙玉 x10" },
+    { path = "Panel/Item3", text = "强化石 x5" },
+}
+
+-- 商店示例数据
+local shop_items = {
+    { item = "Panel/Item1", buy = "Panel/Buy1", name = "金币礼包" },
+    { item = "Panel/Item2", buy = "Panel/Buy2", name = "龙玉礼包" },
+    { item = "Panel/Item3", buy = "Panel/Buy3", name = "强化礼包" },
+}
+
+function open_shop()
+    local opened = UI_Open("UI/ShopWindow", "Popup")
+    UI_Log("UI_Open ShopWindow=" .. tostring(opened))
+
+    if opened then
+        for i = 1, #shop_items do
+            local it = shop_items[i]
+            UI_SetText("UI/ShopWindow", it.item, it.name)
+            UI_BindButton("UI/ShopWindow", it.buy, "on_shop_buy")
+        end
+        UI_SetText("UI/ShopWindow", "Panel/Tip", "")
+    end
+
+    UI_BindButton("UI/ShopWindow", "Panel/CloseButton", "on_shop_close")
+end
+
+function on_shop_buy(prefabKey, path)
+    local name = "商品"
+    for i = 1, #shop_items do
+        if shop_items[i].buy == path then name = shop_items[i].name end
+    end
+
+    UI_Log("Lua 购买: " .. name)
+    UI_SetText("UI/ShopWindow", "Panel/Tip", "已购买: " .. name)
+end
+
+function on_shop_close(prefabKey, path)
+    UI_Log("Lua 关闭商店")
+    UI_Close("UI/ShopWindow")
+end
+
+-- 任务：数据在 C#（TaskService），Lua 只负责展示与领取交互
+local task_rows = {
+    { item = "Panel/Item1", claim = "Panel/Claim1" },
+    { item = "Panel/Item2", claim = "Panel/Claim2" },
+    { item = "Panel/Item3", claim = "Panel/Claim3" },
+}
+
+function render_tasks()
+    local count = Game_GetTaskCount()
+
+    for i = 1, #task_rows do
+        local row = task_rows[i]
+
+        if i <= count then
+            local claimed = Game_IsTaskClaimed(i)
+            local title = Game_GetTaskTitle(i) .. "  (+" .. tostring(Game_GetTaskReward(i)) .. " 钻)"
+            if claimed then title = title .. "  已领取" end
+
+            UI_SetText("UI/TaskWindow", row.item, title)
+            UI_SetActive("UI/TaskWindow", row.claim, not claimed)
+            UI_BindButton("UI/TaskWindow", row.claim, "on_task_claim")
+        else
+            UI_SetActive("UI/TaskWindow", row.item, false)
+            UI_SetActive("UI/TaskWindow", row.claim, false)
+        end
+    end
+end
+
+function open_task()
+    local opened = UI_Open("UI/TaskWindow", "Popup")
+    UI_Log("UI_Open TaskWindow=" .. tostring(opened))
+
+    if opened then
+        UI_SetText("UI/TaskWindow", "Panel/Tip", "")
+        render_tasks()
+    end
+
+    UI_BindButton("UI/TaskWindow", "Panel/CloseButton", "on_task_close")
+end
+
+function on_task_claim(prefabKey, path)
+    local index = 0
+    for i = 1, #task_rows do
+        if task_rows[i].claim == path then index = i end
+    end
+    if index == 0 then return end
+
+    -- 领取即真实结算：TaskService 给玩家加钻石并落盘
+    local message = Game_ClaimTask(index)
+    UI_Log("Lua 领取任务奖励: " .. tostring(message))
+
+    UI_SetText("UI/TaskWindow", "Panel/Tip", tostring(message))
+    UI_SetText("UI/MainWindow", "TopBar/DiamondText", "钻石: " .. tostring(Game_GetPlayerDiamond()))
+    render_tasks()
+end
+
+function on_task_close(prefabKey, path)
+    UI_Log("Lua 关闭任务")
+    UI_Close("UI/TaskWindow")
+end
+
+function on_activity_clicked(prefabKey, path)
+    local name = Game_GetPlayerName()
+    local level = Game_GetPlayerLevel()
+    UI_Log("Lua 按钮回调 path=" .. tostring(path) .. " player=" .. tostring(name) .. " lv=" .. tostring(level))
+
+    -- 窗口打开/关闭完全由 Lua 驱动
+    local opened = UI_Open("UI/BagWindow", "Popup")
+    UI_Log("UI_Open BagWindow=" .. tostring(opened))
+
+    if opened then
+        UI_SetActive("UI/BagWindow", "Panel/Empty", false)
+        for i = 1, #bag_items do
+            local item = bag_items[i]
+            UI_SetText("UI/BagWindow", item.path, item.text)
+            UI_SetActive("UI/BagWindow", item.path, true)
+        end
+    end
+
+    UI_BindButton("UI/BagWindow", "Panel/CloseButton", "on_bag_close_clicked")
+    UI_SetText("UI/MainWindow", "Functions/ActivityButton/Text", "活动(Lua)")
+end
+
+function on_bag_close_clicked(prefabKey, path)
+    UI_Log("Lua 关闭背包")
+    UI_Close("UI/BagWindow")
+end
+
+function on_function(key)
+    UI_Log("on_function key=" .. tostring(key))
+
+    -- 返回 true 表示 Lua 已处理，C# 不再走默认逻辑
+    if key == "shop" then
+        open_shop()
+        return true
+    end
+
+    if key == "task" then
+        open_task()
+        return true
+    end
+
+    return false
+end

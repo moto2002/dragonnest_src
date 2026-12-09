@@ -1,0 +1,18 @@
+
+func:aicommand
+aicommand -1 trap 0
+
+func:notice
+notice [ffdc00]请寻找并清除出藏匿在这里的三个邪恶宝箱 10
+
+func:notice1
+notice [ffdc00]邪恶宝箱使用了异术，传送到了其它位置 6
+
+func:notice2
+notice [ffdc00]恭喜勇士消灭了一个邪恶宝箱,请继续加油！ 6
+
+func:npcpopspeek
+npcpopspeek 1 45237 [403831]嘘！！！好像有人类在附近，快躲起来，别被他们发现 6
+
+func:aicommand1
+aicommand -1 timebegin 45207

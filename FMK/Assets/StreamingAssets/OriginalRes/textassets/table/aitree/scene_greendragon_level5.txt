@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Scene_GreenDragon_Level5>
+  <EntryTask F_heartrate="0.3" I_compres="0" V_eventpos="0:0:0" I_typeid="0">
+    <Selector>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="trap" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="43118" CopyMonsterId="0" MaxMonsterNum="0" LifeTime="6" DelayTime="0.1" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="36.62:16:171.31" Pos2="36.62:16:171.31" Pos3="36.62:16:171.31" Pos4="36.62:16:171.31" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="43119" CopyMonsterId="0" MaxMonsterNum="0" LifeTime="6" DelayTime="0.1" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="22.87:16:164.41" Pos2="22.87:16:164.41" Pos3="22.87:16:164.41" Pos4="22.87:16:164.41" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="43120" CopyMonsterId="0" MaxMonsterNum="0" LifeTime="6" DelayTime="0.1" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="15.93:16:177.3" Pos2="15.93:16:177.3" Pos3="15.93:16:177.3" Pos4="15.93:16:177.3" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="43121" CopyMonsterId="0" MaxMonsterNum="0" LifeTime="6" DelayTime="0.1" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="29.57:16:184.37" Pos2="29.57:16:184.37" Pos3="29.57:16:184.37" Pos4="29.57:16:184.37" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <CallScript FuncName="notice3" DelayTime="0" />
+        <CallScript FuncName="addbuff2" DelayTime="0" />
+      </Sequence>
+    </Selector>
+  </EntryTask>
+</Scene_GreenDragon_Level5>

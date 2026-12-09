@@ -1,0 +1,24 @@
+--
+--  LuaFashionComposeDlg.lua.lua
+--  Created by Administrator on 2016/12/16 04:37:20
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+
+--print("xxxxxxxxxxxxxxxxxxxxxxx")
+
+LuaFashionComposeData={}
+local this = LuaFashionComposeData
+
+local m_compose1pos = -1
+local m_compose2pos = -1
+
+
+function LuaFashionComposeData.Init( ... )
+	this.m_compose1pos = m_compose1pos
+	this.m_compose2pos = m_compose2pos
+end
+
+
+
+

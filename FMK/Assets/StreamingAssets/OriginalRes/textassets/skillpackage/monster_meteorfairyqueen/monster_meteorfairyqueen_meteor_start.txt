@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_meteorfairyqueen_meteor_start</Name>
+  <ClipName>Animation/Monster_meteorfairyqueen/Monster_meteorfairyqueen_meteor_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_meteorfairyqueen/Monster_meteorfairyqueen_meteor_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_meteorfairyqueen/Monster_meteorfairyqueen_meteor_start_side</Curve_Side>
+      <Curve_Up>Curve/Monster_meteorfairyqueen/Monster_meteorfairyqueen_meteor_start_up</Curve_Up>
+      <StandOnAtEnd>false</StandOnAtEnd>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>2</CoolDown>
+  <Time>2</Time>
+</XSkillData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_desertdragon_jumpattack_dragon</Name>
+  <ClipName>Animation/Monster_desertdragon/Monster_desertdragon_jumpattack</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_desertdragon/Monster_desertdragon_jumpattack_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_desertdragon/Monster_desertdragon_jumpattack_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_desertdragon/Monster_desertdragon_jumpattack_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>7.00000048</Not_Move_End>
+    <CanCancelAt>7.00000048</CanCancelAt>
+  </Logical>
+  <Time>7.00000048</Time>
+</XSkillData>

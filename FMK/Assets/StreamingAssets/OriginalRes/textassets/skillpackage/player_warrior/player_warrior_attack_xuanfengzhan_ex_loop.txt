@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_warrior_attack_xuanfengzhan_ex_loop</Name>
+  <ClipName>Animation/Player_warrior/Player_warrior_attack_xuanfengzhan_loop</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Result>
+    <XResultData>
+      <At>0.0333333351</At>
+      <Range>2</Range>
+      <Scope>360</Scope>
+      <Loop>true</Loop>
+      <Cycle>0.166666672</Cycle>
+      <Loop_Count>18</Loop_Count>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.1333</Time_Present_Straight>
+      <Time_Hard_Straight>1</Time_Hard_Straight>
+      <Offset>-0.2</Offset>
+      <State>Hit_Back</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/NPC/xiaobing/Jz_putong</Fx>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>10</CoolDown>
+  <Time>3.1</Time>
+  <Cast_Range_Upper>4</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+  <CameraTurnBack>2.5</CameraTurnBack>
+</XSkillData>

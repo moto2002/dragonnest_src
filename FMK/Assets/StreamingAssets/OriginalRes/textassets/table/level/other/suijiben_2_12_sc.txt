@@ -1,0 +1,37 @@
+
+func:tipsgoblinstart
+notice “欢迎来到神殿平台，小弟们给我上！” 5
+
+func:tipsgoblinend
+notice 恭喜通过第一波挑战！ 5
+
+func:tipsorcstart
+notice “你还有点本事，继续！” 5
+
+func:tipsorcend
+notice 恭喜通过第二波挑战！ 5
+
+func:tipstrollstart
+notice “看来要拿出真实力了！出来！” 5
+
+func:tipstrollend
+notice 恭喜通过第三波挑战！ 5
+
+func:tipsskeletonstart
+notice “我很快就会解决你们，近卫们出来！” 5
+
+func:tipsskeletonend
+notice 恭喜通过第四波挑战！ 5
+
+func:tipsgold
+notice “看来我要亲自出手解决你！” 5
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow_bigguy 93113
+
+
+func:opendoor
+opendoor Door on
+
+
+info:Door 51.82687|14.41605|129.3611|337 off 20

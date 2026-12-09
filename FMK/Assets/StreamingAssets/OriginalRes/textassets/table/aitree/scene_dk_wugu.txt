@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Scene_DK_wugu>
+  <EntryTask F_heartrate="0.3" I_compres="0" V_eventpos="0:0:0" I_typeid="0" I_monsternum="0" B_killall="0" B_IsInitialized="0" I_eventskillid="0" I_countnum1="1" I_countnum2="1">
+    <Selector>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="eventskillid" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="reset" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <SetBool Shared_ValueName="" value="0" Shared_StoredResultName="IsInitialized" />
+      </Sequence>
+      <Sequence>
+        <BoolComparison Shared_Bool1Name="" bool1Value="0" Shared_Bool2Name="IsInitialized" bool2Value="0" />
+        <Sequence>
+          <RemoveSceneBuff BuffId="107" />
+          <RemoveSceneBuff BuffId="108" />
+          <RemoveSceneBuff BuffId="6013" />
+          <RemoveSceneBuff BuffId="6014" />
+          <RemoveSceneBuff BuffId="6015" />
+          <RemoveSceneBuff BuffId="6016" />
+        </Sequence>
+        <SetInt Shared_ValueName="" value="1" Shared_StoredResultName="countnum1" />
+        <SetInt Shared_ValueName="" value="1" Shared_StoredResultName="countnum2" />
+        <Sequence>
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="107" MsgStr="doodad" Shared_PosName="" Shared_PosmValue="80.55:2.17:84.86" DelayTime="25" />
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="108" MsgStr="doodad" Shared_PosName="" Shared_PosmValue="33.96:7.55:57.73" DelayTime="25" />
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="0" MsgStr="trap" Shared_PosName="" Shared_PosmValue="0:0:0" DelayTime="160" />
+          <CallScript FuncName="notice" DelayTime="20" />
+        </Sequence>
+        <SetBool Shared_ValueName="" value="1" Shared_StoredResultName="IsInitialized" />
+      </Sequence>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="" Shared_TypeIdmValue="0" Shared_PosName="" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="trap" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <CallScript FuncName="notice1" DelayTime="0" />
+        <AddBuff Shared_MonsterIdName="" Shared_MonsterIdmValue="0" Shared_BuffIdName="" Shared_BuffIdmValue="21248" Shared_BuffId2Name="" Shared_BuffId2mValue="0" Shared_AddBuffTargetName="" Shared_AddBuffTargetmValue="1" Shared_AddBuffWayName="" Shared_AddBuffWaymValue="0" Shared_PlayerProfIdName="" Shared_PlayerProfIdmValue="0" />
+      </Sequence>
+      <ReturnFailure>
+        <AddBuff Shared_MonsterIdName="" Shared_MonsterIdmValue="0" Shared_BuffIdName="" Shared_BuffIdmValue="41001" Shared_BuffId2Name="" Shared_BuffId2mValue="0" Shared_AddBuffTargetName="" Shared_AddBuffTargetmValue="1" Shared_AddBuffWayName="" Shared_AddBuffWaymValue="0" Shared_PlayerProfIdName="" Shared_PlayerProfIdmValue="0" />
+      </ReturnFailure>
+      <Selector>
+        <Sequence>
+          <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="eventskillid" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+          <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="fetchdoodad" Shared_ResultName="compres" />
+          <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="107" />
+          <IntOperator type="0" Shared_Int1Name="countnum1" int1Value="1" Shared_Int2Name="" int2Value="1" Shared_StoredResultName="countnum1" />
+        </Sequence>
+        <Sequence>
+          <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+          <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="doodad" Shared_ResultName="compres" />
+          <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="107" />
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="107" MsgStr="doodad" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" DelayTime="40" />
+          <CallScript FuncName="notice" DelayTime="35" />
+          <Sequence>
+            <IntComparison type="4" Shared_Int1Name="countnum1" int1Value="1" Shared_Int2Name="" int2Value="1" />
+            <AIDoodad Shared_DoodadIdName="typeid" Shared_DoodadIdmValue="0" Shared_WaveIdName="" Shared_WaveIdmValue="0" Shared_DoodadPosName="eventpos" Shared_DoodadPosmValue="0:0:0" />
+            <SetInt Shared_ValueName="" value="0" Shared_StoredResultName="countnum1" />
+          </Sequence>
+        </Sequence>
+      </Selector>
+      <Selector>
+        <Sequence>
+          <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="eventskillid" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+          <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="fetchdoodad" Shared_ResultName="compres" />
+          <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="108" />
+          <IntOperator type="0" Shared_Int1Name="countnum2" int1Value="1" Shared_Int2Name="" int2Value="1" Shared_StoredResultName="countnum2" />
+        </Sequence>
+        <Sequence>
+          <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="eventskillid" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+          <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="doodad" Shared_ResultName="compres" />
+          <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="108" />
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="108" MsgStr="doodad" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" DelayTime="40" />
+          <CallScript FuncName="notice" DelayTime="35" />
+          <Sequence>
+            <IntComparison type="4" Shared_Int1Name="countnum2" int1Value="1" Shared_Int2Name="" int2Value="1" />
+            <AIDoodad Shared_DoodadIdName="typeid" Shared_DoodadIdmValue="0" Shared_WaveIdName="" Shared_WaveIdmValue="0" Shared_DoodadPosName="eventpos" Shared_DoodadPosmValue="0:0:0" />
+            <SetInt Shared_ValueName="" value="0" Shared_StoredResultName="countnum2" />
+          </Sequence>
+        </Sequence>
+      </Selector>
+    </Selector>
+  </EntryTask>
+</Scene_DK_wugu>

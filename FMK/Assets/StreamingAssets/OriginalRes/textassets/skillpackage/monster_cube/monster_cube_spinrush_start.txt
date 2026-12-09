@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_cube_spinrush_start</Name>
+  <ClipName>Animation/Monster_cube/Monster_cube_spinrush_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_cube/Monster_cube_spinrush_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_cube/Monster_cube_spinrush_start_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_cube/Monster_cube_spinrush_start_h_up</Curve_Up>
+      <StandOnAtEnd>false</StandOnAtEnd>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.4666667</At>
+      <End>1.86666679</End>
+      <Fx>Effects/FX_Particle/Roles/Lzg_Ty/Ty_xlq_03_TIEDI</Fx>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>2.33333349</Time>
+</XSkillData>

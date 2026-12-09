@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_unstable_jumpattack_end</Name>
+  <ClipName>Animation/Monster_unstable/Monster_unstable_jumpattack_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_unstable/Monster_unstable_jumpattack_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_unstable/Monster_unstable_jumpattack_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.9333334</Not_Move_End>
+    <CanCancelAt>2.9333334</CanCancelAt>
+  </Logical>
+  <CoolDown>2.933333</CoolDown>
+  <Time>2.9333334</Time>
+</XSkillData>

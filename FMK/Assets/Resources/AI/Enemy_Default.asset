@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b23f08d2ae4cba14087c1ed36193d82b, type: 3}
+  m_Name: Enemy_Default
+  m_EditorClassIdentifier: 
+  mBehaviorSource:
+    behaviorName: Enemy_Default
+    behaviorDescription: 
+    mTaskData:
+      types: []
+      parentIndex: 
+      startIndex: 
+      variableStartIndex: 
+      JSONSerialization: '{"RootTask":{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Selector","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":0,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":1,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionIsDead","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":2,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionStopMove","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":3,"Name":"","Instant":true}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":4,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionIsStaggered","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":5,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionReleaseToken","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":6,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionStopMove","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":7,"Name":"","Instant":true}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":8,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionIsExternalBusy","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":9,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionStopMove","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":10,"Name":"","Instant":true}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":11,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionIsCasting","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":12,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionStopMove","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":13,"Name":"","Instant":true}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":14,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionHasNoTarget","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":15,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionStopMove","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":16,"Name":"","Instant":true}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":17,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionCanDetect","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":18,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionEnterAlert","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":19,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionWait","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":20,"Name":"","Instant":true,"System.Single,waitTime":0.05}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":21,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionAlertReady","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":22,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionEnterChase","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":23,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionWait","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":24,"Name":"","Instant":true,"System.Single,waitTime":0.05}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":25,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionLosingTarget","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":26,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionStopMove","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":27,"Name":"","Instant":true}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":28,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionIsChasing","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":29,"Name":"","Instant":true},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Selector","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":30,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":31,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionNeedsRetreat","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":32,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionRetreat","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":33,"Name":"","Instant":true}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":34,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionShouldMove","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":35,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionMoveToSlot","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":36,"Name":"","Instant":true}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":37,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionHasToken","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":38,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIConditionGapReady","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":39,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIConditionHasUsableSkill","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":40,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionTryCastBest","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":41,"Name":"","Instant":true}]},{"ObjectType":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":42,"Name":"","Instant":true,"BehaviorDesigner.Runtime.Tasks.AbortType,abortType":"None","Children":[{"ObjectType":"NewFramework.AI.XAIConditionHasNoToken","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":43,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIConditionGapReady","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":44,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIConditionHasUsableSkill","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":45,"Name":"","Instant":true},{"ObjectType":"NewFramework.AI.XAIActionRequestToken","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":46,"Name":"","Instant":true}]},{"ObjectType":"NewFramework.AI.XAIActionStopMove","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":47,"Name":"","Instant":true}]}]},{"ObjectType":"NewFramework.AI.XAIActionWait","NodeData":{"Offset":"(0.00,
+        0.00)"},"ID":48,"Name":"","Instant":true,"System.Single,waitTime":0.1}]}}'
+      fieldSerializationData:
+        typeName: []
+        startIndex: 
+        dataPosition: 
+        unityObjects: []
+        byteData: 
+        byteDataArray: 

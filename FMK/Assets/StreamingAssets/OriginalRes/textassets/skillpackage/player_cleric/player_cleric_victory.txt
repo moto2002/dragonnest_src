@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_cleric_Victory</Name>
+  <ClipName>Animation/Player_cleric/Player_cleric_Victory</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_cleric/Player_cleric_Victory</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2</Not_Move_End>
+    <CanCancelAt>2</CanCancelAt>
+  </Logical>
+  <CoolDown>2</CoolDown>
+  <Time>2</Time>
+</XSkillData>

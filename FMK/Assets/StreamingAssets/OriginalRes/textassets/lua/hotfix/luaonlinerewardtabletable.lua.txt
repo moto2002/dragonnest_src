@@ -1,0 +1,23 @@
+require "HotfixGlobal.lua"
+
+--generate by ProtoGen at date: 2017/1/14 20:32:40
+
+--读取表格
+function ReadOnlineRewardTableTable(table)
+	local reader = Hotfix.LuaTableBin(table)
+	if not IsNil(reader) then
+		local rows = {}
+		local lineCount = reader:ReadInt32()
+		for i = 1, lineCount, 1 
+		do
+			rows[i] = {};	
+			rows[i].time = reader:ReadUInt32()
+			rows[i].reward = ReadUIntSeqList(reader,2)
+			rows[i].RewardTip = reader:ReadString()
+
+		end
+		Hotfix.ReturnableStream(reader)
+		return rows
+	end
+	return nil
+end

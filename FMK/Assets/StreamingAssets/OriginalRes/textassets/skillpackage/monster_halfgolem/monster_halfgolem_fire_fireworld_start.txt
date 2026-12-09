@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_halfgolem_fire_fireworld_start</Name>
+  <ClipName>Animation/Monster_halfgolem/Monster_halfgolem_fire_fireworld_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_halfgolem/Monster_halfgolem_fire_fireworld_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_halfgolem/Monster_halfgolem_fire_fireworld_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.46666694</Not_Move_End>
+    <CanCancelAt>1.46666694</CanCancelAt>
+  </Logical>
+  <CoolDown>1.466667</CoolDown>
+  <Time>1.46666694</Time>
+</XSkillData>

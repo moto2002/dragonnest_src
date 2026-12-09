@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_warrior_buff_jingji</Name>
+  <ClipName>Animation/Player_warrior/Player_warrior_buff_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_warrior/Player_warrior_buff_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_warrior/Player_warrior_buff_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>1.06666672</End>
+      <Fx>Effects/High_Resources/Prefabs/Warrior/Player_warrior_buff_zhanhou_Clip01</Fx>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_warrior/Player_warrior_buff_jingji</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.733333349</Not_Move_End>
+    <QTEData>
+      <XQTEData>
+        <QTE>20</QTE>
+        <End>1.06666672</End>
+      </XQTEData>
+    </QTEData>
+    <CanCancelAt>0.733333349</CanCancelAt>
+  </Logical>
+  <CoolDown>10</CoolDown>
+  <Time>1.06666672</Time>
+  <CameraTurnBack>1.5</CameraTurnBack>
+</XSkillData>

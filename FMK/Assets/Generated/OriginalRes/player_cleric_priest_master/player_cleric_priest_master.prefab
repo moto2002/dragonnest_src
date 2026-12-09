@@ -1,0 +1,2464 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &450871441678629941
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9018356449539574266}
+  - component: {fileID: 5830106982586323861}
+  m_Layer: 0
+  m_Name: BoxBone01_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9018356449539574266
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450871441678629941}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000001, y: -0.000001, z: 1, w: -0}
+  m_LocalPosition: {x: -0.04666, y: 0.016427, z: -0.014508}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1798805225180758754}
+  m_Father: {fileID: 7248944750425695695}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5830106982586323861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450871441678629941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    R Clavicle_Cleric/Bip01 R UpperArm_Cleric/Bip01 R Forearm_Cleric/Bip01 R Hand_Cleric/BoxBone01_Cleric
+--- !u!1 &509855901890884091
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7252851751355898235}
+  - component: {fileID: 383958211255805645}
+  m_Layer: 0
+  m_Name: Bip01 L UpperArm_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7252851751355898235
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509855901890884091}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.092996955, y: -0.2633609, z: -0.03960098, w: 0.95938754}
+  m_LocalPosition: {x: -0.073449, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1104355406002873101}
+  m_Father: {fileID: 7359528941089184711}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &383958211255805645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509855901890884091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    L Clavicle_Cleric/Bip01 L UpperArm_Cleric
+--- !u!1 &622552690522221920
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 849188134871167387}
+  - component: {fileID: 1175272597753558583}
+  m_Layer: 0
+  m_Name: Bone_R02_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &849188134871167387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 622552690522221920}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000005999999, y: -0.0000019999995, z: -0.023840994, w: 0.99971575}
+  m_LocalPosition: {x: -0.08527, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 102850085732074447}
+  m_Father: {fileID: 5066325874824522130}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1175272597753558583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 622552690522221920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_R01_Cleric/Bone_R02_Cleric
+--- !u!1 &630683708208195753
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1741661850537900439}
+  - component: {fileID: 4467500066560732626}
+  m_Layer: 0
+  m_Name: Bone_L02_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1741661850537900439
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 630683708208195753}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.000010999997, y: -0.0000029999994, z: 0.023840994, w: 0.99971575}
+  m_LocalPosition: {x: -0.08527, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8778440506566588340}
+  m_Father: {fileID: 9192156364469379927}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4467500066560732626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 630683708208195753}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_L01_Cleric/Bone_L02_Cleric
+--- !u!1 &638404907976597923
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4691444017678365763}
+  - component: {fileID: 2730015974295050422}
+  m_Layer: 0
+  m_Name: Bone_R05_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4691444017678365763
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 638404907976597923}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.65722, y: -0.160607, z: 0.723014, w: -0.139707}
+  m_LocalPosition: {x: -0.155523, y: -0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4504849542155042897}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2730015974295050422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 638404907976597923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_R01_Cleric/Bone_R02_Cleric/Bone_R03_Cleric/Bone_R04_Cleric/Bone_R05_Cleric
+--- !u!1 &826431805151706965
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4858657925439899527}
+  - component: {fileID: 6472372343948242018}
+  m_Layer: 0
+  m_Name: Bip01 R Thigh_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4858657925439899527
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826431805151706965}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.042987015, y: 0.9967304, z: 0.0063780025, w: -0.06811802}
+  m_LocalPosition: {x: -0, y: -0, z: -0.048832}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7310946801128192081}
+  m_Father: {fileID: 5544470878764723503}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6472372343948242018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826431805151706965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bip01 R Thigh_Cleric
+--- !u!1 &1056179723915188690
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3858403143664378378}
+  - component: {fileID: 2762892607706249441}
+  m_Layer: 0
+  m_Name: Bone_C08_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3858403143664378378
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056179723915188690}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.46941707, y: -0.4321481, z: 0.54013205, w: 0.5487741}
+  m_LocalPosition: {x: -0.087931, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2834133401745296754}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2762892607706249441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056179723915188690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_C01_Cleric/Bone_C02_Cleric/Bone_C03_Cleric/Bone_C08_Cleric
+--- !u!1 &1205312779681159008
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8596451626335716372}
+  - component: {fileID: 1001745810450363658}
+  m_Layer: 0
+  m_Name: Bip01 R Foot_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8596451626335716372
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1205312779681159008}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.0063219974, y: -0.06812197, z: -0.043811977, w: 0.9966945}
+  m_LocalPosition: {x: -0.220729, y: -0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4169546096484208449}
+  m_Father: {fileID: 7310946801128192081}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1001745810450363658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1205312779681159008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bip01 R Thigh_Cleric/Bip01 R Calf_Cleric/Bip01
+    R Foot_Cleric
+--- !u!1 &1320204611983817328
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8510471722117355797}
+  - component: {fileID: 6621821913608207812}
+  m_Layer: 0
+  m_Name: Bone_L04_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8510471722117355797
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1320204611983817328}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.6956965, y: 0.16823712, z: 0.6806094, w: 0.15644012}
+  m_LocalPosition: {x: -0.090205, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8778440506566588340}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6621821913608207812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1320204611983817328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_L01_Cleric/Bone_L02_Cleric/Bone_L03_Cleric/Bone_L04_Cleric
+--- !u!1 &1391397965408849189
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4404915524909622799}
+  - component: {fileID: 944199303107248288}
+  m_Layer: 0
+  m_Name: Bone_L11_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4404915524909622799
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1391397965408849189}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.25863397, y: 0.6916049, z: 0.26959097, w: 0.61815196}
+  m_LocalPosition: {x: -0.155523, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1331236805383972004}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &944199303107248288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1391397965408849189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_L01_Cleric/Bone_L02_Cleric/Bone_L03_Cleric/Bone_L08_Cleric/Bone_L11_Cleric
+--- !u!1 &1434896125828020978
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1798805225180758754}
+  - component: {fileID: 4504569706715846848}
+  m_Layer: 0
+  m_Name: cl_film_d01_mace_weapon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1798805225180758754
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1434896125828020978}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9018356449539574266}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4504569706715846848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1434896125828020978}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    R Clavicle_Cleric/Bip01 R UpperArm_Cleric/Bip01 R Forearm_Cleric/Bip01 R Hand_Cleric/BoxBone01_Cleric/cl_film_d01_mace_weapon
+--- !u!1 &1623541948383124033
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2834133401745296754}
+  - component: {fileID: 640005960825569544}
+  m_Layer: 0
+  m_Name: Bone_C03_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2834133401745296754
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623541948383124033}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.0052820025, y: 0.00029700014, z: 0.056131024, w: 0.99840945}
+  m_LocalPosition: {x: -0.093724, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2555514063655697319}
+  - {fileID: 6764155517455624953}
+  - {fileID: 3858403143664378378}
+  m_Father: {fileID: 4382199690220273275}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &640005960825569544
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623541948383124033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_C01_Cleric/Bone_C02_Cleric/Bone_C03_Cleric
+--- !u!1 &1838646169811810949
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4217201773934031606}
+  m_Layer: 0
+  m_Name: player_cleric_priest_master
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4217201773934031606
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838646169811810949}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8289283232226214971}
+  - {fileID: 1593878685684288757}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1935030534367182414
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4970825770329624928}
+  - component: {fileID: 6209976542437887814}
+  m_Layer: 0
+  m_Name: Bip01 R UpperArm_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4970825770329624928
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935030534367182414}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.09299698, y: 0.26335993, z: -0.039600987, w: 0.9593878}
+  m_LocalPosition: {x: -0.073449, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 183179856272546035}
+  m_Father: {fileID: 7135226617234164355}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6209976542437887814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935030534367182414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    R Clavicle_Cleric/Bip01 R UpperArm_Cleric
+--- !u!1 &2237520973121013609
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8748646450022446829}
+  - component: {fileID: 8809697222881063644}
+  m_Layer: 0
+  m_Name: cl_film_d01_shield
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8748646450022446829
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2237520973121013609}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.6752832, y: -0.23160407, z: 0.26135808, w: 0.6496492}
+  m_LocalPosition: {x: -0.329851, y: 0.620061, z: -0.007197}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8289283232226214971}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8809697222881063644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2237520973121013609}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: cl_film_d01_shield
+--- !u!1 &2586298861911994129
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7359528941089184711}
+  - component: {fileID: 6322979799163861793}
+  m_Layer: 0
+  m_Name: Bip01 L Clavicle_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7359528941089184711
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2586298861911994129}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7033836, y: 0.07246696, z: -0.7033836, w: 0.07246696}
+  m_LocalPosition: {x: 0.024854, y: 0.004629, z: 0.019104}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7252851751355898235}
+  m_Father: {fileID: 1348956518903384383}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6322979799163861793
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2586298861911994129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    L Clavicle_Cleric
+--- !u!1 &2915896698605479021
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1104355406002873101}
+  - component: {fileID: 1311743858224738417}
+  m_Layer: 0
+  m_Name: Bip01 L Forearm_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1104355406002873101
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2915896698605479021}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: 0.031020993, w: 0.99951875}
+  m_LocalPosition: {x: -0.130474, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6811642747646458340}
+  m_Father: {fileID: 7252851751355898235}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1311743858224738417
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2915896698605479021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    L Clavicle_Cleric/Bip01 L UpperArm_Cleric/Bip01 L Forearm_Cleric
+--- !u!1 &3151779548430370313
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 102850085732074447}
+  - component: {fileID: 7541175427863271627}
+  m_Layer: 0
+  m_Name: Bone_R03_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &102850085732074447
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3151779548430370313}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: -0.019246995, w: 0.99981475}
+  m_LocalPosition: {x: -0.094981, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4504849542155042897}
+  - {fileID: 4382620023983684636}
+  - {fileID: 1396620041616674080}
+  m_Father: {fileID: 849188134871167387}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7541175427863271627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3151779548430370313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_R01_Cleric/Bone_R02_Cleric/Bone_R03_Cleric
+--- !u!1 &3213947509985419740
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4504849542155042897}
+  - component: {fileID: 845851379330396595}
+  m_Layer: 0
+  m_Name: Bone_R04_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4504849542155042897
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3213947509985419740}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.0040680016, y: 0.004977002, z: -0.08218504, w: 0.9965964}
+  m_LocalPosition: {x: -0.090205, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4691444017678365763}
+  - {fileID: 5996462224318381671}
+  m_Father: {fileID: 102850085732074447}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &845851379330396595
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3213947509985419740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_R01_Cleric/Bone_R02_Cleric/Bone_R03_Cleric/Bone_R04_Cleric
+--- !u!1 &3214222106998251169
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6452347465569105094}
+  - component: {fileID: 712318941878361670}
+  m_Layer: 0
+  m_Name: Bip01 L Foot_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6452347465569105094
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3214222106998251169}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0063219974, y: 0.06812197, z: -0.043811977, w: 0.9966945}
+  m_LocalPosition: {x: -0.220729, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4722583465314961914}
+  m_Father: {fileID: 8334560610016150419}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &712318941878361670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3214222106998251169}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bip01 L Thigh_Cleric/Bip01 L Calf_Cleric/Bip01
+    L Foot_Cleric
+--- !u!1 &3536548720354393392
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1396620041616674080}
+  - component: {fileID: 2956002799060111503}
+  m_Layer: 0
+  m_Name: Bone_R11_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1396620041616674080
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3536548720354393392}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.695696, y: -0.168237, z: 0.68061, w: -0.15644}
+  m_LocalPosition: {x: -0.090205, y: -0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 102850085732074447}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2956002799060111503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3536548720354393392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_R01_Cleric/Bone_R02_Cleric/Bone_R03_Cleric/Bone_R11_Cleric
+--- !u!1 &3564419169158491332
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7248944750425695695}
+  - component: {fileID: 436960984017504121}
+  m_Layer: 0
+  m_Name: Bip01 R Hand_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7248944750425695695
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3564419169158491332}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.704136, y: 0.061653, z: -0.061604, w: 0.704696}
+  m_LocalPosition: {x: -0.122924, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 9018356449539574266}
+  m_Father: {fileID: 183179856272546035}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &436960984017504121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3564419169158491332}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    R Clavicle_Cleric/Bip01 R UpperArm_Cleric/Bip01 R Forearm_Cleric/Bip01 R Hand_Cleric
+--- !u!1 &4177469157728378578
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7679418823100257494}
+  - component: {fileID: 832084107105537531}
+  m_Layer: 0
+  m_Name: BoxBone02_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7679418823100257494
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4177469157728378578}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: -0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -0.015852, y: -0.011446, z: 0.01389}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6811642747646458340}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &832084107105537531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4177469157728378578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    L Clavicle_Cleric/Bip01 L UpperArm_Cleric/Bip01 L Forearm_Cleric/Bip01 L Hand_Cleric/BoxBone02_Cleric
+--- !u!1 &4199539869491762568
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4722583465314961914}
+  - component: {fileID: 8422533313257442221}
+  m_Layer: 0
+  m_Name: Bip01 L Toe0_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4722583465314961914
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4199539869491762568}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: -0.077785, y: 0.072573, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6452347465569105094}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8422533313257442221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4199539869491762568}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bip01 L Thigh_Cleric/Bip01 L Calf_Cleric/Bip01
+    L Foot_Cleric/Bip01 L Toe0_Cleric
+--- !u!1 &4560359408882674651
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1331236805383972004}
+  - component: {fileID: 3663808452544729811}
+  m_Layer: 0
+  m_Name: Bone_L08_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1331236805383972004
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4560359408882674651}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0040670014, y: 0.0049760016, z: 0.08218603, w: 0.9965963}
+  m_LocalPosition: {x: -0.090205, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1.000001, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7474654762073513673}
+  - {fileID: 4404915524909622799}
+  m_Father: {fileID: 8778440506566588340}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3663808452544729811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4560359408882674651}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_L01_Cleric/Bone_L02_Cleric/Bone_L03_Cleric/Bone_L08_Cleric
+--- !u!1 &4651566607507772200
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8778440506566588340}
+  - component: {fileID: 5085717596530776668}
+  m_Layer: 0
+  m_Name: Bone_L03_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8778440506566588340
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4651566607507772200}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0000069999983, y: -0.0000019999995, z: 0.019246995, w: 0.99981475}
+  m_LocalPosition: {x: -0.094981, y: 0, z: -0}
+  m_LocalScale: {x: 0.999999, y: 0.999999, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8510471722117355797}
+  - {fileID: 3988865446649904463}
+  - {fileID: 1331236805383972004}
+  m_Father: {fileID: 1741661850537900439}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5085717596530776668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4651566607507772200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_L01_Cleric/Bone_L02_Cleric/Bone_L03_Cleric
+--- !u!1 &4726160924105047532
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8334560610016150419}
+  - component: {fileID: 1335863914531200263}
+  m_Layer: 0
+  m_Name: Bip01 L Calf_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8334560610016150419
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4726160924105047532}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: 0.0008279997, w: 0.99999964}
+  m_LocalPosition: {x: -0.229137, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6452347465569105094}
+  m_Father: {fileID: 8717812864935804139}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1335863914531200263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4726160924105047532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bip01 L Thigh_Cleric/Bip01 L Calf_Cleric
+--- !u!1 &4730654585366340620
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4169546096484208449}
+  - component: {fileID: 1699764236521776491}
+  m_Layer: 0
+  m_Name: Bip01 R Toe0_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4169546096484208449
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4730654585366340620}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: -0.077785, y: 0.072573, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8596451626335716372}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1699764236521776491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4730654585366340620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bip01 R Thigh_Cleric/Bip01 R Calf_Cleric/Bip01
+    R Foot_Cleric/Bip01 R Toe0_Cleric
+--- !u!1 &4934601642138273763
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3009033836538603333}
+  - component: {fileID: 7905303971085927257}
+  m_Layer: 0
+  m_Name: Bip01_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3009033836538603333
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4934601642138273763}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.5, y: 0.5, z: 0.5, w: 0.5}
+  m_LocalPosition: {x: 0, y: 0.51989, z: 0.02188}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5544470878764723503}
+  - {fileID: 5652468103358407844}
+  m_Father: {fileID: 8289283232226214971}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7905303971085927257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4934601642138273763}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric
+--- !u!1 &4945265596917112994
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9192156364469379927}
+  - component: {fileID: 2630310305760737291}
+  m_Layer: 0
+  m_Name: Bone_L01_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9192156364469379927
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4945265596917112994}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.15020998, y: 0.57796293, z: 0.7787409, w: 0.19224598}
+  m_LocalPosition: {x: -0.037865, y: -0.029243, z: 0.085978}
+  m_LocalScale: {x: 1, y: 1, z: 0.999999}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1741661850537900439}
+  m_Father: {fileID: 5544470878764723503}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2630310305760737291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4945265596917112994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_L01_Cleric
+--- !u!1 &4982537518361811419
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6811642747646458340}
+  - component: {fileID: 3432411525847546358}
+  m_Layer: 0
+  m_Name: Bip01 L Hand_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6811642747646458340
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4982537518361811419}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.704136, y: -0.061653, z: -0.061604, w: 0.704696}
+  m_LocalPosition: {x: -0.122924, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7679418823100257494}
+  m_Father: {fileID: 1104355406002873101}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3432411525847546358
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4982537518361811419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    L Clavicle_Cleric/Bip01 L UpperArm_Cleric/Bip01 L Forearm_Cleric/Bip01 L Hand_Cleric
+--- !u!1 &5124448995680403303
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7135226617234164355}
+  - component: {fileID: 4794381638530357123}
+  m_Layer: 0
+  m_Name: Bip01 R Clavicle_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7135226617234164355
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5124448995680403303}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7033836, y: 0.07246696, z: 0.7033836, w: -0.07246696}
+  m_LocalPosition: {x: 0.024854, y: 0.004629, z: -0.019104}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4970825770329624928}
+  m_Father: {fileID: 1348956518903384383}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4794381638530357123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5124448995680403303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    R Clavicle_Cleric
+--- !u!1 &5311847998527124989
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8289283232226214971}
+  - component: {fileID: 1295886948419542607}
+  m_Layer: 0
+  m_Name: Root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8289283232226214971
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5311847998527124989}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5256640267245901775}
+  - {fileID: 3009033836538603333}
+  - {fileID: 8748646450022446829}
+  m_Father: {fileID: 4217201773934031606}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1295886948419542607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5311847998527124989}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: 
+--- !u!1 &5461920788830441299
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1348956518903384383}
+  - component: {fileID: 2336647382298216163}
+  m_Layer: 0
+  m_Name: Bip01 Neck_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1348956518903384383
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5461920788830441299}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: -0.10208804, w: 0.9947754}
+  m_LocalPosition: {x: -0.101778, y: 0.000515, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8016859273421440093}
+  - {fileID: 7359528941089184711}
+  - {fileID: 7135226617234164355}
+  m_Father: {fileID: 4341474098925919005}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2336647382298216163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5461920788830441299}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric
+--- !u!1 &5498001721239483383
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5652468103358407844}
+  - component: {fileID: 1628631791325408851}
+  m_Layer: 0
+  m_Name: Bip01 Spine_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5652468103358407844
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5498001721239483383}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.4891781, y: 0.5105931, z: 0.5105941, w: 0.4891761}
+  m_LocalPosition: {x: 0.00006, y: 0, z: 0.08264}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4341474098925919005}
+  m_Father: {fileID: 3009033836538603333}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1628631791325408851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5498001721239483383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric
+--- !u!1 &5520282437801741789
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2555514063655697319}
+  - component: {fileID: 6765470020402694055}
+  m_Layer: 0
+  m_Name: Bone_C04_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2555514063655697319
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5520282437801741789}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00045100015, y: -0.013556004, z: 0.07651402, w: 0.9969763}
+  m_LocalPosition: {x: -0.087931, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2834133401745296754}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6765470020402694055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5520282437801741789}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_C01_Cleric/Bone_C02_Cleric/Bone_C03_Cleric/Bone_C04_Cleric
+--- !u!1 &5941475301243765198
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8016859273421440093}
+  - component: {fileID: 5112263897358678988}
+  m_Layer: 0
+  m_Name: Bip01 Head_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8016859273421440093
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5941475301243765198}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0, z: -0.04099901, w: 0.9991592}
+  m_LocalPosition: {x: -0.040521, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1348956518903384383}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5112263897358678988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5941475301243765198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    Head_Cleric
+--- !u!1 &6479459403163569466
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5066325874824522130}
+  - component: {fileID: 7019370835680385375}
+  m_Layer: 0
+  m_Name: Bone_R01_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5066325874824522130
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6479459403163569466}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.19224808, y: 0.7787423, z: 0.57796025, w: -0.15021005}
+  m_LocalPosition: {x: -0.037865, y: -0.029243, z: -0.08598}
+  m_LocalScale: {x: 1, y: 0.999999, z: 1.000001}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 849188134871167387}
+  m_Father: {fileID: 5544470878764723503}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7019370835680385375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6479459403163569466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_R01_Cleric
+--- !u!1 &6486562291585901465
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4382199690220273275}
+  - component: {fileID: 229238348302333895}
+  m_Layer: 0
+  m_Name: Bone_C02_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4382199690220273275
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6486562291585901465}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0012600005, y: 0.003413001, z: 0.046206016, w: 0.9989253}
+  m_LocalPosition: {x: -0.090129, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2834133401745296754}
+  m_Father: {fileID: 6594429831671351448}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &229238348302333895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6486562291585901465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_C01_Cleric/Bone_C02_Cleric
+--- !u!1 &6996866421215538738
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4382620023983684636}
+  - component: {fileID: 4349945976684195286}
+  m_Layer: 0
+  m_Name: Bone_R09_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4382620023983684636
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6996866421215538738}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.21866004, y: 0.6789751, z: -0.19854903, w: 0.6721301}
+  m_LocalPosition: {x: -0.090205, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 102850085732074447}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4349945976684195286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6996866421215538738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_R01_Cleric/Bone_R02_Cleric/Bone_R03_Cleric/Bone_R09_Cleric
+--- !u!1 &7035990515138926531
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5996462224318381671}
+  - component: {fileID: 1299548879451328735}
+  m_Layer: 0
+  m_Name: Bone_R07_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5996462224318381671
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7035990515138926531}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.25863305, y: 0.69160503, z: -0.26959106, w: 0.6181521}
+  m_LocalPosition: {x: -0.155523, y: -0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4504849542155042897}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1299548879451328735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7035990515138926531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_R01_Cleric/Bone_R02_Cleric/Bone_R03_Cleric/Bone_R04_Cleric/Bone_R07_Cleric
+--- !u!1 &7103104740957959702
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3988865446649904463}
+  - component: {fileID: 2048873603304266674}
+  m_Layer: 0
+  m_Name: Bone_L06_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3988865446649904463
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7103104740957959702}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.21866004, y: 0.6789751, z: 0.19854903, w: 0.6721301}
+  m_LocalPosition: {x: -0.090205, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8778440506566588340}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2048873603304266674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7103104740957959702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_L01_Cleric/Bone_L02_Cleric/Bone_L03_Cleric/Bone_L06_Cleric
+--- !u!1 &7192293893701242286
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6764155517455624953}
+  - component: {fileID: 363602510999359740}
+  m_Layer: 0
+  m_Name: Bone_C06_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6764155517455624953
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7192293893701242286}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.5487763, y: 0.5401304, z: -0.4321493, w: 0.4694153}
+  m_LocalPosition: {x: -0.087931, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2834133401745296754}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &363602510999359740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7192293893701242286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_C01_Cleric/Bone_C02_Cleric/Bone_C03_Cleric/Bone_C06_Cleric
+--- !u!1 &7287381037819183413
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7474654762073513673}
+  - component: {fileID: 3641817569087623749}
+  m_Layer: 0
+  m_Name: Bone_L09_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7474654762073513673
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7287381037819183413}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.65722, y: 0.160607, z: 0.723014, w: 0.139707}
+  m_LocalPosition: {x: -0.155523, y: -0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1331236805383972004}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3641817569087623749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7287381037819183413}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_L01_Cleric/Bone_L02_Cleric/Bone_L03_Cleric/Bone_L08_Cleric/Bone_L09_Cleric
+--- !u!1 &7392487610448600648
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5544470878764723503}
+  - component: {fileID: 3543401702600771808}
+  m_Layer: 0
+  m_Name: Bip01 Pelvis_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5544470878764723503
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7392487610448600648}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.5, y: 0.5, z: 0.5, w: 0.5}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8717812864935804139}
+  - {fileID: 4858657925439899527}
+  - {fileID: 6594429831671351448}
+  - {fileID: 5066325874824522130}
+  - {fileID: 9192156364469379927}
+  m_Father: {fileID: 3009033836538603333}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3543401702600771808
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7392487610448600648}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric
+--- !u!1 &7422088789793647222
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7310946801128192081}
+  - component: {fileID: 1051230293423058783}
+  m_Layer: 0
+  m_Name: Bip01 R Calf_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7310946801128192081
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7422088789793647222}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: 0.0008279997, w: 0.99999964}
+  m_LocalPosition: {x: -0.229137, y: -0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8596451626335716372}
+  m_Father: {fileID: 4858657925439899527}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1051230293423058783
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7422088789793647222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bip01 R Thigh_Cleric/Bip01 R Calf_Cleric
+--- !u!1 &7488879731682274359
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8717812864935804139}
+  - component: {fileID: 1293476310394238212}
+  m_Layer: 0
+  m_Name: Bip01 L Thigh_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8717812864935804139
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7488879731682274359}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.042986978, y: 0.9967305, z: -0.0063789967, w: 0.06811597}
+  m_LocalPosition: {x: 0, y: 0, z: 0.048832}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8334560610016150419}
+  m_Father: {fileID: 5544470878764723503}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1293476310394238212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7488879731682274359}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bip01 L Thigh_Cleric
+--- !u!1 &7546085700226419024
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 183179856272546035}
+  - component: {fileID: 8583711654240420863}
+  m_Layer: 0
+  m_Name: Bip01 R Forearm_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &183179856272546035
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7546085700226419024}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0, z: 0.031020993, w: 0.99951875}
+  m_LocalPosition: {x: -0.130474, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7248944750425695695}
+  m_Father: {fileID: 4970825770329624928}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8583711654240420863
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7546085700226419024}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric/Bip01 Neck_Cleric/Bip01
+    R Clavicle_Cleric/Bip01 R UpperArm_Cleric/Bip01 R Forearm_Cleric
+--- !u!1 &8063346705632329057
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6594429831671351448}
+  - component: {fileID: 7252319564255231800}
+  m_Layer: 0
+  m_Name: Bone_C01_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6594429831671351448
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8063346705632329057}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00010799997, y: -0.0007769998, z: 0.9777288, w: 0.20987095}
+  m_LocalPosition: {x: -0.036188, y: -0.085711, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4382199690220273275}
+  m_Father: {fileID: 5544470878764723503}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7252319564255231800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8063346705632329057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Pelvis_Cleric/Bone_C01_Cleric
+--- !u!1 &8481409294042174848
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5256640267245901775}
+  - component: {fileID: 3815628278768201279}
+  m_Layer: 0
+  m_Name: Player_cleric_priest_master
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5256640267245901775
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8481409294042174848}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8289283232226214971}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3815628278768201279
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8481409294042174848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Player_cleric_priest_master
+--- !u!1 &9018070864845018863
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4341474098925919005}
+  - component: {fileID: 1557081021544756418}
+  m_Layer: 0
+  m_Name: Bip01 Spine1_Cleric
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4341474098925919005
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9018070864845018863}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: 0.08715597, w: 0.99619466}
+  m_LocalPosition: {x: -0.075057, y: -0.000059, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1348956518903384383}
+  m_Father: {fileID: 5652468103358407844}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1557081021544756418
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9018070864845018863}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip01_Cleric/Bip01 Spine_Cleric/Bip01 Spine1_Cleric
+--- !u!1 &9130363770564228828
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1593878685684288757}
+  - component: {fileID: 1813581474300776978}
+  m_Layer: 0
+  m_Name: Player_cleric_priest_master
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1593878685684288757
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9130363770564228828}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4217201773934031606}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &1813581474300776978
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9130363770564228828}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 3e1edd7e3524c804a87ce086ed5ef1bf, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 1
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 4300000, guid: 230dce6a16a3de2498092e25475b628d, type: 2}
+  m_Bones:
+  - {fileID: 4341474098925919005}
+  - {fileID: 7252851751355898235}
+  - {fileID: 7359528941089184711}
+  - {fileID: 5652468103358407844}
+  - {fileID: 1104355406002873101}
+  - {fileID: 1348956518903384383}
+  - {fileID: 8016859273421440093}
+  - {fileID: 5544470878764723503}
+  - {fileID: 8717812864935804139}
+  - {fileID: 4858657925439899527}
+  - {fileID: 8334560610016150419}
+  - {fileID: 4970825770329624928}
+  - {fileID: 7135226617234164355}
+  - {fileID: 7310946801128192081}
+  - {fileID: 9192156364469379927}
+  - {fileID: 1741661850537900439}
+  - {fileID: 8778440506566588340}
+  - {fileID: 1331236805383972004}
+  - {fileID: 6452347465569105094}
+  - {fileID: 5066325874824522130}
+  - {fileID: 849188134871167387}
+  - {fileID: 102850085732074447}
+  - {fileID: 4504849542155042897}
+  - {fileID: 8596451626335716372}
+  - {fileID: 4722583465314961914}
+  - {fileID: 4169546096484208449}
+  - {fileID: 183179856272546035}
+  - {fileID: 6811642747646458340}
+  - {fileID: 7248944750425695695}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 4341474098925919005}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1

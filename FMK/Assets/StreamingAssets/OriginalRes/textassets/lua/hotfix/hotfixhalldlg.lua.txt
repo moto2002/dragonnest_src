@@ -1,0 +1,175 @@
+--
+--  HotfixHallDlg.lua
+--  Created by kaguraliu on 2016/06/06 17:51:15
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+require "XSystemActivity_pb.lua"
+require "LuaNextDayReward_data.lua"
+require "LuaBackflowDlg.lua"
+
+HallDlg={}
+local this = HallDlg
+local m_go
+-- local m_btn_nextday
+
+--local token = 0
+
+function HallDlg.BeforeRefresh(go)
+	--Go = go
+	-- m_btn_nextday= go.transform:Find("_canvas/SecondMenuFrame/SecondMenu/SysGridV2/SysGNextDayReward").gameObject
+	-- print("hall=> "..go.name.." m_btn: "..tostring(IsNil(m_btn_nextday)))
+	--Hotfix.AttachSysRedPointRelative(46, 38, false)
+	--Hotfix.AttachSysRedPointRelative(46, 39, true)
+
+	-- require reward list
+	--local msg = XSystemActivity_pb.LoginRewardReq()
+	--local pb_data = msg:SerializeToString()  
+	if nil ~= pb_data then
+	--print("--------tttttttttttttttttttttt------------ ")
+		--Hotfix.SendLuaRPC(49761, pb_data, this.OnLoginRewardRep, this.OnLoginRewardErr)
+	end
+	-- if not IsNil(go) then
+	-- 	LuaNextDayReward_data.SetHallDlg(this)
+	-- else
+	-- 	print("BeforeRefresh: HallDlg.BeforeRefresh is nil lua script ")
+	-- end
+	
+	--token = Hotfix.LuaLoop(1000,0,this.OnLoginRewardErr)
+	--Hotfix.LuaWait(5000,this.TimeOut)
+	return false
+end
+
+
+function HallDlg.AfterRefresh(go)
+	 if not IsNil(go) then
+	 	local str = "AfterRefresh=>  "..go.name
+	 	--this.RefreshNextDayIcons() --旧的
+	 	m_go = go;
+	 	print(str)
+	 	this.ShowBackflowBtn()
+	 	--print("xxxxxxxxxx level:"..LuaGameInfo.single.name.." coin:"..LuaGameInfo.single.coin.." energy:"..LuaGameInfo.single.energy)
+	else
+		print("AfterRefresh: HallDlg.AfterRefresh is nil lua script ")
+	end
+	return false
+end
+
+--刷新回流按钮状态
+function HallDlg.ShowBackflowBtn()
+	--print("HallDlg.ShowBacflowBtn")
+
+	--界面没打开不刷新
+	local isIsVisible = Hotfix.CallSingleMethod("UI.XMainInterface",true,false,"IsVisible")
+	print("isIsVisible = "..tostring(isIsVisible))
+	if isIsVisible == false then return end
+		
+	if IsNil(m_go) then return end
+
+	local tra = m_go.transform:Find("_canvas/SecondMenuFrame/SecondMenu/H2/SysGridH2_2/SysKBackflow")
+	if IsNil(tra) then return end
+
+	local isOpen = Hotfix.CallSingleMethod("XGameSysMgr",true,false,"IsSystemOpen",580) --回流活动的总系统id,c#中还没有，到时候加上
+	print("----------------------------------------ShowBacflowBtn isOpen = "..tostring(isOpen))
+	if isOpen == true then
+		tra.gameObject:SetActive(true)
+		Hotfix.SetClickCallback(tra.gameObject,this.OnClickBackflowBtn)
+		--print("按钮已经设成了true")
+		local behaviour = Hotfix.GetSingleMember("UI.XMainInterface","uiBehaviour",true,false,false)
+		if behaviour ~= nil then
+			local sysListH2 = behaviour.m_SysListH2
+			if not IsNil(m_SysListH2) then
+				print("sysListH2 Refresh")
+				m_SysListH2:Refresh()
+			else 
+				print("sysListH2 IsNil")
+			end
+		else
+			print("behaviour is nil")
+		end
+	else
+		Hotfix.SetClickCallback(tra.gameObject,this.OnClickNil)
+		tra.gameObject:SetActive(false)
+	end
+end
+
+--点击回流按钮
+function HallDlg.OnClickBackflowBtn(go)
+	print("HallDlg.OnClickBackflowBtn")
+
+	--print("------------------------------------------------------------------IsLoad = "..tostring(LuaBackflowDlg.IsLoad()))
+
+
+	LuaUIManager.Instance:Load("UI/Hall/BackflowDlg")
+end
+
+function HallDlg.OnClickNil(go)
+	print("HallDlg.OnClickNil")
+end
+--
+function HallDlg.OnLoginRewardRep(data,length)
+--print("--------req      tttttttttttttttttttttt------------ ")
+	local msg = XSystemActivity_pb.LoginRewardRet()
+	if nil ~= msg then
+		msg:ParseFromString(data,length)
+
+		local _redpoint = false
+
+		for i = 1,#msg.rewards do
+			local item = msg.rewards[i]
+			if nil ~= item then
+				if 2 == item.state then
+					_redpoint = true
+					break
+				end
+			end
+		end 
+		
+		--Hotfix.ForceUpdateSysRedPointImmediately(460, _redpoint)
+
+	end
+end
+
+function HallDlg.OnLoginRewardErr(data)
+	print("Lua Get Login Reward List Error")
+end
+
+function  HallDlg.TimeOut( ... )
+	print("time out")
+	--Hotfix.RemoveTimer(token)
+end
+
+
+--五日奖励icon和红点
+-- function HallDlg.RefreshNextDayIcons()
+-- 	local loginday,two,five,three,seven=LuaNextDayReward_data.GetInfo()
+-- 	print("hall print: "..loginday.." 2:"..two.." 5:"..five.." 3:"..three.." 7:"..seven)
+-- 	if not IsNil(m_btn_nextday) then
+-- 		if seven >= 3 then
+-- 			m_btn_nextday:SetActive(false)
+-- 			Hotfix.SetNextDayShow(false)
+-- 		else
+-- 			m_btn_nextday:SetActive(true)
+-- 			Hotfix.SetNextDayShow(true)
+-- 		end
+
+-- 		local redp = m_btn_nextday.transform:Find("RedPoint").gameObject
+-- 		if three == 2 or seven == 2 then
+-- 			redp:SetActive(true)
+-- 		else
+-- 			redp:SetActive(false)
+-- 		end
+
+-- 		local p = m_btn_nextday.transform:Find("P").gameObject:GetComponent("UISprite")
+-- 		local t = m_btn_nextday.transform:Find("T").gameObject:GetComponent("UILabel")
+-- 		if three <= 2 then
+-- 			 p.spriteName="ICON-XT-srjl"
+-- 			 t.text="三日奖励"
+-- 		else
+-- 			p.spriteName="ICON-XT-qrjl"
+-- 			t.text="七日奖励"
+-- 		end
+-- 	else
+-- 		print("xxxxxxxxxxxxxx  m_btn_nextday is nil xxxxxxxxxxxxx")
+-- 	end
+-- end

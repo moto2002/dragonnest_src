@@ -1,0 +1,24 @@
+require "HotfixGlobal.lua"
+
+--generate by ProtoGen at date: 2017/1/19 20:50:54
+
+--读取表格
+function ReadFashionComposeSetTable(table)
+	local reader = Hotfix.LuaTableBin(table)
+	if not IsNil(reader) then
+		local rows = {}
+		local lineCount = reader:ReadInt32()
+		for i = 1, lineCount, 1 
+		do
+			rows[i] = {};	
+			rows[i].Type = reader:ReadUInt32()
+			rows[i].LevelSeal = reader:ReadUInt32()
+			rows[i].Time = ReadStringSeq(reader,4)
+			rows[i].FashionSet = ReadUIntSeq(reader,2)
+
+		end
+		Hotfix.ReturnableStream(reader)
+		return rows
+	end
+	return nil
+end

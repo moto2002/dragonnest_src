@@ -1,0 +1,512 @@
+--
+--  LuaFashionComposeDlg.lua.lua
+--  Created by Administrator on 2016/12/16 04:37:20
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+require "XFashionCompose_pb.lua"
+require "LuaFashionComposeData.lua"
+
+
+LuaFashionComposeDlg={}
+local this = LuaFashionComposeDlg
+
+-- ui objects
+local Go
+local m_go_close
+local m_scrollview
+local m_wrapcontent
+
+local m_snapshot
+
+local m_compose1Go
+local m_compose2Go
+local m_compose1Close
+local m_compose2Close
+local m_view
+local m_shop
+local m_help
+
+local m_composeGo
+
+local m_resultFrame
+local m_resultGo
+local m_resultOK
+local m_resultS
+local m_resultText
+
+local m_selector
+local m_droplist
+local m_dropclose
+local m_selecttext
+
+local m_dropitempool
+local m_value2string = {}
+
+-- logical variables
+local m_compose1
+--local m_compose1pos
+local m_compose2
+
+
+local filter 
+local items
+
+local dropItemCount = 0
+
+local page_count = 16
+local drop_perrow = 2
+local item_access_flag = false 
+
+--called by MonoBehaviour.Awake
+function LuaFashionComposeDlg.Awake(go)
+	print("LuaFashionComposeDlg.Awake")
+	Go = go
+
+	m_go_close = go.transform:Find("Close").gameObject
+	local  t = go.transform:Find("Panel").gameObject
+	m_scrollview = t:GetComponent("UIScrollView")
+
+	m_wrapcontent = go.transform:Find("Panel/WrapContent").gameObject
+	Hotfix.InitWrapContent(m_wrapcontent, this.WrapContentItemUpdated)
+
+	m_snapshot = go.transform:Find("TargetPic/CharacterFrame/Snapshot"):GetComponent("UIDummy")
+
+	m_compose1Go = go.transform:Find("ComposeFrame/ComposeItem1/Icon").gameObject
+	m_compose2Go = go.transform:Find("ComposeFrame/ComposeItem2/Icon").gameObject
+	m_composeGo = go.transform:Find("ComposeFrame/DoCompose").gameObject
+	m_compose1Close = go.transform:Find("ComposeFrame/ComposeItem1/Close").gameObject
+	m_compose2Close = go.transform:Find("ComposeFrame/ComposeItem2/Close").gameObject
+	m_view = go.transform:Find("BtnView").gameObject
+	m_shop = go.transform:Find("BtnShop").gameObject
+	m_help = go.transform:Find("Help").gameObject
+
+	m_resultFrame = go.transform:Find("ResultFrame").gameObject
+	m_resultGo = go.transform:Find("ResultFrame/Bg/ResultItem").gameObject
+	m_resultOK = go.transform:Find("ResultFrame/Bg/OK").gameObject
+	m_resultS = go.transform:Find("ResultFrame/Bg/SuperS").gameObject
+	m_resultText = go.transform:Find("ResultFrame/Bg/ResultName"):GetComponent("UILabel")
+
+	--dropbox
+	m_selector = go.transform:Find("ComboBox/Difficulty").gameObject
+	m_droplist = go.transform:Find("ComboBox/Difficulty/DropList").gameObject
+	m_dropclose = go.transform:Find("ComboBox/Difficulty/DropList/Close").gameObject
+	m_selecttext = go.transform:Find("ComboBox/Difficulty/SelectedText"):GetComponent("UILabel")
+
+	m_droplist:SetActive(false)
+
+	local t =  go.transform:Find("ComboBox/Difficulty/DropList/ItemTpl")
+	m_dropitempool = Hotfix.SetupPool(t.parent.gameObject, t.gameObject, 10)
+
+end
+
+function LuaFashionComposeDlg.Start()
+	print("LuaFashionComposeDlg.start")
+
+	Hotfix.SetClickCallback(m_go_close,this.Close)
+	Hotfix.SetClickCallback(m_help, this.OnHelp)
+	Hotfix.SetClickCallback(m_compose1Close, this.ReturnItem1)
+	Hotfix.SetClickCallback(m_compose2Close, this.ReturnItem2)
+
+	Hotfix.SetClickCallback(m_compose1Go, this.OnComposeItemClick1)
+	Hotfix.SetClickCallback(m_compose2Go, this.OnComposeItemClick2)
+	Hotfix.SetClickCallback(m_composeGo, this.DoCompose)
+	Hotfix.SetClickCallback(m_resultOK, this.ResultOK)
+	Hotfix.SetClickCallback(m_view, this.OnViewClick)
+	Hotfix.SetClickCallback(m_shop, this.OnShopClick)
+
+	Hotfix.SetClickCallback(m_selector, this.OnSelectorClick)
+	Hotfix.SetClickCallback(m_dropclose, this.OnDropCloseClick)
+
+	this.AddDropItem("头部", 0)
+	this.AddDropItem("上衣", 1)
+	this.AddDropItem("裤子", 2)
+	this.AddDropItem("手套", 3)
+	this.AddDropItem("鞋子", 4)
+	this.AddDropItem("主武器", 5)
+	this.AddDropItem("副武器", 6)
+	this.AddDropItem("全部", -1)
+
+	this.SetSelect(-1)
+
+	LuaFashionComposeData.Init()
+	--this.AddDropItem("翅膀", 1)
+	--this.AddDropItem("尾巴", 5)
+	--this.AddDropItem("纹身", 0)
+end
+
+function LuaFashionComposeDlg.OnHelp( ... )
+	-- body
+	-- local o1 = Hotfix.GetEnumType("XSysDefine","XSys_GameMall_Diamond")
+
+	Hotfix.CallSingleMethod("UI.XCommonHelpTipView",true,false,"ShowHelp",162)
+end
+
+function LuaFashionComposeDlg.OnEnable()
+	print("LuaFashionComposeDlg.OnEnable")
+end
+
+function LuaFashionComposeDlg.OnDisable()
+	print("LuaFashionComposeDlg.OnDisable")
+end
+
+function LuaFashionComposeDlg.OnDestroy()
+	print("LuaFashionComposeDlg.OnDestroy")
+end
+
+function LuaFashionComposeDlg.OnShow()
+	print("LuaFashionComposeDlg.OnShow")
+
+	m_compose1 = "0"
+	m_compose2 = "0"
+	
+	LuaFashionComposeData.m_compose1pos = -1
+	LuaFashionComposeData.m_compose2pos = -1
+
+	filter = -1
+
+	this.UpdateBag()
+
+	m_resultFrame:SetActive(false)
+
+	Hotfix.DrawItemView(m_compose1Go.transform.parent.gameObject, 0, 0, false)
+	Hotfix.DrawItemView(m_compose2Go.transform.parent.gameObject, 0, 0, false)
+
+	m_compose1Close:SetActive(false)
+	m_compose2Close:SetActive(false)
+
+	dropItemCount = 0
+	m_dropitempool:ReturnAll()
+   
+	Hotfix.CallDocumentMethod("ShowGetItemDocument", true, "SetForbidByLua", true)
+
+	Hotfix.EnableMainDummy(true, m_snapshot)
+
+	--FashionSuitTable.RowData suitData = _doc.GetSuitData(_selectedSuit);
+	local suitData = Hotfix.CallDocumentMethod("FashionDocument", true, "GetSuitData", 10)
+	--X3DAvatarMgr.singleton.OnFashionSuitChanged(XEntityMgr.singleton.Player, suitData);
+
+	local player = Hotfix.GetSingleMember("XEntityMgr", "Player", true, false, false)
+	Hotfix.CallSingleMethod("X3DAvatarMgr", true, false, "OnFashionSuitChanged", player, suitData)
+
+end
+
+--关闭界面的入口
+function LuaFashionComposeDlg.Close( ... )
+
+	this.CloseSelf()
+
+	local  fashion = Hotfix.GetSingleMember("UI.ItemSystemDlg","_FashionBagHandler",true,true,false)
+  	if fashion ~= nil then
+   		fashion:StackRefresh()
+  	else
+   	print("fashion is nil")
+  	end
+
+	local  characterInfo = Hotfix.GetSingleMember("UI.ItemSystemDlg","_InfoView",true,true,false)
+  	if characterInfo ~= nil then
+   		characterInfo:StackRefresh()
+	end
+
+	LuaUIManager.Instance:Destroy("UI/GameSystem/FashionComposeDlg")
+
+end
+
+function LuaFashionComposeDlg.OnViewClick(go)
+	LuaUIManager.Instance:Load("UI/GameSystem/FashionComposeListDlg")
+end
+
+function LuaFashionComposeDlg.OnShopClick(go)
+	--Hotfix.CallSingleMethod("UI.UiUtility", true, false, "ShowItemAccess", 199, this.nouse)
+	--GameMallDlg.singleton.ShowMall(XSysDefine.XSys_GameMall_Diamond, MallType.FASHION);
+
+	this.CloseSelf()
+	LuaUIManager.Instance:Destroy("UI/GameSystem/FashionComposeDlg")
+
+	local o1 = Hotfix.GetEnumType("XSysDefine","XSys_GameMall_Diamond")
+	local o2 = Hotfix.GetEnumType("MallType","FASHION")
+	Hotfix.CallSingleMethod("GameMallDlg",true,false,"ShowMall",o1, o2)
+
+	--Hotfix.CallSingleMethod("GameMallDlg", true, false, "ShowMall", XSysDefine.IntToEnum(650), MallType.IntToEnum(4))
+end
+
+function LuaFashionComposeDlg.CloseSelf()
+	Hotfix.EnableMainDummy(false, nil)
+
+	Hotfix.CallDocumentMethod("ShowGetItemDocument", true, "SetForbidByLua", false)
+
+	local player = Hotfix.GetSingleMember("XEntityMgr", "Player", true, false, false)
+	Hotfix.CallSingleMethod("X3DAvatarMgr", true, false, "OnFashionChanged", player)
+end
+
+function LuaFashionComposeDlg.WrapContentItemUpdated(t, index)
+	if(index < items.Count and index >= 0) 
+	then
+
+		local realIndex = -1
+		local goIndex = -1
+
+		if(m_compose1 == "0" and m_compose2 == "0")
+		then
+			realIndex = index
+		else
+			for i = 0, items.Count - 1, 1
+			do
+				local uid = Hotfix.GetObjectString(items[i], "uid")
+				if(uid ~= m_compose1 and uid ~= m_compose2)
+				then 
+					goIndex = goIndex + 1
+					if(goIndex == index)
+					then
+						realIndex = i
+						break
+					end
+				end
+			end
+		end
+
+		if(realIndex ~= -1)
+		then
+			Hotfix.DrawItemView(t.gameObject, items[realIndex].itemID, 1, false)
+
+			local icon = t:FindChild("Icon").gameObject
+			local iconsprite = icon:GetComponent("UISprite")
+
+			Hotfix.SetClickCallback(icon, this.OnItemClick)
+			iconsprite.sid = Hotfix.GetObjectString(items[realIndex],"uid")
+		else
+			Hotfix.DrawItemView(t.gameObject, 0, 0, false)
+		end
+	else
+		Hotfix.DrawItemView(t.gameObject, 0, 0, false)
+	end
+end
+
+function LuaFashionComposeDlg.OnItemClick(go)
+	print("On item click")
+
+	local iconsprite = go:GetComponent("UISprite")
+	local uuid = iconsprite.sid
+
+	print("uuid"..uuid)
+
+	if  m_compose1 == "0" then
+		for i = 0, items.Count - 1, 1
+		do			
+			if(Hotfix.GetObjectString(items[i],"uid") == uuid)
+			then
+				local eData = Hotfix.CallDocumentStaticMethod("XBagDocument", true, "GetFashionConf", items[i].itemID)
+
+				if(LuaFashionComposeData.m_compose2pos == -1 or eData.EquipPos == LuaFashionComposeData.m_compose2pos) then
+					Hotfix.DrawItemView(m_compose1Go.transform.parent.gameObject, items[i].itemID, 1, false)
+					m_compose1 = uuid
+					m_compose1Close:SetActive(true)
+					LuaFashionComposeData.m_compose1pos = eData.EquipPos
+				else
+				 	Hotfix.LuaShowSystemTip("只能使用同一部位的时装进行合成")
+				end
+
+				this.SetSelect(eData.EquipPos)
+				break
+			end
+		end
+	elseif m_compose2 == "0" then
+		for i = 0, items.Count - 1, 1
+		do
+			if(Hotfix.GetObjectString(items[i],"uid") == uuid)
+			then
+				local eData = Hotfix.CallDocumentStaticMethod("XBagDocument", true, "GetFashionConf", items[i].itemID)
+
+				if(eData.EquipPos == LuaFashionComposeData.m_compose1pos) then
+					Hotfix.DrawItemView(m_compose2Go.transform.parent.gameObject, items[i].itemID, 1, false)
+					m_compose2 = uuid
+					LuaFashionComposeData.m_compose2pos = LuaFashionComposeData.m_compose1pos
+					m_compose2Close:SetActive(true)
+				else
+					Hotfix.LuaShowSystemTip("只能使用同一部位的时装进行合成")
+				end
+
+				break
+			end
+		end
+	else
+		print("all have items")
+	end	 
+
+	Hotfix.SetWrapContentCount(m_wrapcontent, math.max(items.Count, page_count), true)
+end
+
+function LuaFashionComposeDlg.ReturnItem1()
+	m_compose1 = "0"
+	LuaFashionComposeData.m_compose1pos = -1
+	Hotfix.DrawItemView(m_compose1Go.transform.parent.gameObject, 0, 0, false)
+	m_compose1Close:SetActive(false)
+
+	Hotfix.SetWrapContentCount(m_wrapcontent, math.max(items.Count, page_count), true)
+end
+
+function LuaFashionComposeDlg.ReturnItem2()
+	m_compose2 = "0"
+	LuaFashionComposeData.m_compose2pos = -1
+	Hotfix.DrawItemView(m_compose2Go.transform.parent.gameObject, 0, 0, false)
+	m_compose2Close:SetActive(false)
+
+	Hotfix.SetWrapContentCount(m_wrapcontent, math.max(items.Count, page_count), true)
+end
+
+function LuaFashionComposeDlg.OnComposeItemClick1(go)
+	-- body
+	if(m_compose1 ~= "0") then
+		Hotfix.LuaShowItemTooltipDialogByUID(m_compose1, go)
+	end
+end
+
+function LuaFashionComposeDlg.OnComposeItemClick2(go)
+
+	if(m_compose2 ~= "0") then
+		Hotfix.LuaShowItemTooltipDialogByUID(m_compose2, go)
+	end
+end
+
+function LuaFashionComposeDlg.DoCompose()
+
+	if(m_compose1 ~= "0" and m_compose2 ~= "0")
+	then
+		local msg = XFashionCompose_pb.FashionComposeArg()
+	   	msg.uid1 = m_compose1
+	   	msg.uid2 = m_compose2
+	   
+	   	local pb_data = msg:SerializeToString()
+	   	TestProtol.data = pb_data
+	   	if TestProtol.data ~= nil 
+	   	then
+			Hotfix.SendLuaRPC(46372, TestProtol.data, this.OnCompose, this.OnErr)
+		end
+	end
+end
+
+function LuaFashionComposeDlg.OnErr( ... )
+ 	print("lua fashion compose OnErr!")
+end
+
+function LuaFashionComposeDlg.OnCompose(data,length)
+	local  msg = XFashionCompose_pb.FashionComposeRes()
+	if msg ~= nil then
+		msg:ParseFromString(data,length)
+		print("errorcode is: "..tostring(msg.result))
+		if msg.result == 0 then
+		--if msg.result < 1000000 then
+			--Hotfix.LuaShowSystemTip("合成成功")
+
+			this.UpdateBag()
+
+			m_compose1 = "0"
+			LuaFashionComposeData.m_compose1pos = -1
+			Hotfix.DrawItemView(m_compose1Go.transform.parent.gameObject, 0, 0, false)
+			m_compose1Close:SetActive(false)
+
+			m_compose2 = "0"
+			LuaFashionComposeData.m_compose2pos = -1
+			Hotfix.DrawItemView(m_compose2Go.transform.parent.gameObject, 0, 0, false)
+			m_compose2Close:SetActive(false)
+
+			for i = 0, items.Count - 1, 1
+			do
+				if( msg.uid == Hotfix.GetObjectString(items[i],"uid")) then
+
+					m_resultFrame:SetActive(true)
+
+					Hotfix.DrawItemView(m_resultGo, items[i].itemID, 1, false)
+
+					local itemData = Hotfix.CallDocumentStaticMethod("XBagDocument", true, "GetItemConf", items[i].itemID)
+
+					print("strs: "..tostring(itemData.ItemName[0]))
+
+					-- UiUtility.singleton.ChooseProfString(rowData.ItemName);
+					local resultName = Hotfix.CallSingleMethod("UI.UiUtility", true, false, "ChooseProfString", itemData.ItemName, 0)
+					print(resultName)
+					m_resultText.text = resultName
+
+					if(itemData.ItemQuality >= 4) then
+						m_resultS:SetActive(true)
+					else
+						m_resultS:SetActive(false)
+					end
+				end
+			end
+		else
+			Hotfix.LuaShowSystemTipErrCode(msg.result)
+		end
+	end
+end
+
+function LuaFashionComposeDlg.ResultOK()
+	m_resultFrame:SetActive(false)
+end
+
+function LuaFashionComposeDlg.OnDropCloseClick()
+	m_droplist:SetActive(false)
+end
+
+function LuaFashionComposeDlg.OnSelectorClick( ... )
+	-- body
+	m_droplist:SetActive(true)
+end
+
+function LuaFashionComposeDlg.AddDropItem(text, value)
+	local item = m_dropitempool:FetchGameObject()
+
+	local row = dropItemCount %  drop_perrow
+	local col = math.floor(dropItemCount / drop_perrow)
+
+	--local col,row = math.modf(dropItemCount/drop_perrow)
+
+	item.transform.localPosition = m_dropitempool.TplPos + Vector3(row * m_dropitempool.TplWidth, - col * m_dropitempool.TplHeight)
+
+	local sp = item:GetComponent("UISprite")
+	--sp.uid = value
+	sp.sid = tostring(value)
+	Hotfix.SetClickCallback(item, this.OnDropItemClick)
+	local lb = item.transform:FindChild("ItemText"):GetComponent("UILabel")
+	lb.text = text
+
+	m_value2string[value] = text
+
+	dropItemCount = dropItemCount + 1 
+end
+
+function LuaFashionComposeDlg.OnDropItemClick(go)
+	local sp = go:GetComponent("UISprite")
+
+	m_selecttext.text = m_value2string[tonumber(sp.sid)]
+	m_droplist:SetActive(false)
+
+	filter = tonumber(sp.sid)
+	this.UpdateBag()
+
+end
+
+function LuaFashionComposeDlg.SetSelect(value)
+	-- body
+
+	local text = m_value2string[value]
+
+	if(text ~= nil) then
+		m_selecttext.text = text
+		m_droplist:SetActive(false)
+
+		filter = value
+		this.UpdateBag()
+	end
+end
+
+function LuaFashionComposeDlg.UpdateBag()
+	items = Hotfix.CallDocumentMethod("FashionDocument", true, "GetFashionInBag", filter, true)
+	Hotfix.SetWrapContentCount(m_wrapcontent, math.max(items.Count, page_count), true)
+end
+
+function LuaFashionComposeDlg.GetCompose1Pos()
+	--print("Inside func:" .. tostring(LuaFashionComposeData.m_compose1pos))
+	return LuaFashionComposeData.m_compose1pos
+end
+
+

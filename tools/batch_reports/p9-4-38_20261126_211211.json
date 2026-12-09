@@ -1,0 +1,36 @@
+{
+ "manifest": "tools/manifests/p9-4-38.json",
+ "ok": false,
+ "elapsed_sec": 7.4,
+ "results": [
+  {
+   "job": "批1 音频全库补全（monster+player+UI+MonsterPatch1+Cutscene，VO codec 不支持已移除）",
+   "type": "sounds",
+   "ok": true,
+   "entries": 2645,
+   "by_bank": {
+    "Cutscene.bank": 168,
+    "legacy": 1427,
+    "player.bank": 675,
+    "MonsterPatch1.bank": 247,
+    "UI.bank": 128
+   }
+  },
+  {
+   "job": "批1b 全库贴图扫描验证（不限前缀，限 400 张）",
+   "type": "textures",
+   "ok": false,
+   "scanned": 55,
+   "done": 54,
+   "skipped": 0,
+   "failed": 1,
+   "failures": [
+    {
+     "name": "Font Texture",
+     "err": "ValueError No image data found"
+    }
+   ],
+   "out": "C:\\Users\\moto2\\Desktop\\game_src\\dragonnest_src\\FMK\\Assets\\StreamingAssets\\OriginalRes\\textures_lib"
+  }
+ ]
+}

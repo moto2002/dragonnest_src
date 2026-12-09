@@ -1,0 +1,30 @@
+--
+--  HotfixNet.lua
+--  Created by huailiang.peng on 2016/03/14 11:35:35
+--
+
+HotfixNet = {}
+local this = HotfixNet
+
+function HotfixNet.BeforeNet(udid,body)
+	if udid == 6469 then
+		print("daily task interupt by lua 6469")
+		Hotfix.LuaMessageBox("网络消息6469")
+		return true
+	elseif udid == 199946 then
+		return false
+	end
+	return false
+end
+
+
+function HotfixNet.AfterNet(udid,body)
+	--print(udid)
+	--this.PrintNet(udid)
+	return false
+end
+
+
+function HotfixNet.PrintNet(udid)
+	print("test udid: "..udid)
+end

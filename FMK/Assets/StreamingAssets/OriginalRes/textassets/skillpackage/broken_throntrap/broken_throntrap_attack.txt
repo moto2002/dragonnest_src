@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Broken_throntrap_attack</Name>
+  <TypeToken>3</TypeToken>
+  <NeedTarget>false</NeedTarget>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Broken_throntrap/Broken_throntrap_attack</Clip>
+      <Channel>SkillCombine</Channel>
+    </XAudioData>
+  </Audio>
+  <Combined>
+    <XCombinedData>
+      <Name>Broken_throntrap_attack_start</Name>
+      <End>1</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Broken_throntrap_attack_end</Name>
+      <End>1.7</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.7</Not_Move_End>
+    <CanCancelAt>2.7</CanCancelAt>
+  </Logical>
+  <CoolDown>4</CoolDown>
+  <Time>2.7</Time>
+  <Cast_Range_Upper>2</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

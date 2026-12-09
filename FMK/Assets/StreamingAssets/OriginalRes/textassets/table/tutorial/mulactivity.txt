@@ -1,0 +1,16 @@
+start tutorial
+
+step 开放多人活动
+scond nostackui
+scond inlevel 1
+scond MainUI
+directsys 55
+econd SysOpened
+
+--step 点击多人活动
+--scond inlevel 1
+--forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel2/SysGridV1/SysBMulActivity 1.5
+--internaldelay 0.2
+--text 点击这里进入多人活动 -200 0
+
+end tutorial

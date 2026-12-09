@@ -1,0 +1,27 @@
+
+func:notice1
+showcutscene CutScene/cutscene_generalshow 112.21 8 32.72 90 92507
+
+func:opendoor4_2
+opendoor Door
+
+func:Blockwall
+opendoor Blockwall
+
+func:TransferWall
+opendoor TransferWall on
+
+func:tips
+notice 有人来闯宝库了，小的们，上！
+
+func:direction
+showdirection direction
+
+func:direction1
+showdirection direction1
+
+
+
+
+
+info:Blockwall 110.72|12.35|117.14|0 on 20

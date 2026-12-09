@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_academic_attack_yanjiangqiang_preview</Name>
+  <ClipName>Animation/Player_academic/Player_academic_shangla</ClipName>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>1.4666667</End>
+      <Fx>Effects/High_Resources/Prefabs/Academic/Player_academic_attack_yanjiangqiang_Clip01</Fx>
+      <Destroy_Delay>2</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_academic/Player_academic_attack_yanjiangqiang_ex</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+  </Logical>
+  <CoolDown>10</CoolDown>
+  <Time>1.4666667</Time>
+  <Cast_Range_Upper>5</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+  <CameraTurnBack>1.5</CameraTurnBack>
+</XSkillData>

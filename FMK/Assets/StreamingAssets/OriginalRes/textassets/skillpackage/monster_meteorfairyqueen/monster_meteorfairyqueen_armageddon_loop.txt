@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_meteorfairyqueen_armageddon_loop</Name>
+  <ClipName>Animation/Monster_meteorfairyqueen/Monster_meteorfairyqueen_armageddon_loop</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_meteorfairyqueen/Monster_meteorfairyqueen_armageddon_loop_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_meteorfairyqueen/Monster_meteorfairyqueen_armageddon_loop_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_meteorfairyqueen/Monster_meteorfairyqueen_armageddon_loop_up</Curve_Up>
+      <StandOnAtEnd>false</StandOnAtEnd>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1</Not_Move_End>
+    <CanCancelAt>1</CanCancelAt>
+  </Logical>
+  <CoolDown>1.5</CoolDown>
+  <Time>1.5</Time>
+</XSkillData>

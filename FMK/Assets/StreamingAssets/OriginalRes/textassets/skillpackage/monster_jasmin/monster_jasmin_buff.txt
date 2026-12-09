@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_jasmin_buff</Name>
+  <ClipName>Animation/Monster_jasmin/Monster_jasmin_buff</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.166666672</At>
+      <End>3.50000024</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_jasmin_buff_Clip01</Fx>
+      <OffsetX>-0.1</OffsetX>
+      <Follow>false</Follow>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <At>1.50000012</At>
+      <End>3.50000024</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_jasmin_buff_Clip02</Fx>
+      <OffsetY>-0.2</OffsetY>
+      <Follow>false</Follow>
+    </XFxData>
+    <XFxData>
+      <Index>2</Index>
+      <Type>FirerBased</Type>
+      <At>2.00000024</At>
+      <End>3.50000024</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_jasmin_buff_Clip03</Fx>
+      <OffsetX>-0.1</OffsetX>
+      <Follow>false</Follow>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>3.50000024</Not_Move_End>
+    <CanCancelAt>3.50000024</CanCancelAt>
+  </Logical>
+  <Time>1.833</Time>
+</XSkillData>

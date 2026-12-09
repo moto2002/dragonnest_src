@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_academic_attack_zhongbangzhadan_ex</Name>
+  <ClipName>Animation/Player_academic/Player_academic_xisheng</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_academic/Player_academic_attack_zhongbangzhadan_ex</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.933333337</Not_Move_End>
+    <QTEData>
+      <XQTEData>
+        <QTE>20</QTE>
+        <End>1.667</End>
+      </XQTEData>
+    </QTEData>
+    <CanCancelAt>0.933333337</CanCancelAt>
+  </Logical>
+  <Chain>
+    <At>0.50000006</At>
+    <TemplateID>251</TemplateID>
+    <Name>Monster_duck_bomb_ex</Name>
+  </Chain>
+  <CoolDown>10</CoolDown>
+  <Time>1.667</Time>
+  <CameraTurnBack>1.5</CameraTurnBack>
+</XSkillData>

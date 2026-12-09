@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_minotauros_red_dance_start</Name>
+  <ClipName>Animation/Monster_minotauros/Monster_minotauros_red_dance_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Result>
+    <XResultData>
+      <At>2.33333349</At>
+      <Range>6.5</Range>
+      <Scope>360</Scope>
+      <Loop>true</Loop>
+      <Cycle>0.6666667</Cycle>
+      <Loop_Count>2</Loop_Count>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <State>Hit_Freezed</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/Roles/Lzg_Ty/Ty_buff_yinfu</Fx>
+      <FreezePresent>true</FreezePresent>
+      <FreezeDuration>4</FreezeDuration>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+    <Not_Move_End>3.86666679</Not_Move_End>
+    <CanCancelAt>3.86666679</CanCancelAt>
+  </Logical>
+  <CoolDown>3.866667</CoolDown>
+  <Time>3.86666679</Time>
+</XSkillData>

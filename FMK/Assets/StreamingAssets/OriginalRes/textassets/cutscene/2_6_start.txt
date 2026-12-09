@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XCutSceneData>
+  <TotalFrame>175</TotalFrame>
+  <CameraClip>Animation/Main_Camera/Cut_Scene/2-7_Start</CameraClip>
+  <Name>2_6_Start</Name>
+  <Script />
+  <Scene>Assets/XScene/Scenelib/DN_LV_2/DN_LV2_2_6/DN_LV2_2_6</Scene>
+  <TypeMask>-1</TypeMask>
+  <OverrideBGM>true</OverrideBGM>
+  <Mourningborder>true</Mourningborder>
+  <AutoEnd>true</AutoEnd>
+  <Length>5.83333349</Length>
+  <FieldOfView>45</FieldOfView>
+  <Trigger>ToEffect</Trigger>
+  <GeneralShow>false</GeneralShow>
+  <GeneralBigGuy>false</GeneralBigGuy>
+  <Actors>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/Monster_hopgoblin_black</Prefab>
+      <Clip>Animation/Monster_hopgoblin/Monster_hopgoblin_cutscene_2_7</Clip>
+      <AppearX>127.27</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>128.27</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+  </Actors>
+  <Player />
+  <Fxs>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>50</TimeLineAt>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/niutou/niutou_chongfeng_nahan</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>127.2176</AppearX>
+      <AppearY>25.46598</AppearY>
+      <AppearZ>128.6725</AppearZ>
+      <Face>88.71306</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>120</TimeLineAt>
+      <Fx>Effects/FX_Particle/Scene/Lzg_CutScene/cs_liehen</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>127.1794</AppearX>
+      <AppearY>20.80636</AppearY>
+      <AppearZ>114.5472</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>120</TimeLineAt>
+      <Fx>Effects/FX_Particle/Scene/Lzg_CutScene/cs_2_8_02</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>127.1874</AppearX>
+      <AppearY>20.34426</AppearY>
+      <AppearZ>114.5472</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+  </Fxs>
+  <Audios>
+    <XAudioDataClip>
+      <Type>Audio</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Clip>Audio/cut_scene/2_6_start</Clip>
+      <BindIdx>0</BindIdx>
+      <Channel>Skill</Channel>
+    </XAudioDataClip>
+  </Audios>
+  <SubTitle />
+  <Slash>
+    <XSlashDataClip>
+      <Type>Slash</Type>
+      <TimeLineAt>110</TimeLineAt>
+      <Duration>5</Duration>
+      <Name>黑妖精库斯塔西</Name>
+      <Discription />
+      <AnchorX>0</AnchorX>
+      <AnchorY>-200</AnchorY>
+    </XSlashDataClip>
+  </Slash>
+</XCutSceneData>

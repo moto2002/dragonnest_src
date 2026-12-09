@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_desertdragon_downground_nest</Name>
+  <TypeToken>3</TypeToken>
+  <NeedTarget>false</NeedTarget>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_desertdragon_downground_start</Name>
+      <End>9.666667</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_desertdragon_downground_loop</Name>
+      <End>333.3333</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_desertdragon_downground_end</Name>
+      <End>7.00000048</End>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>349.999969</Not_Move_End>
+    <CanCancelAt>349.999969</CanCancelAt>
+  </Logical>
+  <Time>350</Time>
+</XSkillData>

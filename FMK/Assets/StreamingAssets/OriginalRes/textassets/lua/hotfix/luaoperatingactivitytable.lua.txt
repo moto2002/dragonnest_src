@@ -1,0 +1,25 @@
+require "HotfixGlobal.lua"
+
+--generate by ProtoGen at date: 2017/1/14 20:47:57
+
+--读取表格
+function ReadOperatingActivityTable(table)
+	local reader = Hotfix.LuaTableBin(table)
+	if not IsNil(reader) then
+		local rows = {}
+		local lineCount = reader:ReadInt32()
+		for i = 1, lineCount, 1 
+		do
+			rows[i] = {};	
+			rows[i].OrderId = reader:ReadUInt32()
+			rows[i].SysEnum = reader:ReadString()
+			rows[i].SysID = reader:ReadUInt32()
+			rows[i].TabName = reader:ReadString()
+			rows[i].TabIcon = reader:ReadString()
+
+		end
+		Hotfix.ReturnableStream(reader)
+		return rows
+	end
+	return nil
+end

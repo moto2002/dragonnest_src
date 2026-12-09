@@ -1,0 +1,1736 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e7b9928ae3393245af488ba06a7d56f, type: 3}
+  m_Name: NativeResManifest
+  m_EditorClassIdentifier: 
+  Models:
+  - Key: monster_goblin_black
+    Prefab: {fileID: 8430825160771658447, guid: e8b45a9ee188cf742af918b515d76186, type: 3}
+    Controller: {fileID: 9100000, guid: 2fae7d78e03201b4dae4690c4f6d1ea0, type: 2}
+  - Key: monster_goblin_blue
+    Prefab: {fileID: 872790265126910840, guid: 820c8fa6e0ad29a4e8c73115bfc1b1d9, type: 3}
+    Controller: {fileID: 9100000, guid: 2fae7d78e03201b4dae4690c4f6d1ea0, type: 2}
+  - Key: monster_goblin_gray
+    Prefab: {fileID: 4264591010523994536, guid: 710fbfa96d606a248a8ea7190081d697, type: 3}
+    Controller: {fileID: 9100000, guid: 2fae7d78e03201b4dae4690c4f6d1ea0, type: 2}
+  - Key: monster_goblin_green
+    Prefab: {fileID: 1219817468615813695, guid: 881107bc6feba22428c20fe0144bda9d, type: 3}
+    Controller: {fileID: 9100000, guid: 2fae7d78e03201b4dae4690c4f6d1ea0, type: 2}
+  - Key: monster_goblin_purple
+    Prefab: {fileID: 4044721641988191816, guid: 7b43828577307bb4f8f42457fcffb0db, type: 3}
+    Controller: {fileID: 9100000, guid: 2fae7d78e03201b4dae4690c4f6d1ea0, type: 2}
+  - Key: monster_goblin_red
+    Prefab: {fileID: 4205292756330721588, guid: 993c0d562dcef624989fb160aecafe21, type: 3}
+    Controller: {fileID: 9100000, guid: 2fae7d78e03201b4dae4690c4f6d1ea0, type: 2}
+  - Key: monster_hopgoblin_black
+    Prefab: {fileID: 8763535799531324570, guid: b3d650a30f810f6469f4c78d88837608, type: 3}
+    Controller: {fileID: 9100000, guid: f2690c2c848b98047b67359f1fd251d9, type: 2}
+  - Key: monster_hopgoblin_green
+    Prefab: {fileID: 4559919683578673864, guid: a6c16d3324db15648b6dbefbc9674e1b, type: 3}
+    Controller: {fileID: 9100000, guid: f2690c2c848b98047b67359f1fd251d9, type: 2}
+  - Key: monster_koboldarcher_green
+    Prefab: {fileID: 3550666300245988124, guid: 7a0d3692f02edd84ca7c5ecb03cf9edf, type: 3}
+    Controller: {fileID: 9100000, guid: fd59e45861649624da12fec266716d19, type: 2}
+  - Key: monster_koboldwarrior_green
+    Prefab: {fileID: 9144943447327368792, guid: 911dfcb5cb9ddc9448b01b9dda98120d, type: 3}
+    Controller: {fileID: 9100000, guid: 93008fc483677eb428a7c88e33a05a57, type: 2}
+  - Key: monster_orc_green
+    Prefab: {fileID: 1477046468130741227, guid: 149ba67604f39c8489c468401434ac3a, type: 3}
+    Controller: {fileID: 9100000, guid: a47b22a9c04e5864ca8a54b29d9c38f5, type: 2}
+  - Key: player_archer_ranger_master
+    Prefab: {fileID: 18988800444975657, guid: 01f8730216e179b44a9b8f9a2dc7362a, type: 3}
+    Controller: {fileID: 9100000, guid: 5959939f6ba561e4f8cf3aeba595f29c, type: 2}
+  - Key: player_cleric_priest_master
+    Prefab: {fileID: 1838646169811810949, guid: 3141acea484f11444908c2e54e45794d, type: 3}
+    Controller: {fileID: 9100000, guid: f0aee61d452539c4399652832c71d6ad, type: 2}
+  - Key: player_sorceress_element_master
+    Prefab: {fileID: 1788151357048425764, guid: 450be5ba3edd8ae4abf7f840a091fc23, type: 3}
+    Controller: {fileID: 9100000, guid: bd1cbc54a3c3c5c4399f078ecc8739b6, type: 2}
+  - Key: player_warrior_blademaster_master
+    Prefab: {fileID: 1502504547540892208, guid: e71cbcd84d14b4840b9c934a9de9e9e1, type: 3}
+    Controller: {fileID: 9100000, guid: ae113fd1d10150e4e8f5233875017734, type: 2}
+  - Key: player_warrior_godwar_master
+    Prefab: {fileID: 3930029916267847907, guid: 35b23b975a9669341b8676e9dc575136, type: 3}
+    Controller: {fileID: 9100000, guid: ae113fd1d10150e4e8f5233875017734, type: 2}
+  Fx:
+  - Key: Ar_Skill04_Clip01
+    Prefab: {fileID: 3469890928728406002, guid: eac66abd783980b478df49572323e0ac, type: 3}
+  - Key: Ar_Skill04_Clip02
+    Prefab: {fileID: 5992599939975739963, guid: d75bd61cbec9fc748a71b36f0677d8ef, type: 3}
+  - Key: Ar_Skill04_Clip03
+    Prefab: {fileID: 8160267235805843644, guid: 6af63328d60023c45b71ccff3ce41b65, type: 3}
+  - Key: Ar_Skill04_Clip05
+    Prefab: {fileID: 6247520691976849725, guid: cac94670de9e4b54aa56047508115ed3, type: 3}
+  - Key: Ar_Skill04_Clip07
+    Prefab: {fileID: 7224560924917432669, guid: e582f858cd935c74b9dadd78a26edc77, type: 3}
+  - Key: Ar_Skill04_Clip08
+    Prefab: {fileID: 1107080606665093828, guid: 1a723ae4fc9936c428ee79b2feaccfa6, type: 3}
+  - Key: Ar_Skill05_Clip03
+    Prefab: {fileID: 6879018343432250784, guid: 50c12c84f68e80c458efdecf6c1ca3d4, type: 3}
+  - Key: Ar_Skill06_Clip01
+    Prefab: {fileID: 3893445659034410587, guid: 0bc0bb5e5ab7d1749ada96f8e478b26c, type: 3}
+  - Key: Ar_Skill06_Clip02
+    Prefab: {fileID: 9219380269389426315, guid: 231ea44445902d640a98b610fa0c4108, type: 3}
+  - Key: Ar_Skill07_Clip01
+    Prefab: {fileID: 4390759317799587897, guid: f82b7b3b078bc9247a3e2d4b8a32deaa, type: 3}
+  - Key: Ar_Skill07_Clip03
+    Prefab: {fileID: 4640094344049749273, guid: 5992a0e8a0cf09b438faa2a5f416f717, type: 3}
+  - Key: Ar_Smoke_A
+    Prefab: {fileID: 6955956936486196475, guid: 5234026386f0c7e439074481f6c96781, type: 3}
+  - Key: Ar_attack_EX2
+    Prefab: {fileID: 2559033021999572467, guid: 4a234d1d56d6305489690ea18d93056a, type: 3}
+  - Key: Ar_attack_EX3
+    Prefab: {fileID: 4075115500510989157, guid: 460cd6dca1d1312428ec5acb4b1ca164, type: 3}
+  - Key: Ar_attack_b10
+    Prefab: {fileID: 7111035604937331149, guid: 9ee761b12a6f98b4187d35138b20192e, type: 3}
+  - Key: Ar_attack_b10_02
+    Prefab: {fileID: 1030863852223044250, guid: 65b2a28f2a7aef24bb65b953cf9fc785, type: 3}
+  - Key: Ar_attack_b11_02
+    Prefab: {fileID: 7573605762054126849, guid: ee16f440888693242ac6a50f578b19aa, type: 3}
+  - Key: Ar_attack_b12
+    Prefab: {fileID: 4232052975444500329, guid: 7102e81ee5f12b54abdd35b600ac9917, type: 3}
+  - Key: Ar_attack_b12_01
+    Prefab: {fileID: 4654227442636343674, guid: 83e4e622a27b93041bc2b7b7447b2328, type: 3}
+  - Key: Ar_attack_b12_02
+    Prefab: {fileID: 8923390270818319924, guid: b6497febae63da642853bf4861bd64d6, type: 3}
+  - Key: Ar_attack_b13_02
+    Prefab: {fileID: 1660377660307439223, guid: 2947069fa8c36ea4fa5d7debce088c6a, type: 3}
+  - Key: Ar_attack_b15_02
+    Prefab: {fileID: 4620036579281901315, guid: b1bf68314da6e814c86986acb229f296, type: 3}
+  - Key: Ar_attack_b6
+    Prefab: {fileID: 9049558173200781867, guid: 52de86199840f8145a2dad53b1019fcc, type: 3}
+  - Key: Ar_attack_b6_02
+    Prefab: {fileID: 2474505469018205057, guid: be86cf5b396364546be0a40568baa5fd, type: 3}
+  - Key: Ar_attack_b8
+    Prefab: {fileID: 6512814878719824198, guid: 0207b53e43bbcf9469b2de32f8dca58d, type: 3}
+  - Key: Ar_attack_b8_03
+    Prefab: {fileID: 3481292246846984997, guid: 069db96c7a4126a41b1c3b4d5367057b, type: 3}
+  - Key: Ar_attack_b8_04
+    Prefab: {fileID: 1150646177969213763, guid: 0a7d614cfdba9c240bafbac513107af1, type: 3}
+  - Key: Ar_attack_b8_05
+    Prefab: {fileID: 214676498202563540, guid: 61f01a2e83acbe248ba5dbe4b545caef, type: 3}
+  - Key: Ar_baowei_Clip02
+    Prefab: {fileID: 1499338165306196829, guid: e68154078a15de84b81f1fceb810e444, type: 3}
+  - Key: Ar_feikonglianshe_Clip03
+    Prefab: {fileID: 5923360514368084146, guid: 0ffb7dddaad69d2468ed5d64cebe2e54, type: 3}
+  - Key: Ar_jizhongsheji_Clip01
+    Prefab: {fileID: 1595133985429088562, guid: 8026006d3126cb84080762fa5afca48d, type: 3}
+  - Key: Ar_jizhongsheji_Clip05
+    Prefab: {fileID: 8473316902087246311, guid: 1dddd1edd87854941b0f789733f98bbc, type: 3}
+  - Key: Ar_luoxuandaoren_Clip01
+    Prefab: {fileID: 7174674413944876536, guid: 352df28cef08ca64585692f06e62abcd, type: 3}
+  - Key: Ar_luoxuandaoren_Clip03
+    Prefab: {fileID: 2359910682659798162, guid: 0efa141de6851504a9b8f275af3e67ff, type: 3}
+  - Key: Ar_luoxuanti_Clip01
+    Prefab: {fileID: 8966622071863493440, guid: a9c5b912d1266fb4c89c5393f1edc380, type: 3}
+  - Key: Ar_mofajianshi_Clip02
+    Prefab: {fileID: 6968582261339049281, guid: b354de119bc8b60418506ead6cc2e0d5, type: 3}
+  - Key: Ar_nuqibaoshe_Clip01
+    Prefab: {fileID: 9021389490982379663, guid: 0653f1d393000c948917761b43e12e47, type: 3}
+  - Key: Broken_asaioffice_rise_nest_02
+    Prefab: {fileID: 4282092046225166110, guid: a38f17ca83f11334582926b392379f3b, type: 3}
+  - Key: Broken_asaioffice_rise_nest_05
+    Prefab: {fileID: 1880248456894375685, guid: 3840ce9903bb2b94db6d72ab63256ca0, type: 3}
+  - Key: Broken_stonetablet_move_nest_01
+    Prefab: {fileID: 7858888982300999255, guid: 4ebb30559106f2f45b1a18c4a3a2f728, type: 3}
+  - Key: D_sea_secondphase_attack
+    Prefab: {fileID: 5591391608851212011, guid: c3a6de06f70bd8843b2c04ec28d41098, type: 3}
+  - Key: D_sea_secondphase_attack_01
+    Prefab: {fileID: 8623222575917811745, guid: 0eefa2bd9d47e7541a257f03c06a2f58, type: 3}
+  - Key: D_sea_secondphase_attack_ice_01
+    Prefab: {fileID: 1773695328188860063, guid: a4e55cbf908f2da44bb97a66fb3ad46c, type: 3}
+  - Key: D_sea_secondphase_attack_ice_01_00
+    Prefab: {fileID: 8800597013650912921, guid: 18a14603ffc85c54dbca6b76761c6b49, type: 3}
+  - Key: D_sea_secondphase_attack_ice_01_01
+    Prefab: {fileID: 2288032011170141313, guid: b86d10a2cfdcd6747baa585212fcabaa, type: 3}
+  - Key: D_sea_secondphase_attack_ice_01_02
+    Prefab: {fileID: 3898643482014114535, guid: dbe42746312b58542972e66e92fed4f7, type: 3}
+  - Key: D_sea_secondphase_attack_ice_01_03
+    Prefab: {fileID: 4441623149702314903, guid: 7579dfdc98cf1b749a09422675758a56, type: 3}
+  - Key: D_sea_secondphase_attack_ice_01_04
+    Prefab: {fileID: 6823086971427460181, guid: 58b4f48f5f27158438befba9e13b7970, type: 3}
+  - Key: D_sea_secondphase_attack_ice_02
+    Prefab: {fileID: 470639322116177722, guid: a7f684939e8ee51488fbab1c0808abb6, type: 3}
+  - Key: Monster_alfredo_attack1_Clip01
+    Prefab: {fileID: 1099940921665828035, guid: 3afeafbc37dff9c4daa665ca8dfb9e2a, type: 3}
+  - Key: Monster_alfredo_attack2_Clip01
+    Prefab: {fileID: 4098360717605520327, guid: 6eac3c94410870f4a8564b44c44230a2, type: 3}
+  - Key: Monster_alfredo_attack3_Clip01
+    Prefab: {fileID: 8263734000217190268, guid: a7999d34cb36e8746aa38faa6ba1cc7a, type: 3}
+  - Key: Monster_alfredo_attack_guangshu_Clip01
+    Prefab: {fileID: 4613309586018165506, guid: 358f915a7d2999244821997da2d5b3a2, type: 3}
+  - Key: Monster_alfredo_attack_guangshu_Clip02
+    Prefab: {fileID: 8402336391676118465, guid: 87d5f5395e6f65a41b5e74c21ec23cc1, type: 3}
+  - Key: Monster_alfredo_attack_guangshu_Clip03
+    Prefab: {fileID: 43231950316477997, guid: b2bbbfebf315dd34a839541a12fa8a98, type: 3}
+  - Key: Monster_alfredo_attack_guangshu_Clip04
+    Prefab: {fileID: 4052404176289349825, guid: 3c88d8ee95fc29744bc873c984844f17, type: 3}
+  - Key: Monster_alfredo_attack_xuanfeng_Clip01
+    Prefab: {fileID: 3211844253300700187, guid: e650daea1ccd10d4694ff651a07e1f93, type: 3}
+  - Key: Monster_apocalypse_apocalyse_Clip01
+    Prefab: {fileID: 7053409020172427542, guid: 3d33d0010e02c7645a35253b5c6b0889, type: 3}
+  - Key: Monster_apocalypse_earthquake_nest_01
+    Prefab: {fileID: 5096028731967556475, guid: 7941c319e4defc047ae69be4d4a3bc16, type: 3}
+  - Key: Monster_apocalypse_eightbeam_nest_Clip01
+    Prefab: {fileID: 9031787793065688734, guid: 90b8371a0434b3144a2086cdea1baa98, type: 3}
+  - Key: Monster_apocalypse_eightbeam_nest_Clip01_green
+    Prefab: {fileID: 101580036360017032, guid: bb9ab5ad18ee2ef46bc84722e691365d, type: 3}
+  - Key: Monster_apocalypse_seriesbeam_nest_Clip02
+    Prefab: {fileID: 3054506605694242132, guid: 85781551a749c0944b004b00a1ab8b5f, type: 3}
+  - Key: Monster_asaishaman_black_attack
+    Prefab: {fileID: 4943623534928716257, guid: 0fb7513561fb38b44ba67ac76b4e45ec, type: 3}
+  - Key: Monster_asaiworrior_attack
+    Prefab: {fileID: 6126624187709544442, guid: 53fa74a2c8cbfaa40a226ec059cecff2, type: 3}
+  - Key: Monster_asaiworrior_attack_small
+    Prefab: {fileID: 7463605618225256311, guid: d16a73fe5783ac74e9cc2da8e7f54c93, type: 3}
+  - Key: Monster_asaiworrior_crzayattack_01
+    Prefab: {fileID: 8239047981904214468, guid: 84b3d7006b6739e489db0759432eaa15, type: 3}
+  - Key: Monster_asaiworrior_roar_03
+    Prefab: {fileID: 2121464968068774196, guid: 6add4663607086146835112661c455af, type: 3}
+  - Key: Monster_broo_darktouch_Clip03
+    Prefab: {fileID: 5993258197163547923, guid: 5f01e4bef02644e45b5cda98018fae34, type: 3}
+  - Key: Monster_broo_white_opposer_lightning_4_Clip01
+    Prefab: {fileID: 921984182631316962, guid: 624bfb4de3469a74a845bf3087c9a46b, type: 3}
+  - Key: Monster_cerberos_bigbang_nest_02
+    Prefab: {fileID: 4633209223089941372, guid: f48021d4f173a5c4591b8924422171d4, type: 3}
+  - Key: Monster_cerberos_firewall_Clip01
+    Prefab: {fileID: 7600644330470176784, guid: d895eb1e35d830045bc8b97089b47682, type: 3}
+  - Key: Monster_cerberos_firewall_Clip02
+    Prefab: {fileID: 8722145485913652290, guid: c808448f89d52a947ac1bb1f754f0262, type: 3}
+  - Key: Monster_cerberos_thunder_02
+    Prefab: {fileID: 7675692579512065495, guid: c5541d705a942ec4380fcb50786f0308, type: 3}
+  - Key: Monster_chainsawtower_attack_Clip02
+    Prefab: {fileID: 1520208806237467005, guid: 23922cb0ccee1fe4092b2dd9b37085fe, type: 3}
+  - Key: Monster_chainsawtower_attack_Clip03
+    Prefab: {fileID: 8309980886672901867, guid: b82f630267553464ab39a61e2b8e77bd, type: 3}
+  - Key: Monster_cube_boom_01
+    Prefab: {fileID: 2545538769246928242, guid: a7c884c37358d424ca049550c5057f16, type: 3}
+  - Key: Monster_cube_darkattack_Clip01
+    Prefab: {fileID: 3822981955102772439, guid: a24b91c1b2ee64140a8dbb8fad7de93c, type: 3}
+  - Key: Monster_cube_spinrush_01
+    Prefab: {fileID: 1539611000121181836, guid: d8b22d43e4758bb45b974641c91bbf57, type: 3}
+  - Key: Monster_cyclops_recoverskilll_Clip01
+    Prefab: {fileID: 7047799950528085895, guid: c433d9bc29b817f40a8620fbe7528c1d, type: 3}
+  - Key: Monster_darkelf_deathdash_01
+    Prefab: {fileID: 3195076510228566516, guid: b1b20b4794ea10f4caa490c513711e95, type: 3}
+  - Key: Monster_darkelf_desertdragon_killingstreak_01
+    Prefab: {fileID: 9093700563243087196, guid: 4158dda41bdc9204c830b9533bb0fc8e, type: 3}
+  - Key: Monster_darkelf_desertdragon_surge_01
+    Prefab: {fileID: 2938322910592485467, guid: d4e31c492c421a44da0000a6efd3a36a, type: 3}
+  - Key: Monster_darkelf_gray_jumpattack_dragon_01
+    Prefab: {fileID: 2125138391118187088, guid: 0c608b7154d299540ad94d92ed29b4a7, type: 3}
+  - Key: Monster_darkelf_laughing_poison_01
+    Prefab: {fileID: 7122666720571373518, guid: 56f5e96df49a552429170bb9359de28c, type: 3}
+  - Key: Monster_deathknight_A1
+    Prefab: {fileID: 3479977654220266657, guid: bceda471c2325974ab7a22c47d4f50ba, type: 3}
+  - Key: Monster_deathknight_A2
+    Prefab: {fileID: 8299567637336808426, guid: b24a8aaa3df74474f95248a25947c082, type: 3}
+  - Key: Monster_deathknight_eerthquake_Clip01
+    Prefab: {fileID: 6567658731578547021, guid: 1cadb99f36cd5c04f8a457c296b329df, type: 3}
+  - Key: Monster_deathknight_eerthquake_Clip02
+    Prefab: {fileID: 5999103492479580555, guid: e2cf11344745c4544aaa0c52b7a1fa9c, type: 3}
+  - Key: Monster_deathknight_eerthquake_Clip03
+    Prefab: {fileID: 7118527090929903166, guid: d8dd720024454db4485eb15ae986a03c, type: 3}
+  - Key: Monster_deathknight_heavyattack_dragon_01
+    Prefab: {fileID: 112635646995411030, guid: 01cf7ef396dd92c48af692735cdde3d6, type: 3}
+  - Key: Monster_deathknight_protectattack_dragon_03
+    Prefab: {fileID: 3922452070269639130, guid: 3f7e0eb6b0a06404b95e0b36c7c78979, type: 3}
+  - Key: Monster_desertdragon_frontattack_dragon_01
+    Prefab: {fileID: 7409653538126313712, guid: c7c0a293faaf03146a7e18e1e6c9e950, type: 3}
+  - Key: Monster_dragonsycophant_bishop_lotusmash_posionbang_nest_01
+    Prefab: {fileID: 4731675115840598460, guid: 9e807246d63dcac488fcf43e49de3296, type: 3}
+  - Key: Monster_dragonsycophant_bishop_lotusmash_posionwall_nest_01
+    Prefab: {fileID: 5477087412321630866, guid: 957f83a3034953147904022845c20c49, type: 3}
+  - Key: Monster_dragonsycophant_bishop_sawmp_timeforever_nest_02
+    Prefab: {fileID: 7983569092785892530, guid: fafcd47bdbb85654c9c6364ffe4ac327, type: 3}
+  - Key: Monster_dragonsycophant_puni_chaincriminal_nest_01
+    Prefab: {fileID: 80846773056344826, guid: 15ffa39eb3eb4c84db33b8ba9875092d, type: 3}
+  - Key: Monster_dragonsycophant_puni_curse_01
+    Prefab: {fileID: 3256305160417648069, guid: 062db416320b81f4ab8920968006e6a9, type: 3}
+  - Key: Monster_dragonsycophant_puni_curse_02
+    Prefab: {fileID: 464564809287599361, guid: b78c74a9308197f45b69050156d55f87, type: 3}
+  - Key: Monster_dragonsycophant_puni_jumpattack_nest_02
+    Prefab: {fileID: 1045706350122314175, guid: 513f01ce328def04f90606ec7353dc25, type: 3}
+  - Key: Monster_dragonsycophant_puni_worldattack_nest_01
+    Prefab: {fileID: 6319837941890259435, guid: 21eaa6a9671ff6b45a9cd133ee25febf, type: 3}
+  - Key: Monster_dragonsycophant_puni_worldattack_nest_02
+    Prefab: {fileID: 8690094685001037489, guid: 7dda87cac51d792488e11c8cee2a70c1, type: 3}
+  - Key: Monster_dragonsycophant_sage_white_holyhammer_nest_01
+    Prefab: {fileID: 4703509341698628246, guid: caaaf22ce87dc73409a19d41045d54e1, type: 3}
+  - Key: Monster_dragonsycophant_sage_white_seriesattack_nest_01
+    Prefab: {fileID: 2129104780551353805, guid: c1001c991800d534182abf075d5810ff, type: 3}
+  - Key: Monster_dragonsycophant_sage_white_seriesattack_nest_02
+    Prefab: {fileID: 4017599723340180468, guid: 75b87efe031732f4db8e0e42ad335a74, type: 3}
+  - Key: Monster_dragonsycophantass_flyattack_01
+    Prefab: {fileID: 4938687948513354410, guid: b2351b51bd704374cb86b8a3c861b30f, type: 3}
+  - Key: Monster_dragonsycophantass_flyattack_02
+    Prefab: {fileID: 6874093460938531934, guid: 5c4e36106be2c5e498481a08dfb65af3, type: 3}
+  - Key: Monster_duck_lighting_ex_Clip01
+    Prefab: {fileID: 6392480236340049398, guid: 2195f9935bf1aca4e98378315d56ae6b, type: 3}
+  - Key: Monster_duck_warning_Clip01
+    Prefab: {fileID: 5537261980556108042, guid: 3be69f5808ddff141aa5d7a8c2476285, type: 3}
+  - Key: Monster_duck_warning_ex_Clip01
+    Prefab: {fileID: 2795426804865135675, guid: 55940b32cb9edad4cba61849ef124060, type: 3}
+  - Key: Monster_duck_warning_ex_Clip02
+    Prefab: {fileID: 2349420473204125741, guid: a50c2db6734e274489e1d2ae77dc0a00, type: 3}
+  - Key: Monster_flower_Clip01
+    Prefab: {fileID: 2746415817474780953, guid: c2dbd0b771c536844810973ade99f125, type: 3}
+  - Key: Monster_flower_Clip02
+    Prefab: {fileID: 1447098577604459613, guid: d4c342f65fcf15b439025743853e23f7, type: 3}
+  - Key: Monster_flower_ex_Clip01
+    Prefab: {fileID: 7274986659402058688, guid: 7188a1bda61eb7f468730b0ebe2c89e3, type: 3}
+  - Key: Monster_flower_ex_Clip02
+    Prefab: {fileID: 4642496080483386019, guid: 7ad901d66dd47354c982b39687193677, type: 3}
+  - Key: Monster_ghoul_blue_middleattack_Clip01
+    Prefab: {fileID: 7558844647605226780, guid: dfaea0216a3203745a37a5509722d3a7, type: 3}
+  - Key: Monster_ghoul_mockingghoul_Clip01
+    Prefab: {fileID: 320862544405731191, guid: 6f6a306a1ef598d4b925689d481a4b9c, type: 3}
+  - Key: Monster_ghoul_mockingghoul_Clip02
+    Prefab: {fileID: 2738162399865452566, guid: 31a08bc227756dc479db366278dd760b, type: 3}
+  - Key: Monster_gigantesmaha_appealball_nest_01
+    Prefab: {fileID: 7218040911218236555, guid: cd5d94990319ee44d824192c08ddac02, type: 3}
+  - Key: Monster_gigantesmaha_aroundlaser_nest_01
+    Prefab: {fileID: 8516384998830756349, guid: 668927a3a4d95ea4a8430e16fd6c7bd6, type: 3}
+  - Key: Monster_gigantesmaha_aroundrocket_nest_01
+    Prefab: {fileID: 5065540778748378702, guid: c2f7cab8368539447ba3345611a05fe8, type: 3}
+  - Key: Monster_gigantesmaha_cannonPunch_01
+    Prefab: {fileID: 8369350803538164103, guid: 9cc2edfcd68749e4b9e8bbdfeec1c7e5, type: 3}
+  - Key: Monster_gigantesmaha_laser_nest_01
+    Prefab: {fileID: 433487085490122872, guid: cb49ad9cba9edd840a541f7adb87b89e, type: 3}
+  - Key: Monster_gigantesmaha_rocket_nest_02
+    Prefab: {fileID: 7013682855558379200, guid: 1872ca4ddcf95ce4da216b71cfb58182, type: 3}
+  - Key: Monster_gigantesmaha_seriousrocket_nest_01
+    Prefab: {fileID: 1219967568590162584, guid: e723fceb6cb1a4f4ea9bf1e129909d60, type: 3}
+  - Key: Monster_goblin_nanmu_01
+    Prefab: {fileID: 3471854676998580152, guid: 087add365667ae541bb31dac6afa686c, type: 3}
+  - Key: Monster_goblin_recovery_skill_one_Clip01
+    Prefab: {fileID: 2866238476310681387, guid: 2f8dc49dfa6f55f4f98d49b9f14adefc, type: 3}
+  - Key: Monster_golem_attack_dragonex_01
+    Prefab: {fileID: 1208581097861674907, guid: e8a35a5ea9179bd4682f919bb041514f, type: 3}
+  - Key: Monster_golem_black_cyclone_dragon_01
+    Prefab: {fileID: 2627760914679414116, guid: eb5a837bd06d38e42a4178ac80edc78a, type: 3}
+  - Key: Monster_golem_black_linelaser_dragon_01
+    Prefab: {fileID: 1606675685400489226, guid: aea9c6616b7be824691ea233cdf9df2f, type: 3}
+  - Key: Monster_golem_black_linelaser_dragon_03
+    Prefab: {fileID: 888194653574738708, guid: 6fe9f34bed72a2f4786b255eb46f2a58, type: 3}
+  - Key: Monster_golem_borrowdown_nest_01
+    Prefab: {fileID: 3513191176211928647, guid: 31743f0a692fbe04ab1597006e3cfa2a, type: 3}
+  - Key: Monster_golem_lotus_centerlaser_nest_01
+    Prefab: {fileID: 3139456393643333447, guid: ab377f769f169d741887f8256620ecbf, type: 3}
+  - Key: Monster_golem_lotus_centerlaser_nest_04
+    Prefab: {fileID: 3687825458133375127, guid: cfbc819acd94a31408de27fb72cb69f1, type: 3}
+  - Key: Monster_golem_lotus_laser_nest_05
+    Prefab: {fileID: 8823013798675139567, guid: ceed4b14446afef4a83ddc9c7d601306, type: 3}
+  - Key: Monster_golem_lotus_laser_nest_07
+    Prefab: {fileID: 4725609936364044638, guid: 5292bce0ceeaf1047bc82c4dd312c583, type: 3}
+  - Key: Monster_golem_lotus_laser_nest_08
+    Prefab: {fileID: 3229958290952698265, guid: 20ec5e260d39c78459bc364040db9f67, type: 3}
+  - Key: Monster_golem_lotus_laser_nest_09
+    Prefab: {fileID: 3945175213150766417, guid: 74118aa4ad521d443a5551018f7a32da, type: 3}
+  - Key: Monster_golem_lotus_laser_nest_10
+    Prefab: {fileID: 6319681706767324968, guid: 0ae8e6a15ba93444bb7162e6f57c46f1, type: 3}
+  - Key: Monster_golem_lotus_leftattack_nest_01
+    Prefab: {fileID: 386993738382358202, guid: a03b839c120dff94eb9ade6fc7cbe8f8, type: 3}
+  - Key: Monster_golem_lotus_leftattack_nest_02
+    Prefab: {fileID: 4715972844904168066, guid: 0174cf6f96e753448b469e5d679d7c49, type: 3}
+  - Key: Monster_golem_lotus_poisonwall_nest_01
+    Prefab: {fileID: 4316068145568704031, guid: 080e57119ae623b44b100c114c9ac957, type: 3}
+  - Key: Monster_golem_lotus_rightattack_nest_02
+    Prefab: {fileID: 908815478800328574, guid: f6919c9ce20d5a04894e189f448faf3a, type: 3}
+  - Key: Monster_golem_lotus_stompleft_01
+    Prefab: {fileID: 3568454234450126952, guid: 2b5ca303afacb5d469f8e8883511beb6, type: 3}
+  - Key: Monster_golem_lotus_stompleft_02
+    Prefab: {fileID: 9048608911901097370, guid: 61a4408acd90df14bb41f3cf41633380, type: 3}
+  - Key: Monster_golem_lotus_stompleft_03
+    Prefab: {fileID: 2167916946146071721, guid: c0e141f3578e24c4c84754f2c9899abe, type: 3}
+  - Key: Monster_golem_lotus_stompleft_04
+    Prefab: {fileID: 8681374733968815328, guid: e9cdc94a46bcf994ea2a5b6890e4d785, type: 3}
+  - Key: Monster_greenapocalypse_earthquake_nest_01
+    Prefab: {fileID: 4341973131294672537, guid: c59641f209b785d40aa806fb7c813649, type: 3}
+  - Key: Monster_greenapocalypse_eightpoison_nest_02
+    Prefab: {fileID: 3109033041230795309, guid: f99d7acdcfd6d7c42a93b77e5e535f04, type: 3}
+  - Key: Monster_greenapocalypse_eightpoison_nest_03
+    Prefab: {fileID: 5905426281524373641, guid: b34e185d875bc6e4d86d1366029cbdf5, type: 3}
+  - Key: Monster_greenapocalypse_hand_attack
+    Prefab: {fileID: 2969122066915688286, guid: 3c49d474a2bd0a34d8bb13988d8c675d, type: 3}
+  - Key: Monster_greenapocalypse_poisonwall_nest_02
+    Prefab: {fileID: 9129888508094781403, guid: a5ccd1f390b18b54a96a8d446d3f6359, type: 3}
+  - Key: Monster_greenapocalypse_poisonwall_nest_04
+    Prefab: {fileID: 2048571237925053634, guid: ec9fb18d510b7074b845532d2396d842, type: 3}
+  - Key: Monster_greenapocalypse_poisonword_nest_03
+    Prefab: {fileID: 7200018671560181582, guid: a7881373d9a7ce84e97a7c31883c3315, type: 3}
+  - Key: Monster_greendragon_downtree_nest_01
+    Prefab: {fileID: 6622354810420366453, guid: afa88adc80bb06c45b4de4c18eb8a0fc, type: 3}
+  - Key: Monster_greendragon_dragonbreath_nest_01
+    Prefab: {fileID: 3673983952427164107, guid: e1a62ed0a87c4ca4a99af7e6c065a03a, type: 3}
+  - Key: Monster_greendragon_fireball_nest_01
+    Prefab: {fileID: 3428177467702578623, guid: 821fcab19a2a7684cb47364dc56319af, type: 3}
+  - Key: Monster_greendragon_fireball_nest_02
+    Prefab: {fileID: 6425691362834908856, guid: 7375693f69449994e9f5cd4b5540cc9e, type: 3}
+  - Key: Monster_greendragon_frontattack_nest_01
+    Prefab: {fileID: 5168539757477189793, guid: b9b8351fb25fe8d41a058b0a93ce863d, type: 3}
+  - Key: Monster_greendragon_iceball_nest_02
+    Prefab: {fileID: 1790146723361614903, guid: 092a7f7e9d016104490bc5f4c831c212, type: 3}
+  - Key: Monster_greendragon_iceeyes_nest_05
+    Prefab: {fileID: 1796437281523674027, guid: 4b2db0f90171a874aaef066c18f4583f, type: 3}
+  - Key: Monster_greendragon_leftattack_nest_01
+    Prefab: {fileID: 1149211047169809401, guid: 226aa72f635ac6543a1b3687d3f94012, type: 3}
+  - Key: Monster_greendragon_rightattack_nest_01
+    Prefab: {fileID: 5190447375166849753, guid: 587f4b5fbabf78c45bb85cd980d282c8, type: 3}
+  - Key: Monster_greendragon_tailattack_nest_01
+    Prefab: {fileID: 4176331386314932415, guid: cf6d2e79d0c39734e869508e3f769d42, type: 3}
+  - Key: Monster_halfgolem_bigbangend_Clip01
+    Prefab: {fileID: 1366077950901446919, guid: d19d4fe80aa2a2047b6c52615a04d4e9, type: 3}
+  - Key: Monster_halfgolem_green_poisonspore_nest_01
+    Prefab: {fileID: 5621977645889864585, guid: f18daa50777aee74798d577382ca7a90, type: 3}
+  - Key: Monster_halfgolem_jumpattack_nest_02
+    Prefab: {fileID: 9160578044829976533, guid: 1fb106ca0d83bd5449c2f7dbf013984a, type: 3}
+  - Key: Monster_halfgolem_lightting_02
+    Prefab: {fileID: 8845735379539759639, guid: c7b0b5ca51f4ce4479546c631cc13a6d, type: 3}
+  - Key: Monster_halfgolem_throwstone_01
+    Prefab: {fileID: 2279182997163216883, guid: 36e9039672bb9c74b9ed1916f44b5fa5, type: 3}
+  - Key: Monster_halfgolem_throwstone_Clip01
+    Prefab: {fileID: 9214463312955056010, guid: 6a92dad2be51d8248bbb7f496c0dffc5, type: 3}
+  - Key: Monster_halfgolem_throwstone_dragonex_01
+    Prefab: {fileID: 1782478522010990035, guid: 30f7d09c3bc67bc4197e1d3537947621, type: 3}
+  - Key: Monster_halfgolem_throwstone_dragonex_02
+    Prefab: {fileID: 7063958654186224915, guid: 33c889d28b58ae3429f7ed08020c69d1, type: 3}
+  - Key: Monster_halfgolem_throwstone_dragonex_03
+    Prefab: {fileID: 3593153700995993086, guid: 53bad47f1e4a8084f82d94027eb53d82, type: 3}
+  - Key: Monster_halfgolem_throwstone_dragonex_04
+    Prefab: {fileID: 3212914660356311601, guid: 5570d2828cb6ac74ca15c4b3a5535219, type: 3}
+  - Key: Monster_halfgolem_throwstone_dragonex_05
+    Prefab: {fileID: 2388142524858738475, guid: eeb0025cff6b1684c92979f326fd6462, type: 3}
+  - Key: Monster_halfgolem_voanlo_Clip01
+    Prefab: {fileID: 4532734096919985846, guid: 4efae3301749a824f9bd375f195fc958, type: 3}
+  - Key: Monster_halfgolem_voanlo_Clip02
+    Prefab: {fileID: 8295876792506101610, guid: 5a2553c60a387ed43a97dd062a6d5809, type: 3}
+  - Key: Monster_halfgolem_voanlo_Clip03
+    Prefab: {fileID: 27834698221982877, guid: f0787d0bbdced344190decb35ae6180f, type: 3}
+  - Key: Monster_halfgolem_voanlo_Clip04
+    Prefab: {fileID: 1980743349387224716, guid: a962bc75849f1a14c8404514deeccdbd, type: 3}
+  - Key: Monster_halfgolem_voanlo_Clip05
+    Prefab: {fileID: 3773600556917249976, guid: fc419d1e9b70e094494a2ec430e324f2, type: 3}
+  - Key: Monster_halfgolem_voanlo_Clip06
+    Prefab: {fileID: 7892947170606079573, guid: 45c7d47307b6df94a8d134ccbfc732f2, type: 3}
+  - Key: Monster_harpy_casting_Clip02
+    Prefab: {fileID: 5590986382374400332, guid: 9870c6e730963694a88708c95ec7cd50, type: 3}
+  - Key: Monster_hopgoblin_buff_Clip02
+    Prefab: {fileID: 7344487914086208444, guid: 17a947b7bddcc384481ce679e4c6bd71, type: 3}
+  - Key: Monster_iceflap_Clip01
+    Prefab: {fileID: 5013255416160904530, guid: 137eed9548ac42e4f8f9167d3b0c415e, type: 3}
+  - Key: Monster_icerain_attack_Clip02
+    Prefab: {fileID: 6741383403960946976, guid: ae23078ad0f33f148a1c9c8ac6225427, type: 3}
+  - Key: Monster_jasmin_buff_Clip02
+    Prefab: {fileID: 6487737369506282431, guid: f9a856b51a09bb749898acc567035cca, type: 3}
+  - Key: Monster_jasmin_buff_Clip03
+    Prefab: {fileID: 3155381453589946940, guid: a8f2923c05b07074490383dcab65f9d6, type: 3}
+  - Key: Monster_jasmin_spannerjump_Clip01
+    Prefab: {fileID: 8813341363592230777, guid: ea51684de402855429edbd0efda913d2, type: 3}
+  - Key: Monster_jasmin_spannerjump_Clip03
+    Prefab: {fileID: 3861856255571366934, guid: a51241973c7655d42906c55cc58d454f, type: 3}
+  - Key: Monster_karahan_bigbounce_nest_02
+    Prefab: {fileID: 8834018111976512653, guid: 4bdd4779ccf26194da70643569a2cd64, type: 3}
+  - Key: Monster_karahan_bigbounce_nest_03
+    Prefab: {fileID: 2876070659530548437, guid: 928d67bce2a49064082739e25f6d409d, type: 3}
+  - Key: Monster_karahan_dark_freezingfield_02
+    Prefab: {fileID: 6525824082259338267, guid: ae19049f392f0954db2ac436b9da7730, type: 3}
+  - Key: Monster_karahan_darkfield_nest_01
+    Prefab: {fileID: 8256874499601734450, guid: 337341448bfc56944ac541351cafa5a5, type: 3}
+  - Key: Monster_karahan_fireroll_nest_02
+    Prefab: {fileID: 5351245337736219733, guid: 15db79808d470f14fba3b1415010ebd6, type: 3}
+  - Key: Monster_karahan_icefield_01
+    Prefab: {fileID: 8484713838658095831, guid: 329505214a7845d43a008e149cd4ff20, type: 3}
+  - Key: Monster_karahan_icefield_nest_01
+    Prefab: {fileID: 4517717840155014883, guid: 2b40539b26bffa84780bbe5488d57500, type: 3}
+  - Key: Monster_karahan_lightfield_nest_01
+    Prefab: {fileID: 3248161411386131166, guid: 8cd3ab73a9b6b3440a558b7093d29384, type: 3}
+  - Key: Monster_karahan_seckill_nest_01
+    Prefab: {fileID: 3314040540569905372, guid: ec5da74e9688570429df81e9086b02cd, type: 3}
+  - Key: Monster_karahan_seckill_nest_05
+    Prefab: {fileID: 4900739385074866993, guid: a5271379312c09a429751a5ea6c31ffe, type: 3}
+  - Key: Monster_karahan_seckill_nest_06
+    Prefab: {fileID: 8320197401026444586, guid: e3317a8e1b4ec474980f1c58c6de0471, type: 3}
+  - Key: Monster_karahan_sleepgas_nest_01
+    Prefab: {fileID: 5151921863184271119, guid: 673281d46b55dfc4693c8cf3cd3f1520, type: 3}
+  - Key: Monster_lamia_attack_01
+    Prefab: {fileID: 5569641874509617613, guid: d3d850e8cd7082f4cbf5426bfe94c5a6, type: 3}
+  - Key: Monster_lamia_avoidattack_01
+    Prefab: {fileID: 5295995517607494115, guid: 2546a482ada926649a647e44b4fe9404, type: 3}
+  - Key: Monster_lamia_casting_01
+    Prefab: {fileID: 8636345908382200628, guid: 14218f9d6506ef04a819c388216bc67e, type: 3}
+  - Key: Monster_lamia_casting_03
+    Prefab: {fileID: 8573603493223806367, guid: a4ae57826c126a246b754c7b5b675ea7, type: 3}
+  - Key: Monster_lamia_casting_05
+    Prefab: {fileID: 9076463055684310296, guid: 916e1f6515bd37c4ebc41750433e4965, type: 3}
+  - Key: Monster_lamia_casting_desert_Clip01
+    Prefab: {fileID: 6136371006716040768, guid: f6aea76a914ce9346a189d03d3f94b25, type: 3}
+  - Key: Monster_lamia_sixattack_01
+    Prefab: {fileID: 8278061928376248975, guid: c5aca97a94ae8ca43b515a0117ecfc3a, type: 3}
+  - Key: Monster_lamia_sixattack_desert_01
+    Prefab: {fileID: 6062929828082947490, guid: fe19940cefa542944965800f69ecd984, type: 3}
+  - Key: Monster_lamia_summon_wind_02
+    Prefab: {fileID: 7389632838827564003, guid: c6d61b4bb3ebc13429552601d98a4db3, type: 3}
+  - Key: Monster_livinghammer_attack_02
+    Prefab: {fileID: 6323135468415081316, guid: 1a76675b4d206344f8fd0a28f391091d, type: 3}
+  - Key: Monster_livinghammer_attack_03
+    Prefab: {fileID: 8239106895932039464, guid: e1dedb3e081afe94181537ced308b26d, type: 3}
+  - Key: Monster_lizardman_bigswing_nest_Clip02
+    Prefab: {fileID: 5667449036883683117, guid: 1d7094e48543ba443aa2c57995fc1463, type: 3}
+  - Key: Monster_lizardman_dashattack_big_01
+    Prefab: {fileID: 4194827418169919092, guid: 0e68e353a355e8544a21646358188a4e, type: 3}
+  - Key: Monster_lizardman_electribolt_nest_Clip01
+    Prefab: {fileID: 8218032656524393255, guid: 7b8b0d8d18e1660429d96d7abe164237, type: 3}
+  - Key: Monster_lizardman_fireattack_bossrush_Clip02
+    Prefab: {fileID: 6251870759336591004, guid: 20dccf02879d24d44ba14fb1e29e4c22, type: 3}
+  - Key: Monster_lizardman_freezingfield_seadragon_01
+    Prefab: {fileID: 2877395111319830049, guid: 5ed4e2d51d66fb5489d774251b898436, type: 3}
+  - Key: Monster_manticore_Stamp_Clip01
+    Prefab: {fileID: 4072980928594581870, guid: 2ed63474f92873e4d8ffcac552eef977, type: 3}
+  - Key: Monster_manticore_desert_followwind_dragon_02
+    Prefab: {fileID: 1020638029835379802, guid: db6ab836f416d274aa4990a775e8c1b1, type: 3}
+  - Key: Monster_manticore_desert_gust_dragon_02
+    Prefab: {fileID: 2144568302416654111, guid: 51e51467feca3e34790762cb6fe43202, type: 3}
+  - Key: Monster_manticore_desert_gust_dragon_03
+    Prefab: {fileID: 5863294718023273269, guid: 2571df1b768dafe46a2c49811cf42c52, type: 3}
+  - Key: Monster_manticore_desert_lightball_dragon_01
+    Prefab: {fileID: 4511481109622336057, guid: 71687ef59a23ae741909ffbf0af94188, type: 3}
+  - Key: Monster_mechagorilla_attack_01
+    Prefab: {fileID: 2074357663038214394, guid: ad55578ae8bdbb748807c8d688b7ec81, type: 3}
+  - Key: Monster_mechagorilla_breastlaser_lightting_02
+    Prefab: {fileID: 4415160977810623406, guid: 7b5542b6b3d8eb6438a3abbce1fe6b84, type: 3}
+  - Key: Monster_mechagorilla_handattack_04
+    Prefab: {fileID: 5083160122516352645, guid: eb85d2dfa84b64d46b65d0a9337ca841, type: 3}
+  - Key: Monster_mechagorilla_headspin_01
+    Prefab: {fileID: 3040840867273381271, guid: 207340e9d41405949b09f54a00e6954f, type: 3}
+  - Key: Monster_mechagorilla_ironman_06
+    Prefab: {fileID: 4234743242329975762, guid: 41c470538d65433438b33e64e0070ee3, type: 3}
+  - Key: Monster_mechagorilla_shout_03
+    Prefab: {fileID: 8149436141321005416, guid: 38e073d51e6bce44e8c9bb54bf8004d9, type: 3}
+  - Key: Monster_meteorfairyqueen_armageddon_01
+    Prefab: {fileID: 7939413436414545192, guid: 3c1d813d25fe72747b11b059ec1219e7, type: 3}
+  - Key: Monster_meteorfairyqueen_combo_01
+    Prefab: {fileID: 2168844306077293820, guid: a9a7dc29b9b318e4eb941eb88a67a453, type: 3}
+  - Key: Monster_meteorfairyqueen_meteor_01
+    Prefab: {fileID: 6045229073674332570, guid: 5fa625ecc6460f14991a95ba51c49ee2, type: 3}
+  - Key: Monster_meteorfairyqueen_rush_01
+    Prefab: {fileID: 3621845972136033358, guid: 8d6713c30907b6640a74def05ca9bfb3, type: 3}
+  - Key: Monster_mimic_goldrain_01
+    Prefab: {fileID: 5395357541053426794, guid: 6b1f0bdb87a5e1a49a868efca681ecd7, type: 3}
+  - Key: Monster_mimic_spiningtongue
+    Prefab: {fileID: 1583978860417111616, guid: 2375041b4be42f243b1c8bc9a9e186e9, type: 3}
+  - Key: Monster_mimic_spiningtongue_01
+    Prefab: {fileID: 3562569702591290589, guid: cf83ac28cdef83040942bc1015bd9eea, type: 3}
+  - Key: Monster_minotauros_black_charge_boss_firstchapter_01
+    Prefab: {fileID: 2577666975889722588, guid: 2e2ab2e208750e145b5fbc042834557c, type: 3}
+  - Key: Monster_minotauros_black_heavyattack_ice_nest
+    Prefab: {fileID: 6397333601945668124, guid: 709ee3ee81d2e16409f42a3c7e8de6d1, type: 3}
+  - Key: Monster_minotauros_recovery_skill_Clip01
+    Prefab: {fileID: 1950420449058134565, guid: 778e2ef68fb93d74594f7a6d2de6635f, type: 3}
+  - Key: Monster_minotauros_recovery_skill_Clip02
+    Prefab: {fileID: 8914351828638985707, guid: 77e55a768078164478edc1f8b2b5585f, type: 3}
+  - Key: Monster_minotauros_treadon_Clip01
+    Prefab: {fileID: 7579642109025557544, guid: 96c9b10256f9e9043ac53bcc4b4528b6, type: 3}
+  - Key: Monster_ogre_black_attack_fire_Clip01
+    Prefab: {fileID: 4283769380878682600, guid: f255743236615bf45a492fe6d06ef5ab, type: 3}
+  - Key: Monster_ogre_black_attack_ice_Clip01
+    Prefab: {fileID: 3071408610867558548, guid: f4749b04f78a4244ab331a53033259d3, type: 3}
+  - Key: Monster_ogre_fireboom_02
+    Prefab: {fileID: 5536569735380795616, guid: 08896921041abf24fabb9a38b8b97c67, type: 3}
+  - Key: Monster_ogre_fireboom_04
+    Prefab: {fileID: 6340978761223306740, guid: d7186db7c73c4c143b32a950fd89d99f, type: 3}
+  - Key: Monster_queen_spider_jumpattack_poison_01
+    Prefab: {fileID: 8390033602351984501, guid: 2d641ccc3e9c9ff46b08e68289dc62d9, type: 3}
+  - Key: Monster_queen_spider_prickie_01
+    Prefab: {fileID: 1982594450542581380, guid: dc4caf313f51b544984c5ea7120b3197, type: 3}
+  - Key: Monster_rhinoman_callReinforcements_Clip01
+    Prefab: {fileID: 662354566928015164, guid: 5efabdaa302980442a94bbbf92b5ed38, type: 3}
+  - Key: Monster_runtiger_shout_ice_01
+    Prefab: {fileID: 6149292853757048247, guid: e588bd1d38945564580c5c2d9488e03c, type: 3}
+  - Key: Monster_scorpion_attack_01
+    Prefab: {fileID: 5958636819695298149, guid: c6f72d29d2144914dbe03e12638a03c9, type: 3}
+  - Key: Monster_scorpion_attack_02
+    Prefab: {fileID: 3285566818253944239, guid: b7e05109de9d8c741bf945bbe5b53109, type: 3}
+  - Key: Monster_scorpion_attack_04
+    Prefab: {fileID: 5798823185354710367, guid: 630a85670b7931848ace288f5c6d0322, type: 3}
+  - Key: Monster_scorpion_clawright_Clip01
+    Prefab: {fileID: 7943825274294575950, guid: 75c6c33f73166a749b652d8658d5e9bb, type: 3}
+  - Key: Monster_scorpion_clawright_Clip02
+    Prefab: {fileID: 4782894304334986522, guid: ac1d10b89a53fdc42aeb71f93301d1a3, type: 3}
+  - Key: Monster_scorpion_cnanon_03
+    Prefab: {fileID: 5016584851701007194, guid: 5aee8ce9c8f2a0c4798c4b5be43374c8, type: 3}
+  - Key: Monster_scorpion_hummer_Clip01
+    Prefab: {fileID: 7102414443240973392, guid: 27315167628a1b84c9eeab39b0199f60, type: 3}
+  - Key: Monster_scorpion_hummer_Clip02
+    Prefab: {fileID: 6902707445445897688, guid: 8d921099ac08e72429c890de0533ff03, type: 3}
+  - Key: Monster_scorpion_rush_Clip01
+    Prefab: {fileID: 7346429648108703548, guid: 88cd6cff54611694493bf718382d7816, type: 3}
+  - Key: Monster_scorpion_rush_Clip02
+    Prefab: {fileID: 6871375536175848771, guid: 57999cbbebe9fc042bcbdd5b632eda55, type: 3}
+  - Key: Monster_scorpion_rush_Clip03
+    Prefab: {fileID: 8548531062502523547, guid: adaaac86995595642b5f844f8dfbc2d5, type: 3}
+  - Key: Monster_scorpion_rush_Clip04
+    Prefab: {fileID: 7311361847300658337, guid: 69a1977e16f65c548ae7043148c3f36a, type: 3}
+  - Key: Monster_scorpion_slash_Clip01
+    Prefab: {fileID: 6872304687924933158, guid: 8153a9f4f046b6f4fbcfc54f55b899e5, type: 3}
+  - Key: Monster_scorpion_steam_Clip01
+    Prefab: {fileID: 7417475807572020604, guid: 2939b49ea1417504eaeeb72f9acaa0e4, type: 3}
+  - Key: Monster_scorpion_steam_Clip02
+    Prefab: {fileID: 6626382027705788759, guid: 28880feb14b1aaf4cb930e32691d43e7, type: 3}
+  - Key: Monster_scorpion_stomp_05
+    Prefab: {fileID: 7947731545023223768, guid: d76193098e7069144aa5be589b2cdf6b, type: 3}
+  - Key: Monster_scorpion_tail_Clip01
+    Prefab: {fileID: 840075414864457470, guid: a727964a73d3817419873753dfcab4e1, type: 3}
+  - Key: Monster_scorpion_top_04
+    Prefab: {fileID: 5365371596258019993, guid: b4b70c9d460d3ac4e9647d23d8e4410a, type: 3}
+  - Key: Monster_sea_dragon_secondphase_attack_nest_02
+    Prefab: {fileID: 1931555615986219674, guid: 4b1be2e2b4af6644fa62baa909ad0081, type: 3}
+  - Key: Monster_sea_dragon_secondphase_graptothrow_left_dragonex_01
+    Prefab: {fileID: 8277593487985731105, guid: d6b5ea735618696468723baf3f0a5879, type: 3}
+  - Key: Monster_sea_dragon_secondphase_sleepgas_nest_02
+    Prefab: {fileID: 9209625568169629368, guid: 9bf07357e68510647a22243af2a3e307, type: 3}
+  - Key: Monster_sea_dragon_secondphase_sleepgas_nest_09
+    Prefab: {fileID: 5171013847654917230, guid: d9ffee5b0ed38c84b97fd1bf0058ab59, type: 3}
+  - Key: Monster_sea_dragon_secondphase_sleepgas_nest_10
+    Prefab: {fileID: 6324900416034002092, guid: 7780eaf91a1c2264ba9733d1a11d3201, type: 3}
+  - Key: Monster_shadow_attack_01
+    Prefab: {fileID: 6292522870697596294, guid: b39f4fd4aba507941a67a71f1f865b5a, type: 3}
+  - Key: Monster_shadow_indiscriminate_01
+    Prefab: {fileID: 8575579458801670089, guid: ebc43fea5bd54104da3e06adebbcbfe1, type: 3}
+  - Key: Monster_shadow_indiscriminate_nest_01
+    Prefab: {fileID: 2360947178191341816, guid: 9b72e01a17b59344e835ccd42ce5ceec, type: 3}
+  - Key: Monster_shadow_thrusting_01
+    Prefab: {fileID: 163224397296963897, guid: dc38c8315f86f734dacfa29558182d1f, type: 3}
+  - Key: Monster_shadow_thrusting_nest_01
+    Prefab: {fileID: 1540671520426166948, guid: cecbc9b6d63acc947bc8d872ede059e8, type: 3}
+  - Key: Monster_shehunguai_qiankundanuoyi_Clip05
+    Prefab: {fileID: 7936213779088732664, guid: 9d34035520b64dd449ec43dd034455a7, type: 3}
+  - Key: Monster_skeleton_casting_Clip01
+    Prefab: {fileID: 2512156462186281534, guid: ee47e6213de91a340b539a2e0170beaf, type: 3}
+  - Key: Monster_skeleton_casting_Clip02
+    Prefab: {fileID: 760348618473182312, guid: 5aeed70440825ed4c935a6feac19deeb, type: 3}
+  - Key: Monster_skeleton_deadmancrawling_02
+    Prefab: {fileID: 306056695206258578, guid: ce59f9726b86fba4a9a060502c73ec6d, type: 3}
+  - Key: Monster_skeleton_jumpattack_01
+    Prefab: {fileID: 1105089961634309221, guid: 506b92148a5d5d047a6ba788c62377a6, type: 3}
+  - Key: Monster_skeleton_killstorm
+    Prefab: {fileID: 5867320341810844832, guid: 575f16f9a20cac1408705d2ba67daea4, type: 3}
+  - Key: Monster_skeleton_killstorm01
+    Prefab: {fileID: 6221763478716440318, guid: 01913b94ae9786842b863adc50fe538e, type: 3}
+  - Key: Monster_skeleton_scream_Clip01
+    Prefab: {fileID: 6409596281247266823, guid: 470babf34d2fec543a2db2a686c16d6d, type: 3}
+  - Key: Monster_skeleton_thunderthree_Clip02
+    Prefab: {fileID: 723773202694299981, guid: 30158b1d20b90e84b89056c763264d14, type: 3}
+  - Key: Monster_skeleton_towattack_Clip01
+    Prefab: {fileID: 8629345282889700147, guid: 426e8ec47241d6d4c8572b3db5238a14, type: 3}
+  - Key: Monster_spider_attack_dropelectric_racing_02
+    Prefab: {fileID: 787148558138684798, guid: 462c3be8a5ca723458003b1c711de3e3, type: 3}
+  - Key: Monster_spider_attack_hand_racing_01
+    Prefab: {fileID: 7764907492684140412, guid: e04f191eaf7e2974f9ea59ca0cc9a368, type: 3}
+  - Key: Monster_spider_attack_stone_01
+    Prefab: {fileID: 4486357765383952201, guid: cb84d69198023ee4c93151f40b8dbf32, type: 3}
+  - Key: Monster_spider_herobattle
+    Prefab: {fileID: 8197612418370664802, guid: 5723c360079020748bae7fada5e45526, type: 3}
+  - Key: Monster_spider_herobattle_01
+    Prefab: {fileID: 1735234770714596416, guid: 987a0819770cc974db2f7af49283b59e, type: 3}
+  - Key: Monster_spittler_red_fireworld_dragon_01
+    Prefab: {fileID: 6676438895255386303, guid: 59181208c1f79e6428128c2767363189, type: 3}
+  - Key: Monster_troll_black_jumpboom_Clip02
+    Prefab: {fileID: 3256229114262913609, guid: a57ee4859da09fa43be9ead4d6157de6, type: 3}
+  - Key: Monster_troll_icewave_boss_secondchapter_Clip01
+    Prefab: {fileID: 6246069314418738058, guid: 513e5213a5913af40adb914f5d42a51f, type: 3}
+  - Key: Monster_unstable_cannon_02
+    Prefab: {fileID: 474612017484537649, guid: e1fce272420a5d84083e0754e8cdf0df, type: 3}
+  - Key: Monster_unstable_cannon_03
+    Prefab: {fileID: 111152416232478267, guid: 9ed78f1d9ba13a04a8806f70a73dd6a2, type: 3}
+  - Key: Monster_unstable_combo_01
+    Prefab: {fileID: 6626517558186174953, guid: 5b614cb5c22306d46bd0d3419fc74e8c, type: 3}
+  - Key: Monster_unstable_jumpattack_01
+    Prefab: {fileID: 7359459794611346660, guid: e924172c7bba5c94e963bfb76a5f0e25, type: 3}
+  - Key: Monster_unstable_saw_02
+    Prefab: {fileID: 5533451667995991586, guid: 62b252177e3c1f4448b4907b1814054f, type: 3}
+  - Key: Monster_unstable_teleport_01
+    Prefab: {fileID: 4129414473759886370, guid: c0215d487a41fba43960f0cc50d497de, type: 3}
+  - Key: Monster_wraith_darktouch_Clip01
+    Prefab: {fileID: 59922702553097467, guid: d9944ad5e6c5488499b23a683ed09752, type: 3}
+  - Key: Monster_wraith_recoveryskill_Clip01
+    Prefab: {fileID: 2689896042055781042, guid: fe67e4fdbfeabd644bf5d2be6d695443, type: 3}
+  - Key: NPC_Velskud_avatar_herobattlefield_Clip01
+    Prefab: {fileID: 2648750046953113531, guid: c5e7d6287c34cd44cb019a7eadf4b4f3, type: 3}
+  - Key: NPC_Velskud_avatar_herobattlefield_Clip02
+    Prefab: {fileID: 2765502519340413573, guid: 4ba80ce0cce72d7498cc91bc59f826e5, type: 3}
+  - Key: NPC_Velskud_onelight_Clip01
+    Prefab: {fileID: 7269855488939734502, guid: 73c2f2451e5f85f449b8f767015f4216, type: 3}
+  - Key: NPC_Velskud_onelight_Clip02
+    Prefab: {fileID: 2761507582956816388, guid: 306f562281c91334ea28e808ef3b85d6, type: 3}
+  - Key: NPC_Velskud_raid_herobattlefield_01
+    Prefab: {fileID: 1426848394561290848, guid: cf7633e73e2d8fb4d92ae2d9eaaaaec2, type: 3}
+  - Key: NPC_Velskud_stompnslash_elite_fast_Clip01
+    Prefab: {fileID: 2230940832396824238, guid: 2027129a7813d094bb12bd8ecfcd618a, type: 3}
+  - Key: NPC_Velskud_stompnslash_elite_fast_Clip02
+    Prefab: {fileID: 4436173685924181798, guid: a5cb30e945142554b868e3445aee6a13, type: 3}
+  - Key: NPC_Velskud_wing_darktouch_Clip01
+    Prefab: {fileID: 2304680388149156367, guid: 7bd95b3c5b711a044b1a575d2d6f2f07, type: 3}
+  - Key: NPC_Velskud_wing_darktouch_Clip02
+    Prefab: {fileID: 4793236283058168375, guid: e1156cb42e9ade04daf1c3a538b6cc1c, type: 3}
+  - Key: NPC_Velskud_wing_wall_Clip01
+    Prefab: {fileID: 2045736396319660629, guid: a611a5132ffe7ca48b4a73d963625c44, type: 3}
+  - Key: NPC_Velskud_wing_wall_Clip02
+    Prefab: {fileID: 5175922589521047170, guid: 5310bb193fe251846a4c0ca018845b52, type: 3}
+  - Key: NPC_Velskud_wing_wall_Clip03
+    Prefab: {fileID: 3094510209868928260, guid: 1553f7013e295264b88555d1af053688, type: 3}
+  - Key: NPC_geraint_attack_A1_01
+    Prefab: {fileID: 8481950493954880808, guid: 0ec1efcfefa94524bab6caa31604f08a, type: 3}
+  - Key: NPC_geraint_attack_A2_01
+    Prefab: {fileID: 541107434114987706, guid: f4fea7816f269cf41bfc33d65aa4c204, type: 3}
+  - Key: NPC_geraint_bloodshield_01
+    Prefab: {fileID: 3141556221030954967, guid: 8463744c8496628488a5157623ac71d9, type: 3}
+  - Key: NPC_geraint_chargeattack_Clip02
+    Prefab: {fileID: 4985431217739110164, guid: f3db7b9d6f0e3714a84c7b9b4e826b7d, type: 3}
+  - Key: NPC_geraint_defenseshield_01
+    Prefab: {fileID: 9206529264912914477, guid: 2a8831cbe908cc54ebd6c2638c5e00d7, type: 3}
+  - Key: NPC_geraint_defenseshield_02
+    Prefab: {fileID: 1158937239117676805, guid: cc06359c858bb784dbc0283a07dc61b4, type: 3}
+  - Key: NPC_geraint_variations_Clip01
+    Prefab: {fileID: 6461551113214567857, guid: a30b4f101e0dffb4cb378c761a6cc09d, type: 3}
+  - Key: NPC_geraint_variations_Clip02
+    Prefab: {fileID: 315349711107135167, guid: f37d819e3203f404db2d185513052a07, type: 3}
+  - Key: NPC_velskud_attack_A1_01
+    Prefab: {fileID: 7158581929675735112, guid: 6420ba5ee97be654a9591d2ff7bac450, type: 3}
+  - Key: NPC_velskud_attack_A2_01
+    Prefab: {fileID: 2659219314464178666, guid: e8ee07a9adae98e46a6e32ce904e8dab, type: 3}
+  - Key: NPC_velskud_attack_A3_01
+    Prefab: {fileID: 3104385738671052167, guid: 2673d149e8856b94a88ab416f6a44ac3, type: 3}
+  - Key: NPC_velskud_attack_A4_01
+    Prefab: {fileID: 6098450958995438336, guid: cbe190712a656314cbc10153601eb7a1, type: 3}
+  - Key: Npc_geraint_dragon_attack_Cilp05
+    Prefab: {fileID: 2936457953020662947, guid: 81ed157d94bfd3b46b2de50da8afb406, type: 3}
+  - Key: Player_Cleric_attack_leidianzhishou_Clip01
+    Prefab: {fileID: 7920434415912978429, guid: 9ad6a1152dd8e9c4fa71d79850ef3180, type: 3}
+  - Key: Player_Cleric_attack_leidianzhishou_ex_Clip01
+    Prefab: {fileID: 1558044338229024053, guid: 8f1d7e822359b884c8595ebb715ea729, type: 3}
+  - Key: Player_academic_attack_C2H5OH_Clip02
+    Prefab: {fileID: 3710348713933908385, guid: 28b6d535dbad0864fb0fd1e30cc70103, type: 3}
+  - Key: Player_academic_attack_C2H5OH_Clip03
+    Prefab: {fileID: 415761696141343726, guid: 97670826edc0c8e419dd4382e3343ad3, type: 3}
+  - Key: Player_academic_attack_bingguangshu_Clip01
+    Prefab: {fileID: 5390547319560393440, guid: d83e05767ffb8fe458e9d4d53bc42852, type: 3}
+  - Key: Player_academic_attack_bingguangshu_Clip02
+    Prefab: {fileID: 2886783376324171386, guid: a99b9c009e7b3984b929fc67a7808cde, type: 3}
+  - Key: Player_academic_attack_bingguangshu_ex_Clip01
+    Prefab: {fileID: 6377094138774869030, guid: f9bf4a75030e57b4f9c12efca734ea06, type: 3}
+  - Key: Player_academic_attack_bingxueliantian_Clip02
+    Prefab: {fileID: 291838708833209724, guid: 9ec98ca59ee33054eb2c9db3d0b398ae, type: 3}
+  - Key: Player_academic_attack_bingxueliantian_Clip03
+    Prefab: {fileID: 8395159297653081675, guid: bd8c269042a710e4899b6b57a55a9772, type: 3}
+  - Key: Player_academic_attack_bingzhushifang_Clip01
+    Prefab: {fileID: 8697577786364643007, guid: 60eb52a33e858eb428bfda741c50710a, type: 3}
+  - Key: Player_academic_attack_chaodazhongbangzhadan_Clip01
+    Prefab: {fileID: 2601068690935841950, guid: f0f09b1235df23c4298ceaee5500a117, type: 3}
+  - Key: Player_academic_attack_chaodazhongbangzhadan_Clip07
+    Prefab: {fileID: 2086518997216259232, guid: 6fede49216062ab42a3311b4d12b490f, type: 3}
+  - Key: Player_academic_attack_chaodazhongbangzhadan_ex_Clip01
+    Prefab: {fileID: 595645883668220442, guid: b14c0287d6c74204ebc03b49503e008e, type: 3}
+  - Key: Player_academic_attack_cuihui_Clip01
+    Prefab: {fileID: 245558878762644338, guid: c23bb3afe9ac7a1469f6994d7e084f99, type: 3}
+  - Key: Player_academic_attack_cuihui_Clip02
+    Prefab: {fileID: 5080611159530823094, guid: 93f3ddcc4f75c1243b492073abdb93eb, type: 3}
+  - Key: Player_academic_attack_cuimian_Clip01
+    Prefab: {fileID: 3625139879350493053, guid: f72d86d72b60a5f4baf0ea95ce65220c, type: 3}
+  - Key: Player_academic_attack_dianguangshouliudan_Clip01
+    Prefab: {fileID: 4672132469594074646, guid: d60965f469dc2ed46bd74cae99bb9bce, type: 3}
+  - Key: Player_academic_attack_duchi_Clip03
+    Prefab: {fileID: 7947597715614179780, guid: 4dfdb6b7d3615ee47a6240be0db1b646, type: 3}
+  - Key: Player_academic_attack_duchi_Clip05
+    Prefab: {fileID: 3366058596455667877, guid: ae48bbb6ec37275479aa4ff621f269a7, type: 3}
+  - Key: Player_academic_attack_duchi_Clip06
+    Prefab: {fileID: 4462457130067679018, guid: 630748cc95237c54ca4d865f93337dec, type: 3}
+  - Key: Player_academic_attack_duqibaoji_Clip01
+    Prefab: {fileID: 8157815119653619156, guid: 6b2523adbed87ec41936a2736b23175e, type: 3}
+  - Key: Player_academic_attack_duqibaoji_Clip02
+    Prefab: {fileID: 8482379255537439157, guid: 6d8140e5fb353ad42bd410a2ab2228cb, type: 3}
+  - Key: Player_academic_attack_duqibaoji_Clip03
+    Prefab: {fileID: 5845945361640848838, guid: fe3b31021349e6246be5d1490b02d365, type: 3}
+  - Key: Player_academic_attack_duqibaoji_Clip04
+    Prefab: {fileID: 136347074294240090, guid: 982a2e3e8167e1e45a2f1c9c1507f3c3, type: 3}
+  - Key: Player_academic_attack_duqijuneng_Clip01
+    Prefab: {fileID: 6952618545530807788, guid: 83ef0930845267342bc87e0100e9831f, type: 3}
+  - Key: Player_academic_attack_duqijuneng_ex_Clip01
+    Prefab: {fileID: 4472588069811300362, guid: c48f974f3e466714a803a5b27a425b9a, type: 3}
+  - Key: Player_academic_attack_hanbingchuoci_Clip01
+    Prefab: {fileID: 7267876503964023915, guid: 68e4445af2d9f5446abdf3d826fc77d0, type: 3}
+  - Key: Player_academic_attack_hanbingchuoci_ex_Clip01
+    Prefab: {fileID: 1696934058592113450, guid: 6e7814f5695b14b4cbe53686fbbb770c, type: 3}
+  - Key: Player_academic_attack_hongji_Clip01
+    Prefab: {fileID: 8636170835074900233, guid: 4e6e74d193b401548b562413173c2b91, type: 3}
+  - Key: Player_academic_attack_huaxueshouliudan_Clip02
+    Prefab: {fileID: 8881200930644154972, guid: 857909b26a4a0b84ea4684d2a975cbf0, type: 3}
+  - Key: Player_academic_attack_hunheganran_Clip01
+    Prefab: {fileID: 2608885696922267538, guid: 298d19a4451b6ad4f9d40c1452faa8d2, type: 3}
+  - Key: Player_academic_attack_hunheganran_Clip02
+    Prefab: {fileID: 6253046572732890077, guid: 43144e5f30054aa44a56fcc5741b0c8d, type: 3}
+  - Key: Player_academic_attack_huojiantiaoyue2_Clip01
+    Prefab: {fileID: 854814083895438840, guid: fc4f80fff3d860942a63ed4e9bb90117, type: 3}
+  - Key: Player_academic_attack_jibing_Clip02
+    Prefab: {fileID: 4217108362061233055, guid: d11fd955619cbd94ebe383b252cfa6e6, type: 3}
+  - Key: Player_academic_attack_mantianguohai_Clip01
+    Prefab: {fileID: 1658075318986203602, guid: 95e069550577f3c459eadfcb6fb68a4d, type: 3}
+  - Key: Player_academic_attack_mantianguohai_Clip02
+    Prefab: {fileID: 3605960748936882803, guid: 511aceec65878214e89c3480f3cf7e36, type: 3}
+  - Key: Player_academic_attack_naodianbotoushe_ex_Clip01
+    Prefab: {fileID: 7588042039109711397, guid: b8c827d6b517cf443bd6516c71204639, type: 3}
+  - Key: Player_academic_attack_penshe_Clip01
+    Prefab: {fileID: 6558481096004384376, guid: 0ac82881ccbf8704c96c9a97f025cce6, type: 3}
+  - Key: Player_academic_attack_penshe_Clip02
+    Prefab: {fileID: 864968509034579986, guid: 56d9bf77dfecea14d81b0e5c0d663915, type: 3}
+  - Key: Player_academic_attack_penshe_ex_Clip01
+    Prefab: {fileID: 8783042997393171423, guid: a6ff8be6151d3874eb05c365527a3316, type: 3}
+  - Key: Player_academic_attack_pingpangbaoli_Clip01
+    Prefab: {fileID: 8148605182718193214, guid: f2b67ddcb98f83047ad1e13da371501a, type: 3}
+  - Key: Player_academic_attack_pingpangbaoli_ex_Clip02
+    Prefab: {fileID: 8203961283413806871, guid: ea6861e107fd54149a681414cd443441, type: 3}
+  - Key: Player_academic_attack_sanlianshe_Clip02
+    Prefab: {fileID: 2219473276521172337, guid: d2217c04cd825b0449c70f6593a98ba5, type: 3}
+  - Key: Player_academic_attack_shenghuadaodan_Clip02
+    Prefab: {fileID: 6352197020604388361, guid: bf87a899378a6a7458dc5813d0efc656, type: 3}
+  - Key: Player_academic_attack_shenghuadaodan_Clip03
+    Prefab: {fileID: 7977604317424304222, guid: 2d371f885fc00044d8decbfe9be79fc7, type: 3}
+  - Key: Player_academic_attack_shenghuadaodan_Clip04
+    Prefab: {fileID: 4634711175242996429, guid: 4c614899304d3ff479534f37d21aefba, type: 3}
+  - Key: Player_academic_attack_shenghuadaodan_ex_Clip01
+    Prefab: {fileID: 2013358641345941125, guid: c949e3380b5641542b7999976808c7bb, type: 3}
+  - Key: Player_academic_attack_tianji_Clip01
+    Prefab: {fileID: 5355743153274921249, guid: 0dd6b5af5ec102b47812fc8b304ee2da, type: 3}
+  - Key: Player_academic_attack_xuanyunshouliudan_Clip01
+    Prefab: {fileID: 8690333331134740549, guid: 246d781362ac2034091ca31ce9057ef3, type: 3}
+  - Key: Player_academic_attack_xuanzhuanbaoli_Clip01
+    Prefab: {fileID: 9125151148287474703, guid: 2c6bee294c4d2e0408995febd77e3afa, type: 3}
+  - Key: Player_academic_attack_yanjiangboliu_Clip01
+    Prefab: {fileID: 6462204778940098944, guid: aa5a2e170c9168c4082d85ee9a39ef53, type: 3}
+  - Key: Player_academic_attack_yanjiangboliu_Clip02
+    Prefab: {fileID: 5041762936440916450, guid: 48da642b0d7cd1445a34d63b94096b20, type: 3}
+  - Key: Player_academic_attack_yanjiangboliu_ex_Clip01
+    Prefab: {fileID: 3575986116510851706, guid: 3e7130799baec7042a492842739b1d75, type: 3}
+  - Key: Player_academic_attack_yanjiangchuoci_Clip01
+    Prefab: {fileID: 646690359969491830, guid: 79122a6508c1b7b49af11f10180be0bb, type: 3}
+  - Key: Player_academic_attack_yanjiangqiang_Clip01
+    Prefab: {fileID: 4160646061176614068, guid: bb2c4c22e17fa3240a8e2046dd2e0352, type: 3}
+  - Key: Player_academic_attack_yanjiangqiang_ex_Clip01
+    Prefab: {fileID: 7380612589661896564, guid: 1bb7416df78ec5c4e8701bcc1b62acbf, type: 3}
+  - Key: Player_academic_attack_zhaohuanshehunguai_Clip01
+    Prefab: {fileID: 6211153627718388934, guid: 7f8f7a9b6be7d9b4aab2548d613a2bc3, type: 3}
+  - Key: Player_academic_attack_zhaohuanshehunguai_Clip02
+    Prefab: {fileID: 5467705040480843482, guid: e30b8047621991f4fa3b3bbefb6dfaba, type: 3}
+  - Key: Player_academic_attack_zhongbangya_Clip01
+    Prefab: {fileID: 1542458078269640113, guid: 370dc32ce464f5d4fb9fc1e50937e1fe, type: 3}
+  - Key: Player_academic_attack_zhongbangzhadan_ex_preview
+    Prefab: {fileID: 7938268576016368295, guid: d465566330169dd40bb73acfbd01db40, type: 3}
+  - Key: Player_academic_attack_zhongbangzhadan_preview
+    Prefab: {fileID: 5643404497844868188, guid: 47ce740d834556d4bbf2a6562cd70dd9, type: 3}
+  - Key: Player_academic_buff_jiweijiu_Clip01
+    Prefab: {fileID: 5436816005036883145, guid: 3a3870042ebf817499de96bff6d5f64a, type: 3}
+  - Key: Player_academic_buff_shangla_Clip01
+    Prefab: {fileID: 7326715139987896162, guid: 18050292fe1602d4fa764c37cea8fd99, type: 3}
+  - Key: Player_academic_buff_xisheng_Clip01
+    Prefab: {fileID: 3386196738556908480, guid: d4908713ddbaab4428aaab5f190e70b6, type: 3}
+  - Key: Player_academic_buff_zhiyuliu_Clip01
+    Prefab: {fileID: 6083901131775468978, guid: ddad724986988be4689e8cba9abd9966, type: 3}
+  - Key: Player_academic_buff_zhiyuliu_Clip02
+    Prefab: {fileID: 5056845492166218604, guid: 4ce4e76e167082f439447921c19fda6d, type: 3}
+  - Key: Player_academic_buff_zhiyuliu_ex_Clip01
+    Prefab: {fileID: 6849256128816715403, guid: b74a82679c42ac3488e998b370af07df, type: 3}
+  - Key: Player_academic_buff_zhiyuliu_ex_Clip02
+    Prefab: {fileID: 2920000852378237875, guid: 0518014d178ad9c4593e3f2324c4a011, type: 3}
+  - Key: Player_academic_dash_Clip01
+    Prefab: {fileID: 6821817523892370297, guid: d7ffe4d3ec2da8140af5d2eeb0c6f4f9, type: 3}
+  - Key: Player_archer_attack_baolieti_ex_Clip02
+    Prefab: {fileID: 4350674865828235662, guid: da025f5a373796e4899a422bda6e238c, type: 3}
+  - Key: Player_archer_attack_baolieti_ex_Clip03
+    Prefab: {fileID: 2205303087214481496, guid: 44b8ae72079c59540a5171da8a7b3db7, type: 3}
+  - Key: Player_archer_attack_baolieti_ex_Clip04
+    Prefab: {fileID: 6967996145876371877, guid: 98ac1b044ab3bcf408e0e22cb7cc9820, type: 3}
+  - Key: Player_archer_attack_baowei_ex_Clip03
+    Prefab: {fileID: 1400780204783239834, guid: 82f48db0202045344861929b10fdba97, type: 3}
+  - Key: Player_archer_attack_baozhajianshi_Clip01
+    Prefab: {fileID: 7065588542478148556, guid: c49118b180fb44b40901a6c5e6cb311c, type: 3}
+  - Key: Player_archer_attack_baozhajianshi_ex_Clip02
+    Prefab: {fileID: 1858802180329111137, guid: ed000b9beca6e9b48be56321004a8835, type: 3}
+  - Key: Player_archer_attack_baozhajianshi_ex_Clip03
+    Prefab: {fileID: 5621022693960153107, guid: b2755e6b48218a04b989534405c5e69d, type: 3}
+  - Key: Player_archer_attack_duoduansheji_Clip01
+    Prefab: {fileID: 6149076544871825266, guid: 3de75cb73e3c582419573a761cb46a29, type: 3}
+  - Key: Player_archer_attack_jizhongsheji_ex_Clip01
+    Prefab: {fileID: 4398098883019133667, guid: 36ec245d05f8be54f808f5e9f64dc6d2, type: 3}
+  - Key: Player_archer_attack_jizhongsheji_ex_Clip02
+    Prefab: {fileID: 5038883714966640052, guid: 61e6d78e9dc294d49a7bc7f9e4f36fab, type: 3}
+  - Key: Player_archer_attack_jufengwu_Clip01
+    Prefab: {fileID: 8214873005433689479, guid: 85d248c155aabb54c917b1ad0c8a0ff4, type: 3}
+  - Key: Player_archer_attack_jufengwu_Clip02
+    Prefab: {fileID: 1476504159061268731, guid: f44b877b8c92e364c9cd1ecd965e523a, type: 3}
+  - Key: Player_archer_attack_jufengwu_Clip03
+    Prefab: {fileID: 614501458373022306, guid: 8f555f47a3f90a04987ebdf1e26c9e21, type: 3}
+  - Key: Player_archer_attack_jufengwu_Clip04
+    Prefab: {fileID: 929966761322034058, guid: b74eb993c8090c44ebb2957b4a92bae4, type: 3}
+  - Key: Player_archer_attack_jufengwu_Clip05
+    Prefab: {fileID: 1889549486092027250, guid: 717ab308fd0f58d44a8999037f28db91, type: 3}
+  - Key: Player_archer_attack_jufengwu_Clip06
+    Prefab: {fileID: 6816354704773355959, guid: f5ca3eab2ccc4694781ad1d7165187dc, type: 3}
+  - Key: Player_archer_attack_jufengwu_ex_Clip01
+    Prefab: {fileID: 7927497632179864942, guid: 0342e7f63130b104c848da6e55fe2a27, type: 3}
+  - Key: Player_archer_attack_junengsheji_Clip01
+    Prefab: {fileID: 8713367743806348602, guid: 96351115972c5524eb28c83c8bb128a1, type: 3}
+  - Key: Player_archer_attack_junengsheji_ex_Clip02
+    Prefab: {fileID: 3205466953392324902, guid: 8990a0cad8e5f55448b00271771c78b4, type: 3}
+  - Key: Player_archer_attack_luoxuandaoren_Clip02
+    Prefab: {fileID: 7221236796442557983, guid: d6eec77bd1dbf784184ffa7ea1bb0053, type: 3}
+  - Key: Player_archer_attack_luoxuanfengbao_ex_Clip01
+    Prefab: {fileID: 3989900275194332031, guid: 1ee06fd835a79d0408ddd70cbd3ffec8, type: 3}
+  - Key: Player_archer_attack_luoxuanfengbao_ex_Clip03
+    Prefab: {fileID: 4955087838739999205, guid: 3efaec81b32347d448bda541b9c85a10, type: 3}
+  - Key: Player_archer_attack_luoxuanfengbao_ex_Clip04
+    Prefab: {fileID: 597767368596503449, guid: 8ffb0754bcefa9745a4caaa6601f4fb3, type: 3}
+  - Key: Player_archer_attack_luoxuanti_ex_Clip01
+    Prefab: {fileID: 8728449871295183860, guid: 1b0a4bbe174893b479053622bca248a5, type: 3}
+  - Key: Player_archer_attack_luoxuanti_ex_Clip02
+    Prefab: {fileID: 629457457274102375, guid: eb29c923f869036428a3a6141e2cd404, type: 3}
+  - Key: Player_archer_attack_qiangxuanfengtui_Clip02
+    Prefab: {fileID: 2729780773470685256, guid: e19a4e8a242f5c9438fdd4bbc0d7ad98, type: 3}
+  - Key: Player_archer_attack_shensusheji_ex_Clip01
+    Prefab: {fileID: 5962414161771091881, guid: 24680688dc816b348a0c3e41428222ef, type: 3}
+  - Key: Player_archer_attack_shixuekuangchao_ex_Clip01
+    Prefab: {fileID: 4567355911934325374, guid: ab5bb90d13655b94c9d34a9593f98456, type: 3}
+  - Key: Player_archer_attack_shixuekuangchao_ex_Clip02
+    Prefab: {fileID: 4760260716168064560, guid: 1899cd587521dab4a81b24ec9e24a9b6, type: 3}
+  - Key: Player_archer_attack_tishe_ex_Clip03
+    Prefab: {fileID: 1132374333644824653, guid: de009fe073dc9dc44871ce061c4f11bd, type: 3}
+  - Key: Player_archer_attack_touxidian_ex_preview_Clip02
+    Prefab: {fileID: 6162786431871359185, guid: 7d3a93946536185498e5064e116c873b, type: 3}
+  - Key: Player_archer_attack_touxidian_preview_Clip03
+    Prefab: {fileID: 4308666214506503906, guid: 10bdfe109a8be3d448f2e470816c6c87, type: 3}
+  - Key: Player_archer_attack_xuanfengfeitui_ex_Clip01
+    Prefab: {fileID: 949757411155104114, guid: 5beaac93d352721448db8c7142d2c9e3, type: 3}
+  - Key: Player_archer_attack_xuanfengfeitui_ex_Clip02
+    Prefab: {fileID: 6616918634885277810, guid: 9b20a22012dcca144ba64801eced6e30, type: 3}
+  - Key: Player_archer_attack_yingjichangkong_ex_Clip01
+    Prefab: {fileID: 3179489022954841775, guid: 48b33f2439455894ebb101f74b6acc3f, type: 3}
+  - Key: Player_archer_attack_zhuifengjian_Clip01
+    Prefab: {fileID: 8816955844082453549, guid: a438f0e14a9f4e845beb1af1291a25c1, type: 3}
+  - Key: Player_archer_attack_zhuifengjian_Clip03
+    Prefab: {fileID: 8909658411034605146, guid: 7527e6bf6273c3d42b71a6e819c8c3ca, type: 3}
+  - Key: Player_archer_attack_zhuizongjian_ex_Clip01
+    Prefab: {fileID: 259503170677847214, guid: 8a86433f30a8f7445b7d035a54be4a26, type: 3}
+  - Key: Player_archer_attack_zhuizongjian_ex_Clip02
+    Prefab: {fileID: 8805177955048660731, guid: 3bf75e4c9e441654a8943d6ce9ba1bf2, type: 3}
+  - Key: Player_archer_buff_mofabaoxue_Clip01
+    Prefab: {fileID: 4302854347679942871, guid: d4484de25922ada4eace39e8e9fb651f, type: 3}
+  - Key: Player_archer_buff_yanchushijian_Clip01
+    Prefab: {fileID: 7320141649229652561, guid: 9db73534b22bbf24c9e6790908721b51, type: 3}
+  - Key: Player_archer_jianyu_Clip01
+    Prefab: {fileID: 9102514102694490656, guid: cc2232df93c26954ab069e6942658197, type: 3}
+  - Key: Player_archer_miaozhun_Clip01
+    Prefab: {fileID: 1996757807752203252, guid: c47fe9ab731061941b3ec5fd2971ee17, type: 3}
+  - Key: Player_cleric_attack_coupleultra_Clip02
+    Prefab: {fileID: 8152978178554952190, guid: bcafcfa5121a97949ad1d0aea6cd86b0, type: 3}
+  - Key: Player_cleric_attack_coupleultra_Clip03
+    Prefab: {fileID: 3257214472426821211, guid: ffb9c7a43c1e3b54f821a1de65e3755b, type: 3}
+  - Key: Player_cleric_attack_dunchong_Clip04
+    Prefab: {fileID: 1019612473927161066, guid: a1292bb6101efdb4dafed6e1e6d7091d, type: 3}
+  - Key: Player_cleric_attack_huweizhezishi_Clip01
+    Prefab: {fileID: 1629440020719381826, guid: efd334ca774482c4ba6d9d82552e483e, type: 3}
+  - Key: Player_cleric_attack_huweizhezishi_Clip02
+    Prefab: {fileID: 3541219161818383192, guid: 2eea5cb1db50ad5479a87ebfa2d8b501, type: 3}
+  - Key: Player_cleric_attack_jignshenbaopo_Clip02
+    Prefab: {fileID: 3928252106453522977, guid: 624c560e76a819143a60d4323987fa31, type: 3}
+  - Key: Player_cleric_attack_leibao_Clip01
+    Prefab: {fileID: 6551754083179431463, guid: 6629861223634b54a82dc19a97b57a36, type: 3}
+  - Key: Player_cleric_attack_leibao_ex_Clip02
+    Prefab: {fileID: 3228247119895775030, guid: 108bd2ef89fd33e4ba5531a03746596b, type: 3}
+  - Key: Player_cleric_attack_leishenzhichui_Clip01
+    Prefab: {fileID: 4997445563552191479, guid: 081d19377ccda8048b96048273716222, type: 3}
+  - Key: Player_cleric_attack_leishenzhichui_Clip02
+    Prefab: {fileID: 8452228030340239834, guid: 5d4d7452526db684da9fca7413e35cdf, type: 3}
+  - Key: Player_cleric_attack_leishenzhichui_Clip03
+    Prefab: {fileID: 3040060600448519870, guid: 0e8ddaf53db33a54eb587661f326b485, type: 3}
+  - Key: Player_cleric_attack_pojia_Clip01
+    Prefab: {fileID: 2086381496219200528, guid: 2bc2e6bb13bcbdb4cb68f5085f83bb5f, type: 3}
+  - Key: Player_cleric_attack_qiancheng_Clip02
+    Prefab: {fileID: 5262423518848312450, guid: 5a3ccf80576a5a74e93c8f5087945c6a, type: 3}
+  - Key: Player_cleric_attack_qiancheng_Clip03
+    Prefab: {fileID: 3423351177338818802, guid: 1eb1c62aa9a59d0418ce84cb48591d4f, type: 3}
+  - Key: Player_cleric_attack_qiancheng_ex_Clip01
+    Prefab: {fileID: 6588958017155408719, guid: 22e1702e6babb71418c17f102dd7596b, type: 3}
+  - Key: Player_cleric_attack_qiancheng_ex_Clip02
+    Prefab: {fileID: 5293687771039714166, guid: 8440993ce9ceec443a2219e2414ad11e, type: 3}
+  - Key: Player_cleric_attack_qiancheng_ex_Clip04
+    Prefab: {fileID: 243179291749067970, guid: 0f0f099e8c7e8464fa0abf13537659c6, type: 3}
+  - Key: Player_cleric_attack_quanyuzhishou_Clpi01
+    Prefab: {fileID: 6801245328641634820, guid: 48e89833c7683034c9dc1431897a3767, type: 3}
+  - Key: Player_cleric_attack_quanyuzhishou_ex_Clpi01
+    Prefab: {fileID: 8976583157337821502, guid: 1f1c5a26fee7e47458a74653655bb3b1, type: 3}
+  - Key: Player_cleric_attack_shenpanchui_ex_Clip01
+    Prefab: {fileID: 1538653011530368525, guid: ff04c2aefb3d690499989a0f01c344be, type: 3}
+  - Key: Player_cleric_attack_shenpanchui_ex_Clip02
+    Prefab: {fileID: 808170110663619829, guid: e134cf115e5f2964680bd80d1352af6c, type: 3}
+  - Key: Player_cleric_attack_shenpanchui_ex_Clip03
+    Prefab: {fileID: 1093449992555894328, guid: 7d068079cf88bdd4c8dd5aefd50e0b54, type: 3}
+  - Key: Player_cleric_attack_shenshengdadi_Clip01
+    Prefab: {fileID: 2200604391695794183, guid: 06a77f1fe7bdd8e4bba71391a9a8ce5c, type: 3}
+  - Key: Player_cleric_attack_shenshengdadi_Clip02
+    Prefab: {fileID: 4945555168443217591, guid: dd15f8854db46c549b5e059fca498e68, type: 3}
+  - Key: Player_cleric_attack_shenshengduanyan_Clip01
+    Prefab: {fileID: 62117946502651433, guid: 2b78f0dd46715fe459ac9a0da70e5e5f, type: 3}
+  - Key: Player_cleric_attack_shenshengdun_Clpi01
+    Prefab: {fileID: 8238752947715786238, guid: 14b2e9a54b755954c89e03ccc1541e6a, type: 3}
+  - Key: Player_cleric_attack_shenshengfengbao_Clip02
+    Prefab: {fileID: 3206368807043579813, guid: 4c2f248fdeb45bc4885d512a03151dd2, type: 3}
+  - Key: Player_cleric_attack_shenshenghuashen_Clip03
+    Prefab: {fileID: 1703862188941503063, guid: 0e44bef78c3567f4489179c826a7613b, type: 3}
+  - Key: Player_cleric_attack_shenshenghuashen_Clip04
+    Prefab: {fileID: 7529706839229793164, guid: e7c32949fab9e4c488f715a4c149d19d, type: 3}
+  - Key: Player_cleric_attack_shenshenglianji_Clip01
+    Prefab: {fileID: 2698249153338042526, guid: 75d1e0d114f5cae40a6c36de2d917257, type: 3}
+  - Key: Player_cleric_attack_shenshengshizi_ex_Clip01
+    Prefab: {fileID: 6840824518641699130, guid: f88209571ab6f44468bd3bb571abb0cc, type: 3}
+  - Key: Player_cleric_attack_shenshengshizi_ex_Clip02
+    Prefab: {fileID: 5902828744127075161, guid: 4147af18c5d8fd94282ac4a8c1baed77, type: 3}
+  - Key: Player_cleric_attack_shenshengzhichui_Clip02
+    Prefab: {fileID: 4362847478183843170, guid: e116769d5261b6448967b3750d4c3965, type: 3}
+  - Key: Player_cleric_attack_shenshengzhichui_Clip03
+    Prefab: {fileID: 3918814231594571840, guid: 1d9ded578ba0a0948a43cbb3beb33939, type: 3}
+  - Key: Player_cleric_attack_shenshengzhichui_ex_Clip02
+    Prefab: {fileID: 5536412546146809475, guid: 69bd1bfbfe049b246893003de0fd8e54, type: 3}
+  - Key: Player_cleric_attack_shenshengzhiguang_Clip01
+    Prefab: {fileID: 1464238270669933270, guid: 9a79d725c3e1975409a064d830a18599, type: 3}
+  - Key: Player_cleric_attack_shenshengzhishou_Clpi01
+    Prefab: {fileID: 1701901364185807146, guid: c4dab424cdd218d41a1806466bbf3b4e, type: 3}
+  - Key: Player_cleric_attack_tiantangshenpan_Clip01
+    Prefab: {fileID: 1608613684618467543, guid: bbbf5d2324051a34ea6513c17d69458c, type: 3}
+  - Key: Player_cleric_attack_zhangwuzhishou_Clpi01
+    Prefab: {fileID: 6732959774240324918, guid: fa64bd404e6f85d49aa2f47861b291a7, type: 3}
+  - Key: Player_cleric_attack_zhangwuzhishou_ex_Clpi01
+    Prefab: {fileID: 3585318328522566099, guid: 3b5f5c8f66a79e04b87692b94ec5a771, type: 3}
+  - Key: Player_cleric_attack_zhengyizhuangji_Clip01
+    Prefab: {fileID: 4689933568673494704, guid: dca89a361f3ac6744ac4f05d7c5904b8, type: 3}
+  - Key: Player_cleric_attack_zhengyizhuangji_Clip02
+    Prefab: {fileID: 2053115851655140888, guid: a8eb08e9307c4e847a8254e91101bb24, type: 3}
+  - Key: Player_cleric_attack_zhengyizhuangji_Clip03
+    Prefab: {fileID: 3752117232802786966, guid: 5a910322748b6d546b98d0d5cb158b97, type: 3}
+  - Key: Player_cleric_attack_zhengyizhuangji_ex_Clip01
+    Prefab: {fileID: 4486307475294489955, guid: 6e7aad5acabe77741a8ec76e6611ac5b, type: 3}
+  - Key: Player_cleric_attack_zhengyizhuangji_ex_Clip02
+    Prefab: {fileID: 8619300198058411933, guid: 9de3ec839a90b3642ad9962628fe995a, type: 3}
+  - Key: Player_cleric_attack_zhiyuzhishou_ex_Clpi01
+    Prefab: {fileID: 6250046864122014359, guid: 347e4b35f02b7bc4a9b88b601867e720, type: 3}
+  - Key: Player_cleric_attack_zhongji_ex_Clip01
+    Prefab: {fileID: 2573741657198316884, guid: 9cf7ddf2b95e97641b3dc0ea9b1cee9f, type: 3}
+  - Key: Player_cleric_buff_shenpanliliang_Clio01
+    Prefab: {fileID: 4743556285754633000, guid: 6639667494157774dbd781fdca50da24, type: 3}
+  - Key: Player_cleric_wuqingdaji_Clip01
+    Prefab: {fileID: 7517381461172181313, guid: 96da39a4a8dad6541b7b10d03e9aebe8, type: 3}
+  - Key: Player_cleric_wuqingdaji_Clip03
+    Prefab: {fileID: 2450313705717258741, guid: 2cd1fe9eaa296a04382f464025fb936b, type: 3}
+  - Key: Player_sorceress_attack_baofengxue_Clip03
+    Prefab: {fileID: 6508553913328392506, guid: d5d952e89ac4c4143a500ac84c9417f0, type: 3}
+  - Key: Player_sorceress_attack_bingci_Clip01
+    Prefab: {fileID: 528064390757771155, guid: d34f84464e0e1c8408664c56202acc34, type: 3}
+  - Key: Player_sorceress_attack_bingci_ex_Clip01
+    Prefab: {fileID: 3432985426397882514, guid: 35d7f4c4e3f027942b57ae3f6f48e88e, type: 3}
+  - Key: Player_sorceress_attack_bingci_ex_Clip02
+    Prefab: {fileID: 2067193556675632908, guid: 41569de9f38018642afa1bad8b2b3997, type: 3}
+  - Key: Player_sorceress_attack_bingren_Clip01
+    Prefab: {fileID: 7897946306161817777, guid: 81652f3770b91db4c9031b2922bcea36, type: 3}
+  - Key: Player_sorceress_attack_bingren_ex_Clip01
+    Prefab: {fileID: 6384399312155240799, guid: 81eb063607b81a141b133b3cb739a08c, type: 3}
+  - Key: Player_sorceress_attack_bingwu_Clip02
+    Prefab: {fileID: 7223745349644023367, guid: 4adbdebaf97bfd347b3ee4ba68fe7b76, type: 3}
+  - Key: Player_sorceress_attack_bingwu_EX_Clip01
+    Prefab: {fileID: 1590617727844043017, guid: 39ddcb53a086aed49b5d591cbe409479, type: 3}
+  - Key: Player_sorceress_attack_bingwu_ex_Clip03
+    Prefab: {fileID: 9194909604777283188, guid: 6ce65dfe7b5169c49856ee0b60e987ad, type: 3}
+  - Key: Player_sorceress_attack_bingzhupenshe_Clip02
+    Prefab: {fileID: 4272127410282951505, guid: 7889d3334f64e984da566b64f290aecc, type: 3}
+  - Key: Player_sorceress_attack_bingzhupenshe_Clip03
+    Prefab: {fileID: 1059704654582756053, guid: e10108dfae2bf7640a0a7781ec97a403, type: 3}
+  - Key: Player_sorceress_attack_coupleultra_Clip01
+    Prefab: {fileID: 5169768374428694044, guid: 6bb5c59be02ddc44097bb36d2b05e235, type: 3}
+  - Key: Player_sorceress_attack_diyuhuohai_ex_Clip01
+    Prefab: {fileID: 6910381355191123084, guid: 58710f7415bc41649bcc02c2bdbdba8c, type: 3}
+  - Key: Player_sorceress_attack_diyuhuohai_ex_Clip03
+    Prefab: {fileID: 7310745199266258281, guid: d87d8e9bf37a87b46aa0b475b33d9e8a, type: 3}
+  - Key: Player_sorceress_attack_duyun_Clip01
+    Prefab: {fileID: 880496472539753093, guid: 4aed075b3010f124683de2457c9db935, type: 3}
+  - Key: Player_sorceress_attack_duyun_Clip02
+    Prefab: {fileID: 4064041382364639769, guid: 861dd109c5aca714ba54e9bfb333e8a4, type: 3}
+  - Key: Player_sorceress_attack_heianshendian_ex_Clip01
+    Prefab: {fileID: 3549370652296693660, guid: a6b46ee232b8e83479c689e4c0ef995d, type: 3}
+  - Key: Player_sorceress_attack_huoqiang_Clip01
+    Prefab: {fileID: 5494968597137679552, guid: 2122410ee7221eb4a92aa9f39dc1ba00, type: 3}
+  - Key: Player_sorceress_attack_huoqiu_Clip01
+    Prefab: {fileID: 6814648702671216651, guid: 3d255bdb116d31b46a95654cfed2f8f9, type: 3}
+  - Key: Player_sorceress_attack_huoqiu_ex_Clip01
+    Prefab: {fileID: 5169865512510623660, guid: 9e534cccc6781ca46a30abce08dbb683, type: 3}
+  - Key: Player_sorceress_attack_huoyanfengbao_Clip01
+    Prefab: {fileID: 407227522919363758, guid: eb304c7ac17ed2c42a7cdba7b0483fb7, type: 3}
+  - Key: Player_sorceress_attack_huoyanfengbao_Clip02
+    Prefab: {fileID: 1948725224108139747, guid: be9f1e6ac51921d438b69dfa9d7da349, type: 3}
+  - Key: Player_sorceress_attack_jiguangposui_Clip02
+    Prefab: {fileID: 8164548022452682397, guid: 8d8d7e5dc6cd3a24592f36e39c1ce6db, type: 3}
+  - Key: Player_sorceress_attack_jiguangposui_Clip03
+    Prefab: {fileID: 3065418893503607992, guid: ae7a033ea48ac8348b6d435b9ef51732, type: 3}
+  - Key: Player_sorceress_attack_jiguangposui_ex_Clip01
+    Prefab: {fileID: 7375665191101841875, guid: aaf2fdc21cb1d7a44bd1756f7ec0ae4b, type: 3}
+  - Key: Player_sorceress_attack_jiguangposui_ex_Clip02
+    Prefab: {fileID: 7543246174069806320, guid: fa5c2932b575b4a48ae237c02fdf641a, type: 3}
+  - Key: Player_sorceress_attack_jiuweijiguang_Clip03
+    Prefab: {fileID: 1644700613228271689, guid: 7482665a7f035a6439e5be33d3db80c4, type: 3}
+  - Key: Player_sorceress_attack_jiuweijiguang_Clip04
+    Prefab: {fileID: 4875756095083318731, guid: 8075b8ee5bbb60c418072b4a26506c1f, type: 3}
+  - Key: Player_sorceress_attack_jiuweijiguang_Clip05
+    Prefab: {fileID: 3432379055100629862, guid: bb8858e14b043814b868be17e490fecc, type: 3}
+  - Key: Player_sorceress_attack_jiuweijiguang_ex_Clip01
+    Prefab: {fileID: 5789725781000397188, guid: 0e66cf3ee6f7ce84a9c26195718409ac, type: 3}
+  - Key: Player_sorceress_attack_jiuweijiguang_ex_Clip03
+    Prefab: {fileID: 9107629697617054738, guid: a3e11643396e3fa449d8f4eff5373e38, type: 3}
+  - Key: Player_sorceress_attack_junengjiguang_ex_Clip01
+    Prefab: {fileID: 4855157229354093935, guid: c7ee639b87d26df4da9c6f71bcef52d9, type: 3}
+  - Key: Player_sorceress_attack_junengjiguang_ex_Clip02
+    Prefab: {fileID: 941604312940617746, guid: 02da6b4cb9e945846969a6f4a397579e, type: 3}
+  - Key: Player_sorceress_attack_junengjiguang_ex_Clip03
+    Prefab: {fileID: 7534789619308502228, guid: 2ba0802206255e948812d84d4c7bfdf6, type: 3}
+  - Key: Player_sorceress_attack_junengjiguang_ex_Clip04
+    Prefab: {fileID: 7774084492590186681, guid: 8b6bdb18d5b715b4f90d68efdd8f4a4f, type: 3}
+  - Key: Player_sorceress_attack_junengjiguang_ex_Clip05
+    Prefab: {fileID: 3977473466503913505, guid: 90cdc18e8bd8bcd4285e162734f4f3e6, type: 3}
+  - Key: Player_sorceress_attack_junengjiguang_ex_Clip06
+    Prefab: {fileID: 607263201968025914, guid: c59229059a72d4447b9d3730012806ef, type: 3}
+  - Key: Player_sorceress_attack_liuxingyu_Clip01
+    Prefab: {fileID: 585337050589505017, guid: b718713d280558b4e8f1e252e875a951, type: 3}
+  - Key: Player_sorceress_attack_liuxingyu_Clip03
+    Prefab: {fileID: 8206334871506427414, guid: d10dd322315fbfe44936761da4005f86, type: 3}
+  - Key: Player_sorceress_attack_manchangrongjiang_Clip01
+    Prefab: {fileID: 22854908312268751, guid: b5059203ab3996249a314f84fd93d3ac, type: 3}
+  - Key: Player_sorceress_attack_manchangrongjiang_Clip03
+    Prefab: {fileID: 3425586770464941308, guid: fd68c3256c7bbf446bb86c2a9e97b7f8, type: 3}
+  - Key: Player_sorceress_attack_manchangrongjiang_ex_Clip01
+    Prefab: {fileID: 974446068695185756, guid: aa4949382597b17488377d871950f07f, type: 3}
+  - Key: Player_sorceress_attack_manchangrongjiang_ex_Clip02
+    Prefab: {fileID: 6002716033090381095, guid: 3584ac38239280e4eb7fbb1fd4df8563, type: 3}
+  - Key: Player_sorceress_attack_nengliangbaofa_Clip01
+    Prefab: {fileID: 3587913842425489868, guid: ac1f2e144369c124381f6846ace898b1, type: 3}
+  - Key: Player_sorceress_attack_nengliangfanshe_Clip01
+    Prefab: {fileID: 8473143920578464651, guid: 4032d2479eb751442b18d81a4d058a82, type: 3}
+  - Key: Player_sorceress_attack_nengliangfanshe_Clip02
+    Prefab: {fileID: 2955048704185354145, guid: a354a5b9286b77848a66ca9b5e044c01, type: 3}
+  - Key: Player_sorceress_attack_nengliangfanshe_Clip02_preview
+    Prefab: {fileID: 1880067388776671494, guid: 04858b7f7fd48da41a8fe329c83553e9, type: 3}
+  - Key: Player_sorceress_attack_nengliangfanshe_ex_Clip01
+    Prefab: {fileID: 3566033775628771108, guid: d0077445dd406da49bea5184f82b25a9, type: 3}
+  - Key: Player_sorceress_attack_nengliangfanshe_ex_Clip01_preview
+    Prefab: {fileID: 7985337886735187383, guid: 6483d4f034cdb3548ab74c2889ec188d, type: 3}
+  - Key: Player_sorceress_attack_nengliangfanshe_ex_Clip02
+    Prefab: {fileID: 6765059430795926229, guid: 7cc2eb29f7b2e874fa4222253078a410, type: 3}
+  - Key: Player_sorceress_attack_qusan_Clip01
+    Prefab: {fileID: 2790408773256007954, guid: 810dc93102e79ea4688035982c738259, type: 3}
+  - Key: Player_sorceress_attack_qusan_Clip02
+    Prefab: {fileID: 2976029062562940105, guid: 2fb69728814014d44846e8d582751267, type: 3}
+  - Key: Player_sorceress_attack_qusan_Clip03
+    Prefab: {fileID: 6298609595695391120, guid: c3b95b085e3ef71438b15a8801453694, type: 3}
+  - Key: Player_sorceress_attack_shangshengzhongli_Clip01
+    Prefab: {fileID: 5513628065129619203, guid: 9a59bd85dca8415459ceb6e30e5d16f9, type: 3}
+  - Key: Player_sorceress_attack_shangshengzhongli_ex_Clip01
+    Prefab: {fileID: 1645251061661379901, guid: 9c1c75bc1c7378449912fa05c8236f4c, type: 3}
+  - Key: Player_sorceress_attack_shijianganrao_Clip01
+    Prefab: {fileID: 4908171043577913104, guid: 78cefb9b7b526524285978195b3acd2b, type: 3}
+  - Key: Player_sorceress_attack_shikongjiasuo_Clip01
+    Prefab: {fileID: 8700408411918564282, guid: 50cf895ec054a5e4882690b139397b08, type: 3}
+  - Key: Player_sorceress_attack_shuangdong_ex_Clip01
+    Prefab: {fileID: 3106902840474281698, guid: 24e014cc922208d4f816b75adf5057cd, type: 3}
+  - Key: Player_sorceress_attack_zhaohuanheidong_Clip01
+    Prefab: {fileID: 5316566678393442143, guid: 733946b450c3ecf4b9c86bfacc4c40a7, type: 3}
+  - Key: Player_sorceress_attack_zhaohuanheidong_Clip02
+    Prefab: {fileID: 2951130256557155204, guid: 0aa1b101b59dd74468b6413c7e19d0e9, type: 3}
+  - Key: Player_sorceress_attack_zhaohuanheidong_ex_Clip01
+    Prefab: {fileID: 2857599852767985359, guid: dda9379d51de9374dbd54ed5828e26b5, type: 3}
+  - Key: Player_sorceress_attack_zhaohuanheidong_ex_Clip02
+    Prefab: {fileID: 6357915430496382308, guid: 576ce8a0838e2734dbde7bfe7b86378b, type: 3}
+  - Key: Player_sorceress_attack_zhaohuanhuixing_Clip01
+    Prefab: {fileID: 6015665840780058989, guid: 71a41a8f34cc675429ba09dd163a6923, type: 3}
+  - Key: Player_sorceress_attack_zhonglikaiguan_Clip01
+    Prefab: {fileID: 7189262788324843492, guid: f476914d3aaa8024c86c919b77d8b870, type: 3}
+  - Key: Player_sorceress_attack_zhonglikaiguan_ex_Clip01
+    Prefab: {fileID: 2240011923989729260, guid: 9a8e60ca2c01993428fc921c38d2e7ee, type: 3}
+  - Key: Player_sorceress_attack_zhonglikaiguan_ex_Clip03
+    Prefab: {fileID: 7433486668672732021, guid: 4fdac6c5deda2d24da12a96192d97be9, type: 3}
+  - Key: Player_sorceress_attack_zhongliqiu_ex_Clip02
+    Prefab: {fileID: 6797998027746345491, guid: bcd127edc9ab4ee4ca63adc2c95dc7a0, type: 3}
+  - Key: Player_sorceress_bingdun_Clip02
+    Prefab: {fileID: 8759261044626521600, guid: f60bb7f6f6ad4774ea09fdd8c6cd9366, type: 3}
+  - Key: Player_sorceress_buff_hanbingzhangai_Clip02
+    Prefab: {fileID: 9049055283081150589, guid: 1df0595f3cd1dbc498c20e2ce2e045eb, type: 3}
+  - Key: Player_sorceress_buff_hanbingzhangai_Clip04
+    Prefab: {fileID: 5641571691694029800, guid: 838967dc7ed4d184aa4cb7f2eca41341, type: 3}
+  - Key: Player_sorceress_buff_mofadaoqu_Clip01
+    Prefab: {fileID: 7738393435056031115, guid: 68afd9d7235d24f45ac0f829821e4f99, type: 3}
+  - Key: Player_sorceress_buff_shenmi_Clip01
+    Prefab: {fileID: 4057589285911724561, guid: 820da50b960f5fe4ab4a2f091b424585, type: 3}
+  - Key: Player_sorceress_buff_shenmi_Clip02
+    Prefab: {fileID: 4209911064575950826, guid: d7e1568cf54a21847acfbe4ddd7ad2da, type: 3}
+  - Key: Player_sorceress_chuansong_Clip01
+    Prefab: {fileID: 1795718605528885119, guid: fdd3a66c2f06f4b4aa1f0b657cfc0445, type: 3}
+  - Key: Player_sorceress_guangyu_Clip01
+    Prefab: {fileID: 2507647820112527534, guid: a8c773b3c62a3ff42afdee56dd9dc473, type: 3}
+  - Key: Player_sorceress_guangyu_Clip03
+    Prefab: {fileID: 5918653034469058507, guid: 953a27b50d328224b93f07ac19ea3755, type: 3}
+  - Key: Player_sorceress_guangyu_ex_Clip01
+    Prefab: {fileID: 5720265933642774662, guid: 6faace17f7055654fb871d99a3bdb606, type: 3}
+  - Key: Player_sorceress_guangyu_ex_Clip02
+    Prefab: {fileID: 7170342074051416925, guid: 581ec8494338df84690831f0edaa3725, type: 3}
+  - Key: Player_sorceress_shenmimingxiang_Clip01
+    Prefab: {fileID: 6448874563898011522, guid: 7a0c3e33bdcfce24181c1d26adcf3c0c, type: 3}
+  - Key: Player_sorceress_shijianjiasu_Clip01
+    Prefab: {fileID: 90241528447304980, guid: eed3c59f3b8802e49a5817dad53074c3, type: 3}
+  - Key: Player_sorceress_shijianjiasu_Clip02
+    Prefab: {fileID: 3062694287397337571, guid: 9413a18fec2d2fd4f964f87a2027f473, type: 3}
+  - Key: Player_warrior_Ray_xuanfeng_Clip02
+    Prefab: {fileID: 3059313884978296136, guid: b3cbf33853854b445af9a37d828f76ad, type: 3}
+  - Key: Player_warrior_attack_banyuezhan_Clip01
+    Prefab: {fileID: 6227420821884483625, guid: 5383c8efd8c955c44a4a0bab71ca3e34, type: 3}
+  - Key: Player_warrior_attack_banyuezhan_ex_Clip01
+    Prefab: {fileID: 8798432320133525400, guid: 54b27339e532f284aa8c94760d8d1f5b, type: 3}
+  - Key: Player_warrior_attack_banyuezhan_ex_Clip02
+    Prefab: {fileID: 1136286337175494170, guid: a2f39f7d45495634187e1b0b5c300f5e, type: 3}
+  - Key: Player_warrior_attack_chengfagongji_Clio01
+    Prefab: {fileID: 6547591606960159502, guid: ab688f96be20eb94bb4deb4887079f83, type: 3}
+  - Key: Player_warrior_attack_chengfagongji_ex_Clip01
+    Prefab: {fileID: 3012455854368750342, guid: 886d13cf526916a41bee9043f9cfe115, type: 3}
+  - Key: Player_warrior_attack_chengfagongji_ex_Clip02
+    Prefab: {fileID: 4351855667720458374, guid: 6a7338a87a40bcf478d860efd7af0711, type: 3}
+  - Key: Player_warrior_attack_chengjiebo_ex_Clip03
+    Prefab: {fileID: 6479073928832487219, guid: b0712e32cf349c9469d401a9c2124aa2, type: 3}
+  - Key: Player_warrior_attack_chongjibo_Clip01
+    Prefab: {fileID: 6394338603240705861, guid: 0a0e3de0e52696b4dae33545dfcec600, type: 3}
+  - Key: Player_warrior_attack_daxuanwonuhou_Clio01
+    Prefab: {fileID: 5569868848935836392, guid: 80bbebfb91b074b4292c8aa87a6b1fb6, type: 3}
+  - Key: Player_warrior_attack_daxuanwonuhou_Clio02
+    Prefab: {fileID: 6713854502919034358, guid: 543c6c7f12d6aa34898c217c5f3402cf, type: 3}
+  - Key: Player_warrior_attack_daxuanwonuhou_ex_Clip01
+    Prefab: {fileID: 8353009438779807913, guid: 50a695fa2c9ea1d4b833a7934e837d19, type: 3}
+  - Key: Player_warrior_attack_daxuanwonuhou_ex_Clip02
+    Prefab: {fileID: 8350385186002485716, guid: cfa04b81a56115041a18e0f5dbb223b0, type: 3}
+  - Key: Player_warrior_attack_fanweizhadan_Clip01
+    Prefab: {fileID: 3215246189181615576, guid: 05062e8356b5bc042ac4fd8a23a2a2e1, type: 3}
+  - Key: Player_warrior_attack_fanweizhadan_ex_Clip01
+    Prefab: {fileID: 2356298200987788187, guid: 79e33114f9f72b14584f02bcd2483c5b, type: 3}
+  - Key: Player_warrior_attack_fanweizhadan_ex_Clip02
+    Prefab: {fileID: 8468256963344555143, guid: 2b3d7abea531fd64b827245e67bd3481, type: 3}
+  - Key: Player_warrior_attack_feixingchongji_ex_Clip02
+    Prefab: {fileID: 420807182413983010, guid: cb26570f86d0c164599e3f9f717d2ee3, type: 3}
+  - Key: Player_warrior_attack_gundonggongji_Clip02
+    Prefab: {fileID: 8019855736493114276, guid: 5e4ac2e378136554d91c759ecc2871a5, type: 3}
+  - Key: Player_warrior_attack_gundonggongji_Clip04
+    Prefab: {fileID: 1795297366906553906, guid: 4f804ce801a57b34c8ea727a05a716d1, type: 3}
+  - Key: Player_warrior_attack_gundonggongji_ex_Clip01
+    Prefab: {fileID: 1758510416978706599, guid: dd84e2e92c8f5be47b2d044f946992e0, type: 3}
+  - Key: Player_warrior_attack_huikanzitai_Clip01
+    Prefab: {fileID: 390860548190607115, guid: c73ebc742ef655f48a2817717f65c53e, type: 3}
+  - Key: Player_warrior_attack_huikanzitai_Clip03
+    Prefab: {fileID: 8702013508402963776, guid: bfc72a0f7c649554294d283ac480f1a2, type: 3}
+  - Key: Player_warrior_attack_huikanzitai_ex_Clip01
+    Prefab: {fileID: 1958074941840466954, guid: f67f2305875dfbc42bdcb8fffbf36c69, type: 3}
+  - Key: Player_warrior_attack_huimienahan_Clip02
+    Prefab: {fileID: 6022134839843605917, guid: b083b62b53dcf2643a0cc2a45c1d1d32, type: 3}
+  - Key: Player_warrior_attack_jianta_Clip01
+    Prefab: {fileID: 5226801944817615715, guid: 2c6e0a99567a5a442ab142e1c347437c, type: 3}
+  - Key: Player_warrior_attack_jianta_Clip02
+    Prefab: {fileID: 2168211897768706890, guid: f734620326076b648b44e5d7b141334f, type: 3}
+  - Key: Player_warrior_attack_jianta_Clip03
+    Prefab: {fileID: 4095521719712312402, guid: 6718293b75f82bf429ca8d82e7642d7a, type: 3}
+  - Key: Player_warrior_attack_juxingzhadan_Clip01
+    Prefab: {fileID: 21330016574908007, guid: 88ea1fac208288d48896842595a41202, type: 3}
+  - Key: Player_warrior_attack_juxingzhadan_Clip03
+    Prefab: {fileID: 7394737355769672588, guid: 91725dc6313bc7c45ac1b785037a8d5b, type: 3}
+  - Key: Player_warrior_attack_lianguzhuangji_Clio01
+    Prefab: {fileID: 5147441306609668846, guid: b68508554bc27da4f96247fd1442c8ae, type: 3}
+  - Key: Player_warrior_attack_lianguzhuangji_ex_Clip01
+    Prefab: {fileID: 5712509255167796042, guid: e18d73885b73aad4bb2359a9ec72ce0c, type: 3}
+  - Key: Player_warrior_attack_lianguzhuangji_ex_Clip02
+    Prefab: {fileID: 9163265215781807551, guid: e6eef809b04a6094c8c3f4fbb809ed78, type: 3}
+  - Key: Player_warrior_attack_lingkongbaoji_Clip01
+    Prefab: {fileID: 8165758091150571710, guid: 68d2f5aac2fa2b3489eab353f4e2b937, type: 3}
+  - Key: Player_warrior_attack_qieguzhici_Clip02
+    Prefab: {fileID: 1503512301802681645, guid: 69a4c86071689834e8940797825471a6, type: 3}
+  - Key: Player_warrior_attack_qieguzhici_ex_Clip02
+    Prefab: {fileID: 8948910104592538746, guid: 164e662e42a6db54ba8b9e2797899d71, type: 3}
+  - Key: Player_warrior_attack_sanlianzhan_Clip01
+    Prefab: {fileID: 6667184135017729569, guid: d2ea23254b45f56428bab64868afa59b, type: 3}
+  - Key: Player_warrior_attack_sanlianzhan_Clip02
+    Prefab: {fileID: 2928173100522264135, guid: 96a5c2fc1bd98b94283f50b40009038b, type: 3}
+  - Key: Player_warrior_attack_sanlianzhan_ex_Clip02
+    Prefab: {fileID: 1784037601377317045, guid: 5fb2661230d1b3648a2ace93c96be7a4, type: 3}
+  - Key: Player_warrior_attack_sanlianzhan_ex_Clip03
+    Prefab: {fileID: 6192173282606188944, guid: 2e202c6defcb52d40b2ceeed7c9b853b, type: 3}
+  - Key: Player_warrior_attack_shalushengyan_Clip02
+    Prefab: {fileID: 8447891714137158113, guid: 0039233e499734c4c8814869732227df, type: 3}
+  - Key: Player_warrior_attack_shalushengyan_ex_Clip01
+    Prefab: {fileID: 5551958414461514791, guid: e2033497603a0a24ca19dc8e784860e9, type: 3}
+  - Key: Player_warrior_attack_shalushengyan_ex_Clip03
+    Prefab: {fileID: 1299896570555917691, guid: dc8e35fd20577cc43805bb69ed4aee6a, type: 3}
+  - Key: Player_warrior_attack_shalushengyan_ex_Clip04
+    Prefab: {fileID: 721583205904662158, guid: 307b22e69a2063043874bf1091c7cf79, type: 3}
+  - Key: Player_warrior_attack_taifeng_Clip04
+    Prefab: {fileID: 26198713147680920, guid: 0fbe4be4bb7e4ae43aa74adbe575b596, type: 3}
+  - Key: Player_warrior_attack_xuanfeng_ex_Clip01
+    Prefab: {fileID: 8344171209435133536, guid: f5a0797fb7b90644cbfa99637d5c6f0d, type: 3}
+  - Key: Player_warrior_attack_zhenkonglianbao_Clip01
+    Prefab: {fileID: 2969442629942376501, guid: cd6e09406b78fc74c91fd03aedc90b3e, type: 3}
+  - Key: Player_warrior_attack_zhimingpikan_Clip02
+    Prefab: {fileID: 7992230721638971188, guid: e2298077bad861b4282142eb1661475f, type: 3}
+  - Key: Player_warrior_attack_zhimingpikan_ex_Clip01
+    Prefab: {fileID: 1330901557234472924, guid: 75d03f808b226ed4ba8a0e9279247f70, type: 3}
+  - Key: Player_warrior_attack_zhonggouquan_Clip01
+    Prefab: {fileID: 7805220025978633468, guid: 24d89e1c7f6eb4b45972f440bce351c4, type: 3}
+  - Key: Player_warrior_buff_chongfengnuhou_Clip_01
+    Prefab: {fileID: 4728605968329122969, guid: 07adb0bd574eb324285f13be599362c9, type: 3}
+  - Key: Player_warrior_buff_chongfengnuhou_Clip_02
+    Prefab: {fileID: 8574816454056431720, guid: cc8a34443ef184e4b8ae2c394b254bc0, type: 3}
+  - Key: Player_warrior_buff_tiebushan_Clip01
+    Prefab: {fileID: 6269981413957672836, guid: bab63349f7447914a8d49c832ea50da0, type: 3}
+  - Key: Player_warrior_buff_yonggan_Clip01
+    Prefab: {fileID: 4202680454818796264, guid: daddcf48bf00be84fa3a572524fc9db1, type: 3}
+  - Key: Player_warrior_buff_zhanhou_Clip01
+    Prefab: {fileID: 3984122957431609005, guid: 73854405514986b4fa808740af275861, type: 3}
+  - Key: Player_warrior_douqihuti_Clip01
+    Prefab: {fileID: 1493728022603180400, guid: 05082bdc853b15044be32c7d67246ae5, type: 3}
+  - Key: Player_warrior_gaodiren_Clip02
+    Prefab: {fileID: 6261418588111365077, guid: f8f45605d6403ae4a93988ce911f3778, type: 3}
+  - Key: Player_warrior_shenglongzhan_Clip01
+    Prefab: {fileID: 3131617984787499164, guid: d6dddc0b6719aa941ba2cfc756df69cd, type: 3}
+  - Key: Player_warrior_shenglongzhan_Clip02
+    Prefab: {fileID: 6114015914890910893, guid: e6f5124f7f7fea941a7bd866acd5f3f7, type: 3}
+  - Key: Player_warrior_xuanfengzhan_Clip02
+    Prefab: {fileID: 6329774147467453757, guid: 4f34a223695ed9946abc0eb73c16678b, type: 3}
+  - Key: Player_warrior_xuanfengzhan_ex_Clip01
+    Prefab: {fileID: 6498215775052967716, guid: 2a4a0db2854ff23419df3e983e94b5a2, type: 3}
+  - Key: Player_warrior_xuanzhuanchongji_Clip01
+    Prefab: {fileID: 8931503243315031978, guid: 773ecab543918f94b8adbbe464ee4811, type: 3}
+  - Key: Player_warrior_xuanzhuanchongji_EX_Clip01
+    Prefab: {fileID: 6004854239540039883, guid: 2e377cc3739c27349af64a0d1fec7a3f, type: 3}
+  - Key: Player_warrior_xuanzhuanchongji_EX_Clip02
+    Prefab: {fileID: 5356638106164868426, guid: 0caf72c9d2e66c54396cd54f40b8cdd6, type: 3}
+  - Key: Player_warrior_zhixianchongji_Clip02
+    Prefab: {fileID: 2042239111941949010, guid: fea7789d583d8f54ab0eb92f3c8acfb4, type: 3}
+  - Key: Player_warrior_zhixianchongji_Clip03
+    Prefab: {fileID: 6515466426963113071, guid: 323909ed0be4ff6469e44b0492948e11, type: 3}
+  - Key: Player_warrior_zhixianchongji_EX_Clip02
+    Prefab: {fileID: 7073127131470007449, guid: b8cbdb63d96018544b74d87e435bfdbc, type: 3}
+  - Key: So_attack_EX2
+    Prefab: {fileID: 8767313368966618646, guid: 3f4831056e9ffc142ba88c6d8794cd4e, type: 3}
+  - Key: So_attack_EX2_02
+    Prefab: {fileID: 7962369561927544206, guid: d875a7a5a9d891f48b8445939bc56d7f, type: 3}
+  - Key: Ty_Freeze
+    Prefab: {fileID: 5616348140778262302, guid: b7c0d463d31463d4983409855a3c5f8f, type: 3}
+  - Key: Ty_cleric_buff_Clip02
+    Prefab: {fileID: 4729873560240966245, guid: 7d460d1d58b69c6468445bce1fe90fdb, type: 3}
+  - Key: Ty_gh_liuxue_01
+    Prefab: {fileID: 3508442201517931438, guid: 6767feb7bd0d5dc4d8960484fd3dff20, type: 3}
+  - Key: Ty_icebind
+    Prefab: {fileID: 5028209385209269875, guid: c3558f1a4e7f9fc47974e60c268850b3, type: 3}
+  - Key: Ty_pbt_01
+    Prefab: {fileID: 1663929797395476216, guid: 3428c3677f986b74d8c0200f9f0fdf3a, type: 3}
+  - Key: Ty_pbt_02
+    Prefab: {fileID: 125000353441206929, guid: cf6e61ba6a18c6b4e8180d0b8f7a61c8, type: 3}
+  - Key: Ty_wudi
+    Prefab: {fileID: 3411923512003320282, guid: eefa8b3031e7fef4b96d3bc5cf396b13, type: 3}
+  - Key: Ty_xlq_03_TIEDI
+    Prefab: {fileID: 6154849532332290846, guid: 2e2c4e0afb711a34fb2bc1ec47cb1b9f, type: 3}
+  - Key: Ty_xlq_05_TIEDI
+    Prefab: {fileID: 5620736227344308011, guid: 59054ac674ddcb54f954710ceddae141, type: 3}
+  - Key: Ty_yj_iceeyes
+    Prefab: {fileID: 5901148505289213470, guid: 169a73b9aeddebf4eb43c4ef26533cb8, type: 3}
+  - Key: Ty_yj_ju_Clip01
+    Prefab: {fileID: 4609251516866948461, guid: 6a35c7a2e46550c48a9984e6d47104af, type: 3}
+  - Key: Ty_yj_shan_Clip01
+    Prefab: {fileID: 8429490566879567006, guid: 1b63394195a378a42ac69b0f8aa2c21d, type: 3}
+  - Key: Ty_yj_yuan_Clip01
+    Prefab: {fileID: 8379315057842379794, guid: 064a608ed1e044a40a5e8f3a4e0d8cd9, type: 3}
+  - Key: Ty_yujing_shuimian
+    Prefab: {fileID: 8266222454906180178, guid: a583b2afe4fff4c4fb6e5acd7c0c8927, type: 3}
+  - Key: Velskud_attack
+    Prefab: {fileID: 2698831083891505482, guid: 024bf0c76638ee64b812d468278f8f34, type: 3}
+  - Key: Velskud_darkball
+    Prefab: {fileID: 4286794100984004659, guid: b285ad7205559bf44a4e2a7c243ee765, type: 3}
+  - Key: Velskud_darkliaghtning
+    Prefab: {fileID: 2399703129975025720, guid: 8ad85cbe5ccad614fbddf8d3ef40b15b, type: 3}
+  - Key: Velskud_darkliaghtning_left
+    Prefab: {fileID: 354613016530923096, guid: ee17dca0abbe60e4f8b58ee1294780db, type: 3}
+  - Key: Velskud_darkliaghtning_right
+    Prefab: {fileID: 7348667736868366891, guid: 3e8cfe63740718346b5bd475f01704ea, type: 3}
+  - Key: Velskud_darktouch_01
+    Prefab: {fileID: 6519421549117049898, guid: 5e7079688f2c1ee4eacaf35772498be8, type: 3}
+  - Key: Velskud_expression
+    Prefab: {fileID: 2190884485521623515, guid: 4c413251dd0b9064897d6b939c31be84, type: 3}
+  - Key: Velskud_onelight
+    Prefab: {fileID: 1687347911558024131, guid: 332e96f886975d743bea7a1ef65cdeb0, type: 3}
+  - Key: Velskud_onelight_01
+    Prefab: {fileID: 1603772695379834841, guid: 330726ac1f768cb42b4507005ea595bf, type: 3}
+  - Key: Velskud_recovery_skill
+    Prefab: {fileID: 4479272820427982021, guid: 87b82caf918de7e4a96c015a6c4150ae, type: 3}
+  - Key: Velskud_shunyi
+    Prefab: {fileID: 7073104867159683899, guid: 003c9fb34bfdc1a47acde8e0eeb2a40d, type: 3}
+  - Key: Velskud_shunyi_01
+    Prefab: {fileID: 7388403219948090648, guid: 2386d696a09e5e84a9b19961017e2fb7, type: 3}
+  - Key: Velskud_shunyi_02
+    Prefab: {fileID: 2092707933907759960, guid: 0777b514b39d89041932ebcb1ee5aa6a, type: 3}
+  - Key: Velskud_skill
+    Prefab: {fileID: 7824457899865383113, guid: 1825d74d1534da64ebbfd26de667af1f, type: 3}
+  - Key: Velskud_skill_02
+    Prefab: {fileID: 886599957267462833, guid: e975633871890034a8cc472689855306, type: 3}
+  - Key: apocalypse_attack
+    Prefab: {fileID: 3796224327473595388, guid: 3568e3bce7a9179458d229245465cbb9, type: 3}
+  - Key: apocalypse_callguys_nest_jd02
+    Prefab: {fileID: 99002031151519322, guid: 3f5fa8963150ac549ad5b1077111eef7, type: 3}
+  - Key: apocalypse_laser_02
+    Prefab: {fileID: 1849111700760061451, guid: 65b3746e6cc09a749b84b3d933b33284, type: 3}
+  - Key: basilisk_breath
+    Prefab: {fileID: 2764210720871967381, guid: 83f17ab327f54b04e9286cdbfb976a81, type: 3}
+  - Key: basilisk_shout
+    Prefab: {fileID: 235814317181631747, guid: ffede62ce3194d64394b5417904eb4ea, type: 3}
+  - Key: basilisk_tailAttack
+    Prefab: {fileID: 6685038746416390838, guid: ba4f7db87c336374dbb0853a1e9bff56, type: 3}
+  - Key: blackyj_explode
+    Prefab: {fileID: 6247739887807354047, guid: bf9bd0e4d6143ef4f92fa97dab4cc53f, type: 3}
+  - Key: cerberos_attack
+    Prefab: {fileID: 2571427848811175275, guid: 95f26128d8ebdcf4d99ce8d6659073cd, type: 3}
+  - Key: cerberos_attack_1
+    Prefab: {fileID: 5779707068500842855, guid: b8c8e934810865343b44ed4648999fbd, type: 3}
+  - Key: cerberos_darkliaghtning
+    Prefab: {fileID: 1672795572658602363, guid: 926f8243afdef2b4aba83db4a44494f1, type: 3}
+  - Key: cerberos_darkliaghtning_02
+    Prefab: {fileID: 7463604340566349668, guid: cb1a6164f3ea94440bdb5d38b08585fe, type: 3}
+  - Key: cube_laserlighting
+    Prefab: {fileID: 5755901105116374556, guid: 9b232b2bfe156694ba902df89c8c880c, type: 3}
+  - Key: cube_spin
+    Prefab: {fileID: 2976458344507807715, guid: bf2230e251aee094a8374687d90c97a6, type: 3}
+  - Key: cyclops_electricworld_nest_02
+    Prefab: {fileID: 5763748234971144413, guid: 413686da3c4f39742a35495de1a6d2c5, type: 3}
+  - Key: cyclops_electricworld_nest_03
+    Prefab: {fileID: 6439287020762332911, guid: 9d5438c064526fc49a6bb8a0195a2803, type: 3}
+  - Key: darkelf_att_01
+    Prefab: {fileID: 399691514136738176, guid: c9c66ae37cf343149b42539a9c5d1c8f, type: 3}
+  - Key: darkelf_blue_att
+    Prefab: {fileID: 5550021320273070313, guid: d56cf8ec962ded34580d7ff033a55dfe, type: 3}
+  - Key: darkelf_skill
+    Prefab: {fileID: 3478703208629178901, guid: 2219c8543de831649a2e14fc4d96abda, type: 3}
+  - Key: deathknight_attack_01
+    Prefab: {fileID: 6731429688372374972, guid: 464b2b3b8d5dbab4ca7db27334605a95, type: 3}
+  - Key: deathknight_cycloneslash_01
+    Prefab: {fileID: 5832506604367975688, guid: 48f6b02d505f3f5449636b4f29100f9a, type: 3}
+  - Key: deathknight_linedrive_03
+    Prefab: {fileID: 7263754640206785078, guid: 233d9382151bb3744b0a01d2f42f8297, type: 3}
+  - Key: deathknight_linedrive_04
+    Prefab: {fileID: 5331835443908600249, guid: 4bbe58af769ab864286118a3017d50c2, type: 3}
+  - Key: deathknight_whirltyphoon_01
+    Prefab: {fileID: 5461169802655444828, guid: ef0abfda558dd24439890e277bd47852, type: 3}
+  - Key: deathknight_whirltyphoon_02
+    Prefab: {fileID: 5085481510399340521, guid: ad8d07a0a1c783e42bde452fa8882cff, type: 3}
+  - Key: dragonsycophant_bishop_darktouch_01
+    Prefab: {fileID: 2286226192973042501, guid: b1864943b1ce06c45b429ea6e876ae34, type: 3}
+  - Key: dragonsycophant_bishop_darktouch_02
+    Prefab: {fileID: 8958431815352414127, guid: 71bed009ae01c4847b3e73498773ec41, type: 3}
+  - Key: dragonsycophant_bishop_darktouch_03
+    Prefab: {fileID: 1217469917145530346, guid: fdde558f1d310f740ab95538b470c9c1, type: 3}
+  - Key: dragonsycophant_bishop_deathlaser_03
+    Prefab: {fileID: 3510309574058024929, guid: b07c5f0e42db31548816e6ffc42fd4fe, type: 3}
+  - Key: dragonsycophant_bishop_sliplaser
+    Prefab: {fileID: 6994933938383446960, guid: d38c616b35d6224459109af811c8dfe9, type: 3}
+  - Key: dragonsycophant_bishop_sliplaser_01
+    Prefab: {fileID: 1206128694620904032, guid: 8fb7572de4059f448b1172fd81121448, type: 3}
+  - Key: dragonsycophant_puni_attack
+    Prefab: {fileID: 2792445934262603750, guid: 7f466321490bc2445a5b7bf22f4730bd, type: 3}
+  - Key: dragonsycophant_puni_chargeattack_01
+    Prefab: {fileID: 5419000863977515837, guid: 48ef1fa886e351b40bd34f4473547035, type: 3}
+  - Key: dragonsycophant_puni_dashattack
+    Prefab: {fileID: 5959002526987030965, guid: d3b9bf5f68fe3b14784d09007f0dd196, type: 3}
+  - Key: dragonsycophant_puni_dashattack_01
+    Prefab: {fileID: 7369585935707367193, guid: 23a3b9186e6b0ec439dcff7944d3523b, type: 3}
+  - Key: dragonsycophantass_attack
+    Prefab: {fileID: 1071388915183462370, guid: cd69b9b50edc64141a0215a41824e6d8, type: 3}
+  - Key: dragonsycophantass_dashattack
+    Prefab: {fileID: 6828802641939030863, guid: b290a6d24ebef684fb5e4ddbcbe40bd6, type: 3}
+  - Key: dy_open
+    Prefab: {fileID: 6680187984362216307, guid: 7ebe320ad9c311b4aa0db6cb592bbe7d, type: 3}
+  - Key: dy_tengman
+    Prefab: {fileID: 3592647120868363830, guid: c92245c4b774ecf4c8ee649e5888011c, type: 3}
+  - Key: empty_FX
+    Prefab: {fileID: 321153652287703964, guid: 885513230b8f61f4da056bb40ed9a799, type: 3}
+  - Key: gargoyle_blue_attack
+    Prefab: {fileID: 1387042816589878120, guid: 8358164e1f5d08841b2a88e20cfec371, type: 3}
+  - Key: gargoyle_blue_dashattack
+    Prefab: {fileID: 5125194639580538732, guid: 099a234ac75aadb4dbeac8ce968878a2, type: 3}
+  - Key: gargoyle_blue_thunder
+    Prefab: {fileID: 4216440211334931635, guid: 20d4ea54bbbc71f42beea35640445c91, type: 3}
+  - Key: gargoyle_blue_thunder_01
+    Prefab: {fileID: 8075452529402146789, guid: f0f8de1e1e1c88a4a8005d00198a6e68, type: 3}
+  - Key: geraint_barrier
+    Prefab: {fileID: 3970710909288861638, guid: e809f59e8ce8d4940832a46df429d57b, type: 3}
+  - Key: geraint_barrier_02
+    Prefab: {fileID: 2150813014226182574, guid: bdc92214823a16948af4544eab573b21, type: 3}
+  - Key: geraint_shild_00
+    Prefab: {fileID: 3868856357331186911, guid: 4ddca9307fb6fc7458285f635366761a, type: 3}
+  - Key: geraint_shild_01
+    Prefab: {fileID: 5858011349367089178, guid: 0b5e899a8da78a84097e345ee73eb523, type: 3}
+  - Key: geraint_shild_02
+    Prefab: {fileID: 1801596650533499640, guid: a2964fc3028928f4ca1e1cbc109f28e5, type: 3}
+  - Key: geraint_shild_03
+    Prefab: {fileID: 4503785692335292802, guid: f37b71a10be2c5d4b8fd983f3d41bf7d, type: 3}
+  - Key: ghoul_att
+    Prefab: {fileID: 4388384728016997162, guid: 40a94c0cf4749984aaa8757edb170c21, type: 3}
+  - Key: gigantesmaha_hummer_01
+    Prefab: {fileID: 6839644175074546751, guid: dfaf155408cd6a549914468b1d8bcc01, type: 3}
+  - Key: goblin_black_middleattack
+    Prefab: {fileID: 4318215977151963902, guid: b425a84ed9c270f4193cbc103e365717, type: 3}
+  - Key: golem_lotus_bashright
+    Prefab: {fileID: 3247797348696763605, guid: cdb9a9cf2fa6cee41b2c8610a3586091, type: 3}
+  - Key: golem_lotus_earthquake_01
+    Prefab: {fileID: 7562892200328165, guid: b8e8727fc3537bc46a90ffa65917ce53, type: 3}
+  - Key: golem_lotus_shout
+    Prefab: {fileID: 4354508273285258453, guid: 611f848b1281c714780eb1e41090bae6, type: 3}
+  - Key: greendragon_flyattack
+    Prefab: {fileID: 1627586877759414757, guid: a2c01e41ba431cc40b1297ac3de85647, type: 3}
+  - Key: greendragon_leftIcewave
+    Prefab: {fileID: 5748846055480312947, guid: 5c54a34d3adcaf4439c46a953c8d1f5e, type: 3}
+  - Key: greendragon_leftIcewave_02
+    Prefab: {fileID: 2213892994347281867, guid: b16a531207ebb814eb5ee56b2739ef70, type: 3}
+  - Key: greendragon_leftIcewave_03
+    Prefab: {fileID: 6107305975026241158, guid: b41c6aae5569c5746949fd00e151a778, type: 3}
+  - Key: greendragon_poisonbreath
+    Prefab: {fileID: 803351394893088011, guid: aa593b8333166f143ab33a819c2c8156, type: 3}
+  - Key: greendragon_poisonmist
+    Prefab: {fileID: 3367329060800785870, guid: 97ed12d0e7337904fb093b333e974812, type: 3}
+  - Key: greendragon_poisonshower
+    Prefab: {fileID: 8571910960374640873, guid: f3ed12f19316edc40816247aedac3439, type: 3}
+  - Key: greendragon_rightfireball
+    Prefab: {fileID: 7162890238116973364, guid: 46754038da8eeee43b55e673f7f582af, type: 3}
+  - Key: greendragon_stomptail
+    Prefab: {fileID: 3704148299362581906, guid: 5698850e1e7edd1449bdc664de39572f, type: 3}
+  - Key: greendragon_stomptail_01
+    Prefab: {fileID: 557005425458549372, guid: 9d4f3d8de4bbd874eabd76d6af1a4931, type: 3}
+  - Key: greendragon_stomptail_04
+    Prefab: {fileID: 1061787932968781277, guid: 8e31939c95ad45a47a2699e2afa4390b, type: 3}
+  - Key: greendragon_stomptail_guild
+    Prefab: {fileID: 1215969869634354859, guid: f61f17c446fe45a4bac0acc9c6f5404f, type: 3}
+  - Key: greendragon_stomptail_guild_01
+    Prefab: {fileID: 2824178940162828770, guid: 155aafc530c3c6744bfaff0baf5ee54e, type: 3}
+  - Key: halfgolem_fire_fireworld_nest
+    Prefab: {fileID: 1386772116945476283, guid: bdc358cb77ab2b94d8900db005963960, type: 3}
+  - Key: harpy_attack
+    Prefab: {fileID: 3003273961315084198, guid: b683e9ec1edab5749bbe4c06bf2140e8, type: 3}
+  - Key: harpy_wind_01
+    Prefab: {fileID: 7582420900454342492, guid: 6d06cab8278366349bf4ff39dd012de7, type: 3}
+  - Key: hopgoblin_attack
+    Prefab: {fileID: 1769128719881225348, guid: 7ca11ce275fdc7a499f45734005ea8d8, type: 3}
+  - Key: hopgoblin_glow_01
+    Prefab: {fileID: 1663056962747625636, guid: 2936d431bee8bc744b7082b2b5b58aa5, type: 3}
+  - Key: hopgoblin_glow_02
+    Prefab: {fileID: 8349234765490108801, guid: c0e28dc71dc17d241b7d40bbed7de0b9, type: 3}
+  - Key: hopgoblin_green_attack
+    Prefab: {fileID: 9095461581743377904, guid: 499e38dd4cb3a204da0963a836a859b2, type: 3}
+  - Key: karahan_dark_fireattack_01
+    Prefab: {fileID: 5220864884238333708, guid: 1f1cca0e08f6d4e47adb124261104d4c, type: 3}
+  - Key: karahan_dark_freezingfield
+    Prefab: {fileID: 3842027415178595071, guid: 0aa1693ea189e1e4eb5670b83f1bb8ff, type: 3}
+  - Key: karahan_dark_freezingfield_elite
+    Prefab: {fileID: 821663719655312037, guid: 1d3d3ee6f61bfbd47817e35c99eb0fc1, type: 3}
+  - Key: knoll_warrior_attack
+    Prefab: {fileID: 5844863356840595313, guid: 2922ff451911be74a8ec856ee2d1b8c1, type: 3}
+  - Key: koboldwarrior_att
+    Prefab: {fileID: 7968774836704712987, guid: 3d6f36d950907fa4cbf2a692e63cf082, type: 3}
+  - Key: koboldwarrior_middleattack
+    Prefab: {fileID: 8546286644622580613, guid: 5368bdef5d522554aa7f4f3cc11db4b2, type: 3}
+  - Key: kuloubing_attack
+    Prefab: {fileID: 4761499338460215119, guid: 7bd146a4d527fe5479634af442a847f4, type: 3}
+  - Key: livinghammer_windattack
+    Prefab: {fileID: 6113068499621563038, guid: a81e02a9be96ade45a6fc75ab283e3ad, type: 3}
+  - Key: lizardman_bigswing
+    Prefab: {fileID: 6781985316732127423, guid: dd560fea413034b458e0ba6dfdfb649f, type: 3}
+  - Key: manticore_gravityup
+    Prefab: {fileID: 4266910964811559262, guid: f7a5dca7699baf54e958c67b63208a9b, type: 3}
+  - Key: manticore_sleepgas
+    Prefab: {fileID: 6686087451635098077, guid: d8f7193a5e40b0d48b833447f7e44745, type: 3}
+  - Key: manticore_sleepgas_02
+    Prefab: {fileID: 8484737869816733670, guid: 2300bb031d4e44646a884a31af7dbe2b, type: 3}
+  - Key: manticore_stamp_02
+    Prefab: {fileID: 1255827895909053275, guid: 5093cec37e15e88409ab0c9acaef1b3b, type: 3}
+  - Key: manticore_tailthom
+    Prefab: {fileID: 8694107263599452099, guid: d74495da292d4f242b42d48306ba8339, type: 3}
+  - Key: manticore_tailthom_02
+    Prefab: {fileID: 7813924000155141120, guid: d36629964c29cb4459a316949a21fcc1, type: 3}
+  - Key: manticore_trap_glow
+    Prefab: {fileID: 9074129745959277044, guid: ac4446fcec971e04cb78408b7a806541, type: 3}
+  - Key: manticore_trap_glow_01
+    Prefab: {fileID: 4008496242306170765, guid: 98e4f723b1753a444b2448c19d326d16, type: 3}
+  - Key: minotauros_black_heavyattack_fire_01
+    Prefab: {fileID: 5082830001180649525, guid: 773401107e77dd2439804065acbe5adb, type: 3}
+  - Key: minotauros_black_heavyattack_ice_02
+    Prefab: {fileID: 1729997010327185414, guid: b22d1eb08d76f044fa8a5ebd7cac3131, type: 3}
+  - Key: minotauros_black_heavyattack_lightning_02
+    Prefab: {fileID: 410549442279425200, guid: fe39b9396a8bf254db119a93b82151f2, type: 3}
+  - Key: minotauros_crazyboom_01
+    Prefab: {fileID: 149027028462323408, guid: f14f30e82c97b8442aa9521c9d540ecb, type: 3}
+  - Key: minotauros_recovery_skill_01
+    Prefab: {fileID: 3046819469847263949, guid: d357bcda55590fc45b527ca85d33e136, type: 3}
+  - Key: minotauros_recovery_skill_02
+    Prefab: {fileID: 4098472458499693241, guid: a4fcd47582813ac47b86a52c9d582682, type: 3}
+  - Key: minotauros_roar
+    Prefab: {fileID: 604855321291632324, guid: 62ba1067143025d4bad6b689de188eca, type: 3}
+  - Key: minotauros_roar_lightning_01
+    Prefab: {fileID: 2351826930808396725, guid: 2dc65a84c80a9264ea218e90801359a3, type: 3}
+  - Key: niutou_attack
+    Prefab: {fileID: 5729583697681803663, guid: 528808b63efac8d41a1562af3ec8c6c1, type: 3}
+  - Key: niutou_attack_01
+    Prefab: {fileID: 8005310892487441696, guid: 5d370232e8bacab4da694a1abdd14232, type: 3}
+  - Key: niutou_chongfeng_nahan
+    Prefab: {fileID: 6393286049910084004, guid: 4d2ed657f7bdba845a433b9dcc3662e9, type: 3}
+  - Key: niutou_chongfeng_nahan_01
+    Prefab: {fileID: 8427186408055144797, guid: d03a7edeba81ac54aa975f06dcb40b87, type: 3}
+  - Key: niutou_zhongpi_01
+    Prefab: {fileID: 7131561594708068557, guid: cdc6b0cbef13d2d4ca6e6e465b3054d7, type: 3}
+  - Key: nwzz_chogjibo
+    Prefab: {fileID: 1199691513453539549, guid: adc4b9726ca2335479a881905b727534, type: 3}
+  - Key: nwzz_chogjibo_01
+    Prefab: {fileID: 6317176256373924303, guid: 0e4b278daf623c548ad79fb3b3057693, type: 3}
+  - Key: nwzz_chogjibo_02
+    Prefab: {fileID: 3197265567573172847, guid: 620d652d6141ef641b19fe6e4358e900, type: 3}
+  - Key: nwzz_chogjibo_03
+    Prefab: {fileID: 353596116921501061, guid: 3a2b17331826a0d4b98f9f4a796465e1, type: 3}
+  - Key: nwzz_chogjibo_04
+    Prefab: {fileID: 6802329235079400734, guid: 38b1ebf8b8bb0ce4f83fe361f5245d6c, type: 3}
+  - Key: nwzz_chogjibo_05
+    Prefab: {fileID: 4650998432885054260, guid: 26d3214cf0502134e9f75a1880ce24b8, type: 3}
+  - Key: nwzz_chogjibo_06
+    Prefab: {fileID: 6451749131229749431, guid: 27a8d92173ec7984790ff48a45491b63, type: 3}
+  - Key: nwzz_rolling_attack
+    Prefab: {fileID: 6638108809777679684, guid: 2ef912766dd7cf74690dd2ec0f5ad2d1, type: 3}
+  - Key: ogre_black_chongding
+    Prefab: {fileID: 2484743946841928937, guid: 221267aae774fd2449c28d1dded0544b, type: 3}
+  - Key: player_archer_attack_huibizhan_Clip01
+    Prefab: {fileID: 2289000808621155801, guid: 164a37bd3574c1644b0cf0b0dee9f1f3, type: 3}
+  - Key: player_archer_attack_huibizhan_Clip02
+    Prefab: {fileID: 7337888019673959023, guid: 5da7972e96bd4d544bc33ce8b1a17bcd, type: 3}
+  - Key: player_archer_attack_kunbangsheji_ex
+    Prefab: {fileID: 7400144795145766500, guid: 12981bb00b9f5574987e593418c79e4f, type: 3}
+  - Key: player_archer_jingquemiaozhun_Clip01
+    Prefab: {fileID: 6513240033614495369, guid: 33a551130028d524ba53efe6134a4497, type: 3}
+  - Key: player_archer_jingshenbaofa_Clip01
+    Prefab: {fileID: 1143030318406929427, guid: 350090460645a6942a67d2dfa164e438, type: 3}
+  - Key: player_archer_jingshenbaofa_Clip03
+    Prefab: {fileID: 5344972599619441664, guid: 6a5a74c22a30032449b7ef85d225fec2, type: 3}
+  - Key: player_archer_jingshenfangzhu_Clip01
+    Prefab: {fileID: 8458863195737390656, guid: c7222dbdaad1e3c4a99e5b1d26fb4b24, type: 3}
+  - Key: player_archer_jingshenhuoyan_Clip01
+    Prefab: {fileID: 5426658065056348231, guid: 5e33c39f004f24040a9302a2c631dadb, type: 3}
+  - Key: player_archer_yingnu_Clip01
+    Prefab: {fileID: 128753152592911994, guid: 666b111bed3391d46b1c5dad4a815838, type: 3}
+  - Key: player_cleric_dianguangjian_Clip01
+    Prefab: {fileID: 7512739983411126898, guid: 5c1d445b59c60c740b52cfb300fac3cb, type: 3}
+  - Key: player_cleric_dianguangjian_Clip02
+    Prefab: {fileID: 8778114028478421949, guid: 35691c9f6a3e8544b8ba139648a18d8c, type: 3}
+  - Key: player_cleric_dianguangjian_EX_Clip01
+    Prefab: {fileID: 6121014773951853006, guid: 68372f25570fb6149bc7db591fcdea0c, type: 3}
+  - Key: player_cleric_dianguangjian_EX_Clip02
+    Prefab: {fileID: 4436906631668226620, guid: b17bfced21c6af249aa4689db8ed1a41, type: 3}
+  - Key: player_cleric_dianguangjian_EX_Clip03
+    Prefab: {fileID: 2280551180797123069, guid: 90ac5ad9472a39c4da30dde566cafd5c, type: 3}
+  - Key: player_cleric_gangtiezhilun_Clip02
+    Prefab: {fileID: 2332270050952685793, guid: a2193d8adf89e6e47b7529e0e05c9e37, type: 3}
+  - Key: player_cleric_guangmingzhihuxi_Clip01
+    Prefab: {fileID: 1009169672466951335, guid: c73ef92fe356f81489b3f1186777cf40, type: 3}
+  - Key: player_cleric_guangmingzhihuxi_Clip03
+    Prefab: {fileID: 6752356526682946316, guid: a6ab4b79b0e0f194e9506728faf6076c, type: 3}
+  - Key: player_cleric_pandingguanghuan_Clip03
+    Prefab: {fileID: 5586493476699468544, guid: bdba5746ca6401948957aa979790d122, type: 3}
+  - Key: player_cleric_shengshenchengjie_Clip01
+    Prefab: {fileID: 4860854616233448875, guid: 26454f31066d2cf4b98f872ac42be49a, type: 3}
+  - Key: player_cleric_yuansuguanghuan_Clip01
+    Prefab: {fileID: 599565051448138138, guid: baab9e5d2de9e1b4ea25f1597314545c, type: 3}
+  - Key: player_cleric_yuansuguanghuan_Clip03
+    Prefab: {fileID: 2993817782449879870, guid: 3d4d617d333a90e49a5ec109fa727784, type: 3}
+  - Key: player_warrior_buff_baofadian_Clip01
+    Prefab: {fileID: 7162342383540096270, guid: 335808c9fe8b04d40b42340135171810, type: 3}
+  - Key: player_warrior_buff_douqijinghua_Clip01
+    Prefab: {fileID: 2517737367108934437, guid: 0ebd45f3c3d17b547b6eff4c11932d3f, type: 3}
+  - Key: player_warrior_rishi_Clip01
+    Prefab: {fileID: 439760616825781357, guid: 0f35d7387e435fc4ab12620428901921, type: 3}
+  - Key: player_warrior_zhongchui_Clip01
+    Prefab: {fileID: 5638905771379310071, guid: e9ef243e41513b642b789a434409a175, type: 3}
+  - Key: player_warrior_zhongchui_Clip02
+    Prefab: {fileID: 3359291900996664421, guid: 4f40c418c4cf5df4cae5fc928c4bc08b, type: 3}
+  - Key: rhinoman_attack
+    Prefab: {fileID: 7492753428872321354, guid: 2583beb40ddb3df428696b744e3647ea, type: 3}
+  - Key: rhinoman_execute
+    Prefab: {fileID: 8764157336557561583, guid: 4a67a25d6454152478c2b58e5b53cc7d, type: 3}
+  - Key: rhinoman_execute_01
+    Prefab: {fileID: 8148660569804650202, guid: b52fe34c8001c2849a77837565aed69b, type: 3}
+  - Key: rhinoman_fire
+    Prefab: {fileID: 4478018467924385745, guid: aa21d3a8d79dd8b4dba6970510bfa974, type: 3}
+  - Key: rhinoman_gunfire
+    Prefab: {fileID: 8667150013936060723, guid: 2ef0e4c232408fa4bb7ed665d5ef969a, type: 3}
+  - Key: runtiger_attack
+    Prefab: {fileID: 4461519155228287422, guid: d97a45c6530d805438ed6c534e0e9116, type: 3}
+  - Key: runtiger_ice_01
+    Prefab: {fileID: 2671418388376769328, guid: fec395818ab950843801d3dd2388ef2e, type: 3}
+  - Key: runtiger_shout
+    Prefab: {fileID: 7151728437110227411, guid: 309398d2a929947408ce746b5d7ef3a1, type: 3}
+  - Key: sea_icebolt
+    Prefab: {fileID: 2029828005208939093, guid: 52abd3222de5588428be57c2c73ee2fa, type: 3}
+  - Key: sea_icebolt_01
+    Prefab: {fileID: 1542522814922239398, guid: b170ef0cd43066d4c91bcef74f405280, type: 3}
+  - Key: sea_icebolt_02
+    Prefab: {fileID: 4018643929881787964, guid: 557f0acf66e06ff49af21666961db990, type: 3}
+  - Key: sea_sweep_01
+    Prefab: {fileID: 6463060620750331695, guid: 6c207f9608125ae46bcb4239462b9c1a, type: 3}
+  - Key: shirenmo_attack
+    Prefab: {fileID: 2474704570785976725, guid: 8dea762aed268964290abee956678100, type: 3}
+  - Key: skeleton_whirlwind
+    Prefab: {fileID: 8792949710604362529, guid: a5a94e4642254e5488157f5039302ef6, type: 3}
+  - Key: spider_black_openlight_02
+    Prefab: {fileID: 859959480866166760, guid: ff59f5958851e484caf2f30bd6839f97, type: 3}
+  - Key: troll_black_attack
+    Prefab: {fileID: 5110912597506145216, guid: dd053e4871e38444b9a8b72529dd2ff5, type: 3}
+  - Key: wraith_darktouch_nest_01
+    Prefab: {fileID: 6549810548908502588, guid: 40bead457ec7de44eac333dc3c509ca1, type: 3}
+  - Key: wraith_red_attack
+    Prefab: {fileID: 8548387108057536074, guid: ee1754f25cee46e489b783a0157564a3, type: 3}
+  - Key: wraith_red_spinattack
+    Prefab: {fileID: 6899702616290181326, guid: 6220034f0b209124aaf5310374b2f09f, type: 3}
+  - Key: xiaogou_sn
+    Prefab: {fileID: 2706092865304620131, guid: 3fd34ea260489b542bcfb84ea9d6218b, type: 3}
+  - Key: yjsh_sd_yj
+    Prefab: {fileID: 7177187000078172036, guid: 6016df48467623d49a82ff9995a477b4, type: 3}
+  - Key: yjsh_sd_yj_blue
+    Prefab: {fileID: 5382013922795083565, guid: 64f72bab780c6054080d617928f02e0b, type: 3}
+  - Key: zhanshi_attack_EX1
+    Prefab: {fileID: 6015182644438201039, guid: 0b5f8d8f34ed3394aa849ba6bbb4323f, type: 3}
+  - Key: zhanshi_attack_EX1_02
+    Prefab: {fileID: 8748604268829127142, guid: 3427636b9e01e6e40b712cae54641594, type: 3}
+  - Key: zhanshi_attack_EX1_04
+    Prefab: {fileID: 1698009228152950976, guid: 09bee2038b879a346b153a1beed59763, type: 3}
+  - Key: zhanshi_attack_b11
+    Prefab: {fileID: 7319725034486257345, guid: 55b9221111694fb46a702d2d204dcc6b, type: 3}
+  - Key: zhanshi_attack_b13
+    Prefab: {fileID: 5388030660642669749, guid: 289756cc31bb4c243a3cb3fc542c16db, type: 3}
+  - Key: zhanshi_attack_b14
+    Prefab: {fileID: 7615333831873338412, guid: 7c01c3556ffdf294dbd3e63f5bc111ec, type: 3}
+  - Key: zhanshi_attack_b24
+    Prefab: {fileID: 7807594582163842866, guid: 8b5a9ac0e31a47c48b371407a234c98a, type: 3}
+  - Key: zhanshi_attack_b25
+    Prefab: {fileID: 5575728803629511886, guid: 1f2e68cd746dae5498740cc67560a3e9, type: 3}

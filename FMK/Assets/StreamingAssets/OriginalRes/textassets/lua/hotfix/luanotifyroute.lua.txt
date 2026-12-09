@@ -1,0 +1,144 @@
+--
+--  LuaNotifyRoute.lua
+--  Created by alexpeng on 2016/06/07 07:26:47
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+LuaNotifyRoute={}
+local this = LuaNotifyRoute
+require "XNotify_pb.lua"
+require "XNextDayRewd_pb.lua"
+require "LuaNextDayReward_data.lua"
+require "XSpActivity_pb.lua"
+require "HotfixCollectWordsDocument.lua"
+require "HotfixPartnerDayDocument.lua"
+require "HotfixHallDlg.lua"
+require "LuaBackflowDocument.lua"
+require "XBackFlowSealType_pb.lua"
+
+local curr_level = 1
+
+--消息注册方法 MSG ID:23114
+function LuaNotifyRoute.Regist23114(data,length)
+	--local msg = XNotify_pb.HintNotify()
+	--msg:ParseFromString(data,length)
+
+	-- ############ TEST CODE #############
+	--print("xxxxxxxxxxxxxxx parse isremove:"..tostring(msg.isremove)) 
+	--print("yyyyyyyyyyyyyyy parse "..table.getn(msg.systemid))
+	--local arrs = msg.systemid
+	--for i=1,#arrs,1 do
+	--	print("....."..arrs[i])
+	--end
+end
+
+function LuaNotifyRoute.Regist38651(data,length) 
+	local msg = XNotify_pb.LevelChanged()
+	msg:ParseFromString(data,length)
+	--print("xxxxxxxxxxxxxxx curr level:"..msg.level) 
+	curr_level=msg.level
+	--print(curr_level)
+end
+
+--五日奖励的推送
+function LuaNotifyRoute.Regist37452(data,length) 
+	local msg = XNextDayRewd_pb.FiveRewardState()
+	msg:ParseFromString(data,length)
+	LuaNextDayReward_data.SetInfo(msg.logindaycount,msg.twodayRS,msg.fivedayRS,msg.threedayRS,msg.sevendayRS)
+	print("login day: "..msg.logindaycount.." two:"..msg.twodayRS.." five:"..msg.fivedayRS.." three: "..msg.threedayRS.." seven:"..msg.sevendayRS)
+end
+
+
+
+function LuaNotifyRoute.Regist24832(data,length) 
+	local msg = XSpActivity_pb.SpActivityChange()
+	msg:ParseFromString(data,length)
+	
+	HotfixCollectWordsDocument.OnSpActivityChange(msg)
+	LuaBackflowDocument.OnTaskChanged(msg)
+	
+	HotfixPartnerDayDocument.OnSpActivityChange(msg)	
+end
+
+function LuaNotifyRoute.Regist4059(data,length) 
+	local msg = XSpActivity_pb.SpActivityOffsetDay()
+	msg:ParseFromString(data,length)
+	
+	HotfixCollectWordsDocument.Refresh()
+	HotfixPartnerDayDocument.Refresh()
+end
+
+function LuaNotifyRoute.Regist63366(data,length) 
+	--print("---------------------------------63366--------------------------")
+	--local  backFlowDlg = LuaBackflowDocument:GetBackflowDlg()
+	--if backFlowDlg ~= nil then
+	--	if backFlowDlg.IsVisible() == true then
+			--print("backFlowDlg destroy")
+	--		backFlowDlg.Close(nil)
+	--	end
+	--end
+
+
+end
+
+function  LuaNotifyRoute.GetNextStatus( ... )
+	return next_two_rs,next_five_rs,next_login_day
+end
+
+-- function LuaNotifyRoute.Regist53586(data,length)
+-- 	-- body
+-- 	print("LuaNotifyRoute.Regist53586")
+-- 	HotfixMyTeamDocument.ChangeDungeon()
+-- end
+
+-- function LuaNotifyRoute.Regist11558( data,length )
+-- 	-- body
+
+-- 	local msg = XTeamUseTicket_pb.TeamUseTicketPara()
+-- 	if msg ~= nil then
+-- 		msg:ParseFromString(data,length)
+-- 		HotfixMyTeamDocument.SetUseTicket(msg.useticket)
+-- 	end
+-- 	print("XTeamUseTicket_pb ..Regist11558..."..tostring(msg.useticket))
+-- end
+
+
+function LuaNotifyRoute.Regist41168(data,length)
+	print("LuaNotifyRoute.Regist41168  ==>")
+	HallDlg.ShowBackflowBtn()
+end
+
+function LuaNotifyRoute.Regist3009(data,length)
+	print("LuaNotifyRoute.Regist3009 ==>")
+	local msg = XBackFlowSealType_pb.BackFlowSealTypeNtfData()
+	msg:ParseFromString(data,length)
+	print("msg = "..tostring(msg.levelSealType))
+	LuaBackflowDocument.SetLevelSealType(msg.levelSealType)
+end
+--消息路由
+function LuaNotifyRoute.Route(type,data,length)  
+	print(type)
+
+    if type == 23114 then
+    	this.Regist23114(data,length)
+    elseif type == 38651 then 
+    	this.Regist38651(data,length)
+    elseif type ==37452 then
+    	this.Regist37452(data,length)
+    elseif type == 24832 then
+    	this.Regist24832(data,length)
+    elseif type == 4059 then
+    	this.Regist4059(data,length)
+    elseif type ==  63366 then
+    	this.Regist63366(data,length)
+    -- elseif type == 53586 then --组队刷新信息
+    -- 	this.Regist53586(data,length)
+    -- elseif type == 11558 then
+    -- 	this.Regist11558(data,length)
+    elseif type == 41168 then
+    	this.Regist41168(data,length)
+    elseif type == 3009 then
+    	this.Regist3009(data,length)
+    end
+end
+

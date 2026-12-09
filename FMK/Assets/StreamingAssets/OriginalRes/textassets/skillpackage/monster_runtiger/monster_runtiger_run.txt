@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_runtiger_run</Name>
+  <ClipName>Animation/Monster_runtiger/Monster_runtiger_run</ClipName>
+  <Charge>
+    <XChargeData>
+      <End>0.8000001</End>
+      <Offset>7</Offset>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_runtiger/Monster_runtiger_run_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_runtiger/Monster_runtiger_run_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.0833333358</At>
+      <End>-1</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/deathknight_attack_02</Fx>
+      <Bone>Bip01_runetiger/Bip01 Pelvis_runetiger/Bip01 Spine_runetiger/Bip01 L Thigh_runetiger/Bip01 L Calf_runetiger/Bip01 L Foot_runetiger/Bip01 L Toe0_runetiger</Bone>
+      <Follow>false</Follow>
+      <Destroy_Delay>1</Destroy_Delay>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <At>0.200000018</At>
+      <End>-1</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/deathknight_attack_02</Fx>
+      <Bone>Bip01_runetiger/Bip01 Pelvis_runetiger/Bip01 Spine_runetiger/Bip01 Spine1_runetiger/Bip01 Spine2_runetiger/Bip01 Neck_runetiger/Bip01 R Clavicle_runetiger/Bip01 R UpperArm_runetiger/Bip01 R Forearm_runetiger/Bip01 R Hand_runetiger/Bip01 R Finger0_runetiger</Bone>
+      <Follow>false</Follow>
+      <Destroy_Delay>1</Destroy_Delay>
+    </XFxData>
+    <XFxData>
+      <Index>2</Index>
+      <Type>FirerBased</Type>
+      <At>0.466666669</At>
+      <End>-1</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/deathknight_attack_02</Fx>
+      <Bone>Bip01_runetiger/Bip01 Pelvis_runetiger/Bip01 Spine_runetiger/Bip01 L Thigh_runetiger/Bip01 L Calf_runetiger/Bip01 L Foot_runetiger/Bip01 L Toe0_runetiger</Bone>
+      <Follow>false</Follow>
+      <Destroy_Delay>1</Destroy_Delay>
+    </XFxData>
+    <XFxData>
+      <Index>3</Index>
+      <Type>FirerBased</Type>
+      <At>0.6</At>
+      <End>-1</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/deathknight_attack_02</Fx>
+      <Bone>Bip01_runetiger/Bip01 Pelvis_runetiger/Bip01 Spine_runetiger/Bip01 Spine1_runetiger/Bip01 Spine2_runetiger/Bip01 Neck_runetiger/Bip01 R Clavicle_runetiger/Bip01 R UpperArm_runetiger/Bip01 R Forearm_runetiger/Bip01 R Hand_runetiger/Bip01 R Finger0_runetiger</Bone>
+      <Follow>false</Follow>
+      <Destroy_Delay>1</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.8</Not_Move_End>
+    <CanCancelAt>0.8000001</CanCancelAt>
+  </Logical>
+  <CoolDown>6</CoolDown>
+  <Time>0.8</Time>
+  <Cast_Range_Upper>30</Cast_Range_Upper>
+  <Cast_Range_Lower>5</Cast_Range_Lower>
+  <Cast_Scope>180</Cast_Scope>
+</XSkillData>

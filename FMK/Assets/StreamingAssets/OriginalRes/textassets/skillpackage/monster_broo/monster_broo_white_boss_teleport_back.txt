@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_broo_white_boss_teleport_back</Name>
+  <ClipName>Animation/Monster_broo/Monster_broo_teleport</ClipName>
+  <Charge>
+    <XChargeData>
+      <At>0.366666675</At>
+      <End>0.5666667</End>
+      <Offset>-2.5</Offset>
+      <Curve_Forward>Curve/BOSS_sheep/BOSS_sheep_shunyi_forward</Curve_Forward>
+      <Curve_Side>Curve/BOSS_sheep/BOSS_sheep_shunyi_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.333333343</At>
+      <End>-1</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/yjsf/yjsh_ss</Fx>
+      <Bone>Bip001/Bip001 Pelvis/Bip001 Spine/Bip001 Spine1/Bip001 Neck/Bip001 Head</Bone>
+      <Follow>false</Follow>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_broo/Monster_broo_white_boss_teleport_back</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Script>
+    <Update_Name>Disappear</Update_Name>
+  </Script>
+  <Logical>
+    <StrickenMask>Full_Endure</StrickenMask>
+    <Not_Move_End>1.66666675</Not_Move_End>
+    <CanCancelAt>1.66666675</CanCancelAt>
+  </Logical>
+  <CoolDown>7</CoolDown>
+  <Time>1.66666675</Time>
+  <Cast_Range_Upper>6</Cast_Range_Upper>
+  <Cast_Scope>160</Cast_Scope>
+</XSkillData>

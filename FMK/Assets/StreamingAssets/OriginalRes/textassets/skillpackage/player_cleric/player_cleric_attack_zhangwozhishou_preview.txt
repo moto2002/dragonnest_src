@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_cleric_attack_zhangwozhishou_preview</Name>
+  <ClipName>Animation/Player_cleric/Player_cleric_attack_relicofheal</ClipName>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>1.33333337</At>
+      <End>2.66666675</End>
+      <Fx>Effects/High_Resources/Prefabs/Cleric/Player_cleric_attack_zhangwuzhishou_Clpi01</Fx>
+      <OffsetZ>3</OffsetZ>
+      <Destroy_Delay>5</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_cleric/Player_cleric_attack_zhangwozhishou_preview</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.5</Not_Move_End>
+    <QTEData>
+      <XQTEData>
+        <QTE>20</QTE>
+        <End>2.66666675</End>
+      </XQTEData>
+    </QTEData>
+    <CanCancelAt>2.5</CanCancelAt>
+  </Logical>
+  <CoolDown>10</CoolDown>
+  <Time>2.66666675</Time>
+  <Cast_Range_Upper>6</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+  <CameraTurnBack>1.5</CameraTurnBack>
+</XSkillData>

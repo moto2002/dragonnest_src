@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_ghoul_mockingghoul_turnchapter</Name>
+  <ClipName>Animation/Monster_ghoul/Monster_ghoul_mockingghoul</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>3.00000024</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_ghoul_mockingghoul_Clip01</Fx>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <At>1.1</At>
+      <End>3.00000024</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_ghoul_mockingghoul_Clip02</Fx>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_ghoul/Monster_ghoul_mockingghoul</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>3.00000024</Not_Move_End>
+    <CanCancelAt>3.00000024</CanCancelAt>
+    <Exstring>turnchapter</Exstring>
+  </Logical>
+  <Time>3.00000024</Time>
+  <Cast_Range_Upper>60</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

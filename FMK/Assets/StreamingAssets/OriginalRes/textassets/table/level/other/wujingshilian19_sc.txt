@@ -1,0 +1,24 @@
+
+
+func:armageddon
+aicommand -1 armageddon 153501
+func:comet
+bubble 153501 臣服在我无与伦比的美貌中吧。 6
+
+func:turnchapter
+notice 精灵女王的[ff0000]能力[-]增强了，小心！ 6
+
+func:meteor
+bubble 153501 哈哈..哈哈..泯灭在美丽的风暴中吧！ 6
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow
+
+func:start
+notice 勇士们，消灭堕落的精灵女王。 6
+
+func:warning
+npcpopspeek 2 3003 不要进入精灵女王召唤出来的[ff0000]寒冰陷阱[-]中，否则会被[ff0000]冻住[-]！ 10
+
+func:expression
+bubble 153501 你们是来膜拜我的吗？ 6

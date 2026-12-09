@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Scene_Dragon_Level2>
+  <EntryTask F_heartrate="0.3" I_compres="0" V_eventpos="0:0:0" I_typeid="0" I_monsternum="0" B_killall="0" B_IsInitialized="0" I_eventskillid="0" I_HashRes="0">
+    <Selector>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="eventskillid" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="generatebuff" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="0" MsgStr="clearbuff" Shared_PosName="" Shared_PosmValue="175.26:5.1:44.97" DelayTime="9" />
+        <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="0" MsgStr="clearplayerbuff" Shared_PosName="" Shared_PosmValue="175.26:5.1:44.97" DelayTime="12" />
+        <Sequence>
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="40000" MsgStr="doodad" Shared_PosName="" Shared_PosmValue="165.766:5.1:40.484" DelayTime="0.1" />
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="40000" MsgStr="doodad" Shared_PosName="" Shared_PosmValue="156.446:5.1:45.89" DelayTime="0.1" />
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="40000" MsgStr="doodad" Shared_PosName="" Shared_PosmValue="156.34:5.1:55.8" DelayTime="0.1" />
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="40000" MsgStr="doodad" Shared_PosName="" Shared_PosmValue="166.84:5.1:59.91" DelayTime="0.1" />
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="40000" MsgStr="doodad" Shared_PosName="" Shared_PosmValue="176.96:5.1:54.99" DelayTime="0.1" />
+          <SendAIEvent MsgTo="7" MsgType="1" EntityTypeId="40000" MsgStr="doodad" Shared_PosName="" Shared_PosmValue="175.26:5.1:44.97" DelayTime="0.1" />
+        </Sequence>
+        <CallScript FuncName="notice1" DelayTime="0" />
+      </Sequence>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="doodad" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <AIDoodad Shared_DoodadIdName="typeid" Shared_DoodadIdmValue="0" Shared_WaveIdName="" Shared_WaveIdmValue="0" Shared_DoodadPosName="eventpos" Shared_DoodadPosmValue="0:0:0" RandomPos="0" DelayTime="0" />
+      </Sequence>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="clearbuff" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <RemoveSceneBuff BuffId="40000" />
+      </Sequence>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="eventskillid" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="PlayerDead" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <XHashFunc Input="Monster_halfgolem_fire_fireworld_nest" Shared_ResultName="HashRes" Shared_ResultmValue="0" />
+        <IntComparison type="2" Shared_Int1Name="eventskillid" int1Value="0" Shared_Int2Name="HashRes" int2Value="0" />
+        <SendAIEvent MsgTo="3" MsgType="1" EntityTypeId="43008" MsgStr="castskill" Shared_PosName="" Shared_PosmValue="0:0:0" DelayTime="2" />
+      </Sequence>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="clearplayerbuff" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <RemoveBuff MonsterId="-1" BuffId="21274" />
+      </Sequence>
+    </Selector>
+  </EntryTask>
+</Scene_Dragon_Level2>

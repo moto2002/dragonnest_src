@@ -1,0 +1,28 @@
+﻿
+
+<linker>
+
+	<assembly fullname="Assembly-CSharp">
+	    <type fullname="NewFramework.UI.UIMgr" preserve="all"/>
+		<type fullname="NewFramework.Scene.XSceneMgr" preserve="all"/>
+		<type fullname="GameUI.TaskService" preserve="all"/>
+		<type fullname="NewFramework.Core.XDebug" preserve="all"/>
+		<type fullname="NewFramework.UI.UIWindow" preserve="all"/>
+		<type fullname="NewFramework.UI.SimpleUIWindow" preserve="all"/>
+		<type fullname="GameUI.BagWindow" preserve="all"/>
+		<type fullname="GameUI.LoginWindow" preserve="all"/>
+		<type fullname="GameUI.MainWindow" preserve="all"/>
+		<type fullname="GameUI.ShopWindow" preserve="all"/>
+		<type fullname="GameUI.TaskWindow" preserve="all"/>
+		<type fullname="GameUI.DungeonWindow" preserve="all"/>
+		<type fullname="GameUI.LoadingWindow" preserve="all"/>
+		<type fullname="NewFramework.UI.UILayer" preserve="all"/>
+		
+	</assembly>
+
+	<assembly fullname="UnityEngine.CoreModule">
+	    <type fullname="UnityEngine.Vector3" preserve="all"/>
+		
+	</assembly>
+
+</linker>

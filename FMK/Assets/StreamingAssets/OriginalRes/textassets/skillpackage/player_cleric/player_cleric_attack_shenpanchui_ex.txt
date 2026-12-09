@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_cleric_attack_shenpanchui_ex</Name>
+  <ClipName>Animation/Player_cleric/Player_cleric_attack_judgmenthammer</ClipName>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_cleric/Player_cleric_attack_judgmenthammer_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_cleric/Player_cleric_attack_judgmenthammer_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_cleric/Player_cleric_attack_shenpanchui_ex</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Mob>
+    <XMobUnitData>
+      <At>0.266666681</At>
+      <TemplateID>235</TemplateID>
+      <Offset_At_Z>0.2</Offset_At_Z>
+    </XMobUnitData>
+  </Mob>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.933333337</Not_Move_End>
+    <QTEData>
+      <XQTEData>
+        <QTE>20</QTE>
+        <End>1.5181</End>
+      </XQTEData>
+    </QTEData>
+    <CanCancelAt>0.933333337</CanCancelAt>
+  </Logical>
+  <CoolDown>10</CoolDown>
+  <Time>1.56666672</Time>
+  <Cast_Range_Upper>12</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+  <CameraTurnBack>1.5</CameraTurnBack>
+</XSkillData>

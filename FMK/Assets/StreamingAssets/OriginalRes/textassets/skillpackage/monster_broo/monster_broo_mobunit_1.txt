@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_broo_mobunit_1</Name>
+  <ClipName>Animation/Monster_broo/Monster_broo_summon</ClipName>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>1.83333349</At>
+      <End>3.33333349</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Gw/blackyj_explode</Fx>
+      <ScaleX>0.7</ScaleX>
+      <ScaleY>0.7</ScaleY>
+      <ScaleZ>0.7</ScaleZ>
+      <OffsetZ>2</OffsetZ>
+      <Follow>false</Follow>
+    </XFxData>
+  </Fx>
+  <Mob>
+    <XMobUnitData>
+      <At>1.76666665</At>
+      <TemplateID>220001</TemplateID>
+      <Offset_At_Z>4</Offset_At_Z>
+    </XMobUnitData>
+  </Mob>
+  <Logical>
+    <StrickenMask>Full_Endure</StrickenMask>
+    <Not_Move_End>3.33333349</Not_Move_End>
+    <CanCancelAt>3.33333349</CanCancelAt>
+  </Logical>
+  <CoolDown>10</CoolDown>
+  <Time>3.33333349</Time>
+  <Cast_Range_Upper>30</Cast_Range_Upper>
+  <Cast_Scope>180</Cast_Scope>
+</XSkillData>

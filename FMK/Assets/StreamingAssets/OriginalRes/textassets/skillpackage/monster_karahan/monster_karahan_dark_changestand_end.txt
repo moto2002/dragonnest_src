@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_karahan_dark_changestand_end</Name>
+  <ClipName>Animation/Monster_karahan/Monster_karahan_dark_changestand_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_karahan/Monster_karahan_dark_changestand_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_karahan/Monster_karahan_dark_changestand_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.50000012</Not_Move_End>
+    <CanCancelAt>1.50000012</CanCancelAt>
+  </Logical>
+  <CoolDown>1.5</CoolDown>
+  <Time>1.50000012</Time>
+</XSkillData>

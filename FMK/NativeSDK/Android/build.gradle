@@ -1,0 +1,15 @@
+// 渠道 SDK 占位工程（Android Library）
+//
+// 编译产物：channel-sdk/build/outputs/aar/channel-sdk-release.aar
+// 拷贝到：FMK/Assets/Plugins/Android/
+//
+// 依赖 Unity 的 classes.jar（UnityPlayer 类）。
+// 路径示例（Unity 2022.3）：
+//   <Unity安装目录>/Editor/Data/PlaybackEngines/AndroidPlayer/Variations/mono/Release/Classes/classes.jar
+// 可用 -PunityClassesJar=<绝对路径> 覆盖默认的 libs/unity-classes.jar。
+//
+// AGP 7.4.2 + Gradle 7.6.x + JDK 11，兼容 Unity 2022.3 自带 JDK。
+
+plugins {
+    id 'com.android.library' version '7.4.2' apply false
+}

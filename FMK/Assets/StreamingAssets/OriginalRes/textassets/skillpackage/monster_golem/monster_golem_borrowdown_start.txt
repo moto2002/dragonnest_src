@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_golem_borrowdown_start</Name>
+  <ClipName>Animation/Monster_golem/Monster_golem_borrowdown_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_golem/Monster_golem_borrowdown_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_golem/Monster_golem_borrowdown_start_side</Curve_Side>
+      <Curve_Up>Curve/Monster_golem/Monster_golem_borrowdown_start_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>33.6666679</Not_Move_End>
+    <CanCancelAt>33.6666679</CanCancelAt>
+  </Logical>
+  <CoolDown>33.66667</CoolDown>
+  <Time>33.6666679</Time>
+</XSkillData>

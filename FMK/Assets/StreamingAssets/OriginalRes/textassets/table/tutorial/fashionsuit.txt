@@ -1,0 +1,77 @@
+start tutorial
+
+step 切换
+skip MenuBtnInState1
+scond inlevel 1
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/MenuSwitchBtn 1.4
+
+step 开放时装系统
+scond nostackui
+scond inlevel 1
+directsys 160
+econd SysOpened
+
+step 打开角色界面
+scond nostackui
+scond inlevel 1
+scond item 10131=1
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel1/SysGridH1/SysAItem 1
+internaldelay 0.5
+
+step 点开时装页签
+scond inlevel 1
+forceclick ItemNewDlg Bg/Tabs/XSys_Fashion_Fashion/Bg 1
+internaldelay 0.5
+text 打开时装界面 -200 0
+
+step 选择时装
+scond inlevel 1
+forceclick ItemNewDlg Bg/RightPanel/FashionListPanel/Panel/WrapContent/item0/Icon 1
+internaldelay 0.3
+text 选择时装 -200 0
+
+step 点击装备
+scond inlevel 1
+forceclick FashionToolTipDlg Bg/Bg/main/FuncFrame/Button1 1
+--internaldelay 0.3
+text 点击装备 -200 0
+
+--step 选择古代人副手武器
+--scond inlevel 1
+--forceclick FashionDlg Bg/WardrobePanel/SuitViewFrame/SuitFrame/ListFrame/{7}/Icon 1
+--internaldelay 0.3
+--text 选择副手武器 -200 0
+
+--step 穿戴古代人副手武器
+--scond inlevel 1
+--forceclick FashionDlg Bg/WardrobePanel/ComposeFrame/Place/Place 1
+--internaldelay 0.3
+--text 放入衣柜，提升战力 -200 0
+--econd UseItem
+
+--step 关闭时装详情界面
+--scond inlevel 1
+--forceclick FashionDlg Bg/WardrobePanel/SuitViewFrame/SuitFrame/Close 1
+--internaldelay 0.3
+--text 关闭时装详情界面 -200 0
+
+--step 进入试衣间看看
+--scond inlevel 1
+--forceclick FashionDlg Bg/Tabs/XSys_Fashion_Fashion/Bg 1
+--internaldelay 0.3
+--text 切换到试衣间穿穿看 -200 0
+
+--step 选择试衣间古代人长剑
+--scond inlevel 1
+--forceclick FashionDlg Bg/FashionPanel/SelectPart/Part5 1
+--internaldelay 0.3
+--text 选择一个部位 -200 0
+
+--step 点击确定
+--scond inlevel 1
+--forceclick GreyModalDlg Bg/OK 1
+--internaldelay 0.3
+--text 点击确定 200 0
+--econd UseItem
+
+end tutorial

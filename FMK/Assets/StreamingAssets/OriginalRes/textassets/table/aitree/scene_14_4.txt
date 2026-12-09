@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<scene_14_4>
+  <EntryTask F_heartrate="0.3" I_compres="0" V_eventpos="0:0:0" I_typeid="0" I_monsternum="0" B_killall="0">
+    <Selector>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="fenshen" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="18701" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0.5" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="18725" CopyMonsterId="0" MaxMonsterNum="0" LifeTime="20" DelayTime="1.5" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="164:0:171" Pos2="164:0:171" Pos3="164:0:171" Pos4="164:0:171" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+      </Sequence>
+    </Selector>
+  </EntryTask>
+</scene_14_4>

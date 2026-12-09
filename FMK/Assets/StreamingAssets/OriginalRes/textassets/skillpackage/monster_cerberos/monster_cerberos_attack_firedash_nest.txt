@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_cerberos_attack_firedash_nest</Name>
+  <TypeToken>3</TypeToken>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>5.166667</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/cerberos_attack_firedash_nest</Fx>
+      <Bone>Bip01_cerberos/Bip01 Pelvis_cerberos/Bip01 Spine_cerberos/Bip01 R Thigh_cerberos/Bip01 R Calf_cerberos/Bip01 R HorseLink_cerberos/Bip01 R Foot_cerberos/Bip01 R Toe0_cerberos</Bone>
+      <Combined>true</Combined>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <End>5.166667</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/cerberos_attack_firedash_nest</Fx>
+      <Bone>Bip01_cerberos/Bip01 Pelvis_cerberos/Bip01 Spine_cerberos/Bip01 L Thigh_cerberos/Bip01 L Calf_cerberos/Bip01 L HorseLink_cerberos/Bip01 L Foot_cerberos/Bip01 L Toe0_cerberos</Bone>
+      <Combined>true</Combined>
+    </XFxData>
+    <XFxData>
+      <Index>2</Index>
+      <Type>FirerBased</Type>
+      <End>5.166667</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/cerberos_attack_firedash_nest</Fx>
+      <Bone>Bip01_cerberos/Bip01 Pelvis_cerberos/Bip01 Spine_cerberos/Bip01 Spine1_cerberos/Bip01 Spine2_cerberos/Bip01 Neck_cerberos/Bip01 L Clavicle_cerberos/Bip01 L UpperArm_cerberos/Bip01 L Forearm_cerberos/Bip01 L Hand_cerberos/Bip01 L Finger0_cerberos</Bone>
+      <Combined>true</Combined>
+    </XFxData>
+    <XFxData>
+      <Index>3</Index>
+      <Type>FirerBased</Type>
+      <End>5.166667</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/cerberos_attack_firedash_nest</Fx>
+      <Bone>Bip01_cerberos/Bip01 Pelvis_cerberos/Bip01 Spine_cerberos/Bip01 Spine1_cerberos/Bip01 Spine2_cerberos/Bip01 Neck_cerberos/Bip01 R Clavicle_cerberos/Bip01 R UpperArm_cerberos/Bip01 R Forearm_cerberos/Bip01 R Hand_cerberos/Bip01 R Finger0_cerberos</Bone>
+      <Combined>true</Combined>
+    </XFxData>
+    <XFxData>
+      <Index>4</Index>
+      <Type>FirerBased</Type>
+      <At>1.16666675</At>
+      <End>5.166667</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/cerberos_attack_firedash_nest_01</Fx>
+      <Combined>true</Combined>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_cerberos/Monster_cerberos_attack_firedash_nest</Clip>
+      <Channel>SkillCombine</Channel>
+    </XAudioData>
+  </Audio>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_cerberos_attack_firedash_start</Name>
+      <End>1.76666677</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_cerberos_attack_firedash_run</Name>
+      <End>0.633333</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_cerberos_attack_firedash_loop</Name>
+      <End>1.1</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>3</Index>
+      <Name>Monster_cerberos_attack_firedash_end</Name>
+      <End>1.66666675</End>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>5.16699934</Not_Move_End>
+    <CanCancelAt>5.16699934</CanCancelAt>
+  </Logical>
+  <CoolDown>27</CoolDown>
+  <Time>5.167</Time>
+  <Cast_Range_Upper>20</Cast_Range_Upper>
+  <Cast_Scope>120</Cast_Scope>
+</XSkillData>

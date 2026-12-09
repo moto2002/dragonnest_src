@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_lizardman_randomarea</Name>
+  <TypeToken>3</TypeToken>
+  <IgnoreCollision>true</IgnoreCollision>
+  <NeedTarget>false</NeedTarget>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_lizardman_downground</Name>
+      <End>2.50000024</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_lizardman_downground_loop</Name>
+      <End>1.665</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_lizardman_summon</Name>
+      <End>3.00000024</End>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>7.165</Not_Move_End>
+    <CanCancelAt>7.165</CanCancelAt>
+    <Not_Selected_At>2.50000024</Not_Selected_At>
+    <Not_Selected_End>4.4666667</Not_Selected_End>
+  </Logical>
+  <CoolDown>45</CoolDown>
+  <Time>7.165</Time>
+</XSkillData>

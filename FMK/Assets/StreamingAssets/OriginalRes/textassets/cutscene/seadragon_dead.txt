@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XCutSceneData>
+  <TotalFrame>260</TotalFrame>
+  <CameraClip>Animation/Main_Camera/Cut_Scene/sea_dragon_dead</CameraClip>
+  <Name>seadragon_dead</Name>
+  <Script />
+  <Scene>Assets/XScene/Scenelib/DN_FB/seadragon/seadragon</Scene>
+  <TypeMask>-1</TypeMask>
+  <OverrideBGM>true</OverrideBGM>
+  <Mourningborder>true</Mourningborder>
+  <AutoEnd>true</AutoEnd>
+  <Length>8.666667</Length>
+  <FieldOfView>45</FieldOfView>
+  <Trigger>ToEffect</Trigger>
+  <GeneralShow>false</GeneralShow>
+  <GeneralBigGuy>false</GeneralBigGuy>
+  <Actors>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/Monster_sea_dragon</Prefab>
+      <Clip>Animation/Monster_sea_dragon/Monster_sea_dragon_dead_cutscene</Clip>
+      <AppearX>212.168488</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>209.997131</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+  </Actors>
+  <Player />
+  <Fxs />
+  <Audios>
+    <XAudioDataClip>
+      <Type>Audio</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Clip>Audio/cut_scene/seadragon_dead</Clip>
+      <BindIdx>0</BindIdx>
+      <Channel>Skill</Channel>
+    </XAudioDataClip>
+  </Audios>
+  <SubTitle />
+  <Slash />
+</XCutSceneData>

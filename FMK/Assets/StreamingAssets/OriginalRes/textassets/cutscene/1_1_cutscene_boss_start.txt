@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XCutSceneData>
+  <TotalFrame>460.000031</TotalFrame>
+  <CameraClip>Animation/Main_Camera/Cut_Scene/1_1_cutscene_boss_start</CameraClip>
+  <Name>1_1_cutscene_boss_start</Name>
+  <Script />
+  <Scene>Assets/XScene/Scenelib/DN_Lv_1/DN_Lv1_1_0/DN_Lv1_1_0</Scene>
+  <TypeMask>-1</TypeMask>
+  <OverrideBGM>true</OverrideBGM>
+  <Mourningborder>true</Mourningborder>
+  <AutoEnd>true</AutoEnd>
+  <Length>15.333334</Length>
+  <FieldOfView>45</FieldOfView>
+  <Trigger>ToEffect</Trigger>
+  <GeneralShow>false</GeneralShow>
+  <GeneralBigGuy>false</GeneralBigGuy>
+  <Actors>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/NPC_rose</Prefab>
+      <Clip>Animation/NPC_rose/NPC_rose_1_1_cutscene_boss_start</Clip>
+      <AppearX>101.1591</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>106.982452</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/Monster_orc_green</Prefab>
+      <Clip>Animation/Monster_orc/Monster_orc_1_1_cutscene_boss_start</Clip>
+      <AppearX>100.872948</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>106.856239</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>110</TimeLineAt>
+      <Prefab>Prefabs/Monster_minotauros_gray</Prefab>
+      <Clip>Animation/Monster_minotauros/Monster_minotauros_1_1_cutscene_boss_start</Clip>
+      <AppearX>99.66038</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>108.683968</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+  </Actors>
+  <Player />
+  <Fxs>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Fx>Effects/FX_Particle/Scene/Lzg_CutScene/cs_csm</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>97.59</AppearX>
+      <AppearY>11.7</AppearY>
+      <AppearZ>114.65</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>85</TimeLineAt>
+      <Fx>Effects/FX_Particle/Scene/Lzg_CutScene/cs_1_0_boss_yan</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>98.199</AppearX>
+      <AppearY>10.099</AppearY>
+      <AppearZ>111.83</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+  </Fxs>
+  <Audios>
+    <XAudioDataClip>
+      <Type>Audio</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Clip>Audio/cut_scene/1_1_cutscene_boss_start</Clip>
+      <BindIdx>1</BindIdx>
+      <Channel>Skill</Channel>
+    </XAudioDataClip>
+  </Audios>
+  <SubTitle>
+    <XSubTitleDataClip>
+      <Type>SubTitle</Type>
+      <TimeLineAt>10</TimeLineAt>
+      <Context>那女的我抓来了！</Context>
+      <Duration>88</Duration>
+    </XSubTitleDataClip>
+    <XSubTitleDataClip>
+      <Type>SubTitle</Type>
+      <TimeLineAt>130</TimeLineAt>
+      <Context>干的不错。</Context>
+      <Duration>70</Duration>
+    </XSubTitleDataClip>
+    <XSubTitleDataClip>
+      <Type>SubTitle</Type>
+      <TimeLineAt>230</TimeLineAt>
+      <Context>好像有碍事的家伙来了！</Context>
+      <Duration>100</Duration>
+    </XSubTitleDataClip>
+  </SubTitle>
+  <Slash />
+</XCutSceneData>

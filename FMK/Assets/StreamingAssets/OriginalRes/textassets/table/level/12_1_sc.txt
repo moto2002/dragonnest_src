@@ -1,0 +1,56 @@
+
+func:protect
+addbuff 0 110 1
+
+func:mayday
+addbuff 0 120 1
+
+func:notice
+notice 阻止兽人军团的进攻，保护中间的凯德拉水晶！
+
+
+
+func:wave2
+notice 小心第一波兽人军团来袭！从中路袭击！ 5
+
+func:wave3
+notice 小心第二波兽人军团来袭！左中两路袭击！ 5
+
+func:wave4
+notice 小心第三波兽人军团来袭！中右两路袭击！ 5
+
+func:boss_1
+notice 不简单呀！能支撑到现在！ 3
+
+func:boss_2
+notice 那么？...接下来呢？ 3
+
+func:boss_3
+notice 看来...我太小看你了～ 3
+
+func:bosswave1
+notice 小妖精先锋部队出现了！ 5
+
+func:bosswave2
+notice 小心！支援部队赶来！ 5
+
+func:wave5
+notice 兽人三兄弟召唤了援军！左右两路袭击！ 5
+
+func:warning1
+notice 注意！魔法水晶受到攻击！ 5
+
+func:warning2
+notice 警报！魔法水晶受到围攻，勇士快去保护啊！ 5
+
+func:warning3
+notice 警报！警报！在不去保护水晶，水晶就要碎了！ 5
+
+func:warning4
+notice 水晶只有20%的血量了，你们看着办！ 5
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow_bigguy 136.37 1.03 51.87 0 16205
+
+func:warning5
+notice 小心！库斯塔西召唤了援军！ 5

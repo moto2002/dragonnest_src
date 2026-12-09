@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_dragonsycophant_magic_blue_iceworld_start</Name>
+  <ClipName>Animation/Monster_dragonsycophant_magic/Monster_dragonsycophant_magic_blue_iceworld_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_dragonsycophant_magic/Monster_dragonsycophant_magic_blue_iceworld_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_dragonsycophant_magic/Monster_dragonsycophant_magic_blue_iceworld_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.10000014</Not_Move_End>
+    <CanCancelAt>2.10000014</CanCancelAt>
+  </Logical>
+  <CoolDown>2.1</CoolDown>
+  <Time>2.10000014</Time>
+</XSkillData>

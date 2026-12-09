@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_shehunguai_attack1_herobattlefield</Name>
+  <ClipName>Animation/Monster_alfredo/Monster_alfredo_attack1</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_alfredo/Monster_alfredo_attack1_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_alfredo/Monster_alfredo_attack1_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>2.166667</CoolDown>
+  <Time>2.16666675</Time>
+</XSkillData>

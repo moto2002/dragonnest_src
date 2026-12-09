@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XCutSceneData>
+  <TotalFrame>202</TotalFrame>
+  <CameraClip>Animation/Main_Camera/Cut_Scene/3-2_Start</CameraClip>
+  <Name>3_2_start</Name>
+  <Script />
+  <Scene>Assets/XScene/Scenelib/DN_Lv_3/DN_Lv3_3_2/DN_Lv3_3_2</Scene>
+  <TypeMask>-1</TypeMask>
+  <OverrideBGM>true</OverrideBGM>
+  <Mourningborder>true</Mourningborder>
+  <AutoEnd>true</AutoEnd>
+  <Length>6.73333359</Length>
+  <FieldOfView>45</FieldOfView>
+  <Trigger>ToEffect</Trigger>
+  <GeneralShow>false</GeneralShow>
+  <GeneralBigGuy>false</GeneralBigGuy>
+  <Actors>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/Monster_lizardman_white</Prefab>
+      <Clip>Animation/Monster_lizardman/Monster_lizardman_cutscene_3_2</Clip>
+      <AppearX>111.73291</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>154.178421</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+  </Actors>
+  <Player />
+  <Fxs>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>115</TimeLineAt>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/lw_body_lightning_01</Fx>
+      <BindIdx>0</BindIdx>
+      <Bone>Bip001_lizardman/Bip001 Pelvis_lizardman/Bip001 Spine_lizardman/Bip001 Spine1_lizardman</Bone>
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>0</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>0</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>128</TimeLineAt>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/lw_body_lightning</Fx>
+      <BindIdx>0</BindIdx>
+      <Bone>Bip001_lizardman/Bip001 Pelvis_lizardman/Bip001 Spine_lizardman/Bip001 Spine1_lizardman</Bone>
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>0</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>0</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+  </Fxs>
+  <Audios>
+    <XAudioDataClip>
+      <Type>Audio</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Clip>Audio/cut_scene/3_2_start</Clip>
+      <BindIdx>0</BindIdx>
+      <Channel>Skill</Channel>
+    </XAudioDataClip>
+  </Audios>
+  <SubTitle />
+  <Slash>
+    <XSlashDataClip>
+      <Type>Slash</Type>
+      <TimeLineAt>90</TimeLineAt>
+      <Duration>5</Duration>
+      <Name>白蜥蜴人巴鲁巴</Name>
+      <Discription />
+      <AnchorX>0</AnchorX>
+      <AnchorY>-200</AnchorY>
+    </XSlashDataClip>
+  </Slash>
+</XCutSceneData>

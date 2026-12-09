@@ -1,0 +1,58 @@
+--
+--  HotfixClick.lua
+--  Created by huailiang.peng on 2016/03/14 11:35:35
+--
+require "HotfixDungeonSelect.lua"
+
+HotfixClick = {}
+local this = HotfixClick
+UiUtility = luanet.import_type('XMainClient.UI.UiUtility')
+
+
+function HotfixClick.BeforeClick(path)
+	--print(path)
+	if path == "SettingDlg(Clone)/Bg/ScrollButtons/Panel/Feedback" then
+		print("feedback")
+		Application.OpenURL("http://bbs.g.qq.com/forum.php?mod=forumdisplay&fid=57488&ADTAG=game.app.lzg")
+		print("feedback..")
+		return true
+	end
+	return false
+end
+
+function HotfixClick.AfterClick(path)
+	--print(path)
+	if path == "DungeonSelect(Clone)/Bg/Hard" then
+		DungeonSelect.UpDateGo()
+		print("Hard")
+	end
+
+	if path == "DungeonSelect(Clone)/Bg/Normal" then
+		DungeonSelect.UpDateGo()
+		print("Normal")
+	end
+
+	return false
+end
+
+
+function HotfixClick.wait()
+	if UiUtility ~= nil then
+		--UiUtility.ShowSystemTip("欢迎来到龙之谷的世界")
+		--Hotfix.LuaMessageBoxConfirm("xxxxxxxxxxxxxxxxxxx",this.OnOKClick,this.OnCancelClick)
+	else
+		print("UiUtility is nil")
+	end
+end
+
+
+function HotfixClick.OnOKClick()
+	print("OnOKClick")
+end
+
+
+function HotfixClick.OnCancelClick()
+	print("OnCancelClick")
+end
+
+

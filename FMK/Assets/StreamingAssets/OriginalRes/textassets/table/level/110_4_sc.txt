@@ -1,0 +1,40 @@
+func:warning1
+notice 魔法水晶受到攻击！ 7
+
+func:warning2
+notice 魔法水晶受到围攻，勇士快去保护啊！ 7
+
+func:warning3
+notice 警报！水晶血量[ff0000]50%[-]，就要碎了！ 8
+
+func:warning4
+notice 水晶只有[ff0000]20%[-]的血量了，你们看着办！ 9
+
+func:notice
+notice 保护水晶不要被摧毁！ 5
+
+func:notice1
+notice 下一波将在三秒后到来|3|2|1
+
+func:notice2
+notice 当前波数1/3 3
+
+
+func:notice3
+notice 当前波数2/3 3
+
+func：notice4
+notice 当前波数3/3 3
+
+func:talk1
+talkr 36 [000000]垃圾，不要挑战我的耐心。我是看在杰兰特的份上才忍你到现在。
+talkl [player] [662500]你还有脸提杰兰特，如果不是因为和你战斗受伤，杰兰特……你才是害死杰兰特的凶手，你和萨芬特拉，我都不会放过的！
+talkr 36 [000000]哼，原来你是这样想的……随便你怎么想，不过萨芬特拉的命是我的！
+talkr 36 [000000]滚开，不许再跟着！
+stoptalk
+
+func:talk
+talkl [player] [662500]贝思柯德，你怎么在这，是在跟踪我么？
+talkr 36 [000000]笑话，跟踪你这个垃圾？离我远点！
+talkl [player] [662500]别走，说清楚你要做什么？
+stoptalk

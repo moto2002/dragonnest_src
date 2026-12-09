@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>NPC_Velskud_onelight_herobattlefield</Name>
+  <TypeToken>3</TypeToken>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/NPC_Velskud/NPC_Velskud_onelight_herobattlefield</Clip>
+      <Channel>SkillCombine</Channel>
+    </XAudioData>
+  </Audio>
+  <Combined>
+    <XCombinedData>
+      <Name>NPC_Velskud_onelight_herobattlefield_short</Name>
+      <End>1.93300009</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.56666732</Not_Move_End>
+    <Rotate_End>1</Rotate_End>
+    <QTEData>
+      <XQTEData>
+        <QTE>20</QTE>
+        <End>1.933</End>
+      </XQTEData>
+    </QTEData>
+    <CanCancelAt>1.56666732</CanCancelAt>
+  </Logical>
+  <Time>1.933</Time>
+  <Cast_Range_Upper>5</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+  <CameraTurnBack>1.5</CameraTurnBack>
+</XSkillData>

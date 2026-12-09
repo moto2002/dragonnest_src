@@ -1,0 +1,1554 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &14294153124778257
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7558644797912567432}
+  - component: {fileID: 7208532139316382400}
+  m_Layer: 0
+  m_Name: Bip001 Pelvis_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7558644797912567432
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14294153124778257}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.5, y: 0.5, z: 0.5, w: 0.5}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2357692189138554064}
+  - {fileID: 3366529582950596891}
+  m_Father: {fileID: 4725012247148175881}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7208532139316382400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14294153124778257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin
+--- !u!1 &152642557464498446
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6566421533100747575}
+  - component: {fileID: 9061492703532024333}
+  m_Layer: 0
+  m_Name: Bip001 L Forearm_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6566421533100747575
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 152642557464498446}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: 0.30458686, w: 0.95248455}
+  m_LocalPosition: {x: -0.369397, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1824031901462231060}
+  m_Father: {fileID: 1010213262929374947}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9061492703532024333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 152642557464498446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 L Clavicle_hopgoblin/Bip001 L UpperArm_hopgoblin/Bip001
+    L Forearm_hopgoblin
+--- !u!1 &1030046957216031631
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2357692189138554064}
+  - component: {fileID: 4250727398147185607}
+  m_Layer: 0
+  m_Name: Bip001 Spine_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2357692189138554064
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030046957216031631}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.000002, y: 0.000001, z: -0.000398, w: 1}
+  m_LocalPosition: {x: -0.075749, y: 0.02761, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5468315669262597624}
+  - {fileID: 8508827159734805014}
+  - {fileID: 5365541981751239383}
+  m_Father: {fileID: 7558644797912567432}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4250727398147185607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030046957216031631}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin
+--- !u!1 &1221472512787606623
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7718536214260332256}
+  - component: {fileID: 6399820725819891035}
+  m_Layer: 0
+  m_Name: Bip001 R Finger0_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7718536214260332256
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1221472512787606623}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.034468014, y: 0.004869002, z: -0.41896817, w: 0.9073334}
+  m_LocalPosition: {x: -0.226673, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4750789377513050049}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6399820725819891035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1221472512787606623}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 R Clavicle_hopgoblin/Bip001 R UpperArm_hopgoblin/Bip001
+    R Forearm_hopgoblin/Bip001 R Hand_hopgoblin/Bip001 R Finger0_hopgoblin
+--- !u!1 &1532593727984591425
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5942211301632812647}
+  - component: {fileID: 2682688106709466386}
+  m_Layer: 0
+  m_Name: Bip001 L Clavicle_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5942211301632812647
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1532593727984591425}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.5920329, y: -0.21525992, z: 0.7298858, w: -0.26538092}
+  m_LocalPosition: {x: 0.060898, y: 0.071611, z: 0.11534}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1010213262929374947}
+  m_Father: {fileID: 8906968503729341139}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2682688106709466386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1532593727984591425}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 L Clavicle_hopgoblin
+--- !u!1 &1683076037640410138
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 228696092225100981}
+  - component: {fileID: 1615382481955871900}
+  m_Layer: 0
+  m_Name: Bip001 L Finger0_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &228696092225100981
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683076037640410138}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.034468014, y: -0.004869002, z: -0.41896817, w: 0.9073334}
+  m_LocalPosition: {x: -0.226673, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1824031901462231060}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1615382481955871900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683076037640410138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 L Clavicle_hopgoblin/Bip001 L UpperArm_hopgoblin/Bip001
+    L Forearm_hopgoblin/Bip001 L Hand_hopgoblin/Bip001 L Finger0_hopgoblin
+--- !u!1 &1749919752741648693
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3689643650905275446}
+  - component: {fileID: 5213204029777251870}
+  m_Layer: 0
+  m_Name: Point001_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3689643650905275446
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749919752741648693}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.042334985, y: -0.064650975, z: -0.5766958, w: 0.8132957}
+  m_LocalPosition: {x: 0.715583, y: 0.449894, z: 0.113992}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4877113020830775291}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5213204029777251870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749919752741648693}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Point001_hopgoblin
+--- !u!1 &2009782599567730942
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 184947188709321785}
+  - component: {fileID: 5157268156818846980}
+  m_Layer: 0
+  m_Name: Bone004_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &184947188709321785
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2009782599567730942}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0, z: -0.17352103, w: 0.9848302}
+  m_LocalPosition: {x: -0.465845, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5934759790373152420}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5157268156818846980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2009782599567730942}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 Head_hopgoblin/Bone002_hopgoblin/Bone003_hopgoblin/Bone004_hopgoblin
+--- !u!1 &2475079661243818003
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4877113020830775291}
+  - component: {fileID: 4305658551927247152}
+  m_Layer: 0
+  m_Name: Root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4877113020830775291
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2475079661243818003}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4725012247148175881}
+  - {fileID: 3689643650905275446}
+  - {fileID: 1945140694047557784}
+  m_Father: {fileID: 160948993112099535}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4305658551927247152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2475079661243818003}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: 
+--- !u!1 &3182154415495824733
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3516255196873067500}
+  - component: {fileID: 6608497227524932657}
+  m_Layer: 0
+  m_Name: Bip001 R UpperArm_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3516255196873067500
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3182154415495824733}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.09751403, y: 0.31158212, z: 0.0075430023, w: 0.94517237}
+  m_LocalPosition: {x: -0.222514, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8828905993926211284}
+  m_Father: {fileID: 4060533480354015364}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6608497227524932657
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3182154415495824733}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 R Clavicle_hopgoblin/Bip001 R UpperArm_hopgoblin
+--- !u!1 &3994548729898830030
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1234759450245601994}
+  - component: {fileID: 4771220448297155271}
+  m_Layer: 0
+  m_Name: Bip001 L Calf_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1234759450245601994
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3994548729898830030}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0.5167129, w: 0.8561588}
+  m_LocalPosition: {x: -0.293853, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1391313255428137572}
+  m_Father: {fileID: 8508827159734805014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4771220448297155271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3994548729898830030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 L
+    Thigh_hopgoblin/Bip001 L Calf_hopgoblin
+--- !u!1 &4507969320139347917
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8508827159734805014}
+  - component: {fileID: 1534848898362683435}
+  m_Layer: 0
+  m_Name: Bip001 L Thigh_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8508827159734805014
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4507969320139347917}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.30179995, y: 0.90719277, z: 0.27711594, w: 0.095523976}
+  m_LocalPosition: {x: 0.075771, y: -0.02755, z: 0.116092}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1234759450245601994}
+  m_Father: {fileID: 2357692189138554064}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1534848898362683435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4507969320139347917}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 L
+    Thigh_hopgoblin
+--- !u!1 &4621201804373417869
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8828905993926211284}
+  - component: {fileID: 2148805869221961101}
+  m_Layer: 0
+  m_Name: Bip001 R Forearm_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8828905993926211284
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4621201804373417869}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0, z: 0.30458686, w: 0.95248455}
+  m_LocalPosition: {x: -0.369397, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4750789377513050049}
+  m_Father: {fileID: 3516255196873067500}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2148805869221961101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4621201804373417869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 R Clavicle_hopgoblin/Bip001 R UpperArm_hopgoblin/Bip001
+    R Forearm_hopgoblin
+--- !u!1 &4812077216858098953
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7359946288010255738}
+  - component: {fileID: 216689750882560194}
+  m_Layer: 0
+  m_Name: Bone002_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7359946288010255738
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4812077216858098953}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.25559595, y: 0.96678376, z: 0.0000009999998, w: 0.0000029999994}
+  m_LocalPosition: {x: 0.023235, y: -0.128698, z: -0.000001}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5934759790373152420}
+  m_Father: {fileID: 2182647636857422689}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &216689750882560194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4812077216858098953}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 Head_hopgoblin/Bone002_hopgoblin
+--- !u!1 &4819133362830016019
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1471967323137493813}
+  - component: {fileID: 161621015237660871}
+  m_Layer: 0
+  m_Name: Bip001 R Calf_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1471967323137493813
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4819133362830016019}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0.5167129, w: 0.8561588}
+  m_LocalPosition: {x: -0.293853, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8882527057975466059}
+  m_Father: {fileID: 5365541981751239383}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &161621015237660871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4819133362830016019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 R
+    Thigh_hopgoblin/Bip001 R Calf_hopgoblin
+--- !u!1 &5285092336473155860
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8906968503729341139}
+  - component: {fileID: 3524327699382187486}
+  m_Layer: 0
+  m_Name: Bip001 Neck_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8906968503729341139
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5285092336473155860}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.0000009999995, z: -0.34133285, w: 0.93994254}
+  m_LocalPosition: {x: -0.362624, y: -0.000102, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5942211301632812647}
+  - {fileID: 4060533480354015364}
+  - {fileID: 2182647636857422689}
+  m_Father: {fileID: 5468315669262597624}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3524327699382187486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5285092336473155860}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin
+--- !u!1 &5460095374633116284
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4725012247148175881}
+  - component: {fileID: 4368884895772700928}
+  m_Layer: 0
+  m_Name: Bip001_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4725012247148175881
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5460095374633116284}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.5, y: 0.5, z: 0.5, w: 0.5}
+  m_LocalPosition: {x: 0, y: 0.56654, z: -0.096479}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7558644797912567432}
+  m_Father: {fileID: 4877113020830775291}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4368884895772700928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5460095374633116284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin
+--- !u!1 &5692379704445489850
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3366529582950596891}
+  - component: {fileID: 1765014765695536676}
+  m_Layer: 0
+  m_Name: Bone006_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3366529582950596891
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5692379704445489850}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 1, z: -0.000001, w: -0.000001}
+  m_LocalPosition: {x: 0.01809, y: 0.170323, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7558644797912567432}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1765014765695536676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5692379704445489850}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bone006_hopgoblin
+--- !u!1 &5795721678307539367
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4750789377513050049}
+  - component: {fileID: 416211367648030486}
+  m_Layer: 0
+  m_Name: Bip001 R Hand_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4750789377513050049
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5795721678307539367}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7956498, y: 0.04352199, z: -0.083734974, w: 0.5983609}
+  m_LocalPosition: {x: -0.311499, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7718536214260332256}
+  m_Father: {fileID: 8828905993926211284}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &416211367648030486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5795721678307539367}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 R Clavicle_hopgoblin/Bip001 R UpperArm_hopgoblin/Bip001
+    R Forearm_hopgoblin/Bip001 R Hand_hopgoblin
+--- !u!1 &5971271434822773658
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1945140694047557784}
+  - component: {fileID: 7573961210135444373}
+  m_Layer: 0
+  m_Name: hopgoblin_black
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1945140694047557784
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5971271434822773658}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4877113020830775291}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7573961210135444373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5971271434822773658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: hopgoblin_black
+--- !u!1 &6037145048072691169
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5934759790373152420}
+  - component: {fileID: 9103972782152764348}
+  m_Layer: 0
+  m_Name: Bone003_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5934759790373152420
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6037145048072691169}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.5540491, w: 0.83248407}
+  m_LocalPosition: {x: -0.453306, y: -0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 184947188709321785}
+  m_Father: {fileID: 7359946288010255738}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9103972782152764348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6037145048072691169}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 Head_hopgoblin/Bone002_hopgoblin/Bone003_hopgoblin
+--- !u!1 &6541560833067956708
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2182647636857422689}
+  - component: {fileID: 3475665723627586805}
+  m_Layer: 0
+  m_Name: Bip001 Head_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2182647636857422689
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6541560833067956708}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.0000010000003, y: 0.0000020000007, z: -0.47059515, w: 0.88234925}
+  m_LocalPosition: {x: -0.166931, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7359946288010255738}
+  - {fileID: 2291027464135683455}
+  m_Father: {fileID: 8906968503729341139}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3475665723627586805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6541560833067956708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 Head_hopgoblin
+--- !u!1 &6937379978195213627
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5365541981751239383}
+  - component: {fileID: 9014585343177700678}
+  m_Layer: 0
+  m_Name: Bip001 R Thigh_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5365541981751239383
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6937379978195213627}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.3018002, y: 0.90719354, z: -0.27711317, w: -0.09552406}
+  m_LocalPosition: {x: 0.075771, y: -0.027549, z: -0.116092}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1471967323137493813}
+  m_Father: {fileID: 2357692189138554064}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9014585343177700678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6937379978195213627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 R
+    Thigh_hopgoblin
+--- !u!1 &7313268244047783894
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4060533480354015364}
+  - component: {fileID: 5041265127040141011}
+  m_Layer: 0
+  m_Name: Bip001 R Clavicle_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4060533480354015364
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7313268244047783894}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.5920319, y: 0.21525796, z: 0.72988683, w: -0.26538193}
+  m_LocalPosition: {x: 0.060898, y: 0.071612, z: -0.11534}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3516255196873067500}
+  m_Father: {fileID: 8906968503729341139}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5041265127040141011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7313268244047783894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 R Clavicle_hopgoblin
+--- !u!1 &8648628566196255430
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2291027464135683455}
+  - component: {fileID: 5942683509216464361}
+  m_Layer: 0
+  m_Name: Bone007_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2291027464135683455
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8648628566196255430}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.9482185, y: -0.31761885, z: 0.000001999999, w: -0.000001999999}
+  m_LocalPosition: {x: -0.075264, y: 0.06795, z: -0.000001}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2182647636857422689}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5942683509216464361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8648628566196255430}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 Head_hopgoblin/Bone007_hopgoblin
+--- !u!1 &8722321873241741350
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1391313255428137572}
+  - component: {fileID: 8068107541762865248}
+  m_Layer: 0
+  m_Name: Bip001 L Foot_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1391313255428137572
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8722321873241741350}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.027098008, y: -0.0027670008, z: -0.21945506, w: 0.97524226}
+  m_LocalPosition: {x: -0.270579, y: -0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1234759450245601994}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8068107541762865248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8722321873241741350}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 L
+    Thigh_hopgoblin/Bip001 L Calf_hopgoblin/Bip001 L Foot_hopgoblin
+--- !u!1 &8763535799531324570
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 160948993112099535}
+  m_Layer: 0
+  m_Name: monster_hopgoblin_black
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &160948993112099535
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8763535799531324570}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4877113020830775291}
+  - {fileID: 6436507189862805699}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8856355485498518629
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5468315669262597624}
+  - component: {fileID: 4614063055595845127}
+  m_Layer: 0
+  m_Name: Bip001 Spine1_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5468315669262597624
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8856355485498518629}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.0000010000002, z: -0.12916502, w: 0.99162316}
+  m_LocalPosition: {x: -0.262725, y: -0.000279, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8906968503729341139}
+  m_Father: {fileID: 2357692189138554064}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4614063055595845127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8856355485498518629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin
+--- !u!1 &9096018014620565152
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8882527057975466059}
+  - component: {fileID: 870324695825894063}
+  m_Layer: 0
+  m_Name: Bip001 R Foot_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8882527057975466059
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9096018014620565152}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.027098008, y: 0.0027670008, z: -0.21945506, w: 0.97524226}
+  m_LocalPosition: {x: -0.270579, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1471967323137493813}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &870324695825894063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9096018014620565152}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 R
+    Thigh_hopgoblin/Bip001 R Calf_hopgoblin/Bip001 R Foot_hopgoblin
+--- !u!1 &9123326491640876568
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6436507189862805699}
+  - component: {fileID: 8974391277299935830}
+  m_Layer: 0
+  m_Name: hopgoblin_black
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6436507189862805699
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9123326491640876568}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 160948993112099535}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &8974391277299935830
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9123326491640876568}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a32be091bed1ab34abfb86283c7ac62d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 1
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 4300000, guid: 0ace3d2c0b9e90a4abd66d6eac59d5f0, type: 2}
+  m_Bones:
+  - {fileID: 8508827159734805014}
+  - {fileID: 1234759450245601994}
+  - {fileID: 1391313255428137572}
+  - {fileID: 5468315669262597624}
+  - {fileID: 8906968503729341139}
+  - {fileID: 2182647636857422689}
+  - {fileID: 2291027464135683455}
+  - {fileID: 2357692189138554064}
+  - {fileID: 5365541981751239383}
+  - {fileID: 1471967323137493813}
+  - {fileID: 8882527057975466059}
+  - {fileID: 7558644797912567432}
+  - {fileID: 3366529582950596891}
+  - {fileID: 1010213262929374947}
+  - {fileID: 5934759790373152420}
+  - {fileID: 184947188709321785}
+  - {fileID: 5942211301632812647}
+  - {fileID: 7359946288010255738}
+  - {fileID: 6566421533100747575}
+  - {fileID: 3516255196873067500}
+  - {fileID: 4060533480354015364}
+  - {fileID: 8828905993926211284}
+  - {fileID: 1824031901462231060}
+  - {fileID: 228696092225100981}
+  - {fileID: 4750789377513050049}
+  - {fileID: 7718536214260332256}
+  - {fileID: 3689643650905275446}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 8508827159734805014}
+  m_AABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_DirtyAABB: 1
+--- !u!1 &9136674151251672219
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1010213262929374947}
+  - component: {fileID: 2108850063572711778}
+  m_Layer: 0
+  m_Name: Bip001 L UpperArm_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1010213262929374947
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9136674151251672219}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.09751398, y: -0.31158093, z: 0.007542998, w: 0.9451728}
+  m_LocalPosition: {x: -0.222514, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6566421533100747575}
+  m_Father: {fileID: 5942211301632812647}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2108850063572711778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9136674151251672219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 L Clavicle_hopgoblin/Bip001 L UpperArm_hopgoblin
+--- !u!1 &9205788453159481486
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1824031901462231060}
+  - component: {fileID: 6498137795797363950}
+  m_Layer: 0
+  m_Name: Bip001 L Hand_hopgoblin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1824031901462231060
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9205788453159481486}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7956498, y: -0.04352199, z: -0.083734974, w: 0.5983609}
+  m_LocalPosition: {x: -0.311499, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 228696092225100981}
+  m_Father: {fileID: 6566421533100747575}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6498137795797363950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9205788453159481486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eedd2d0e5e85a714a88a80a341189101, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Path: Bip001_hopgoblin/Bip001 Pelvis_hopgoblin/Bip001 Spine_hopgoblin/Bip001 Spine1_hopgoblin/Bip001
+    Neck_hopgoblin/Bip001 L Clavicle_hopgoblin/Bip001 L UpperArm_hopgoblin/Bip001
+    L Forearm_hopgoblin/Bip001 L Hand_hopgoblin

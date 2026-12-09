@@ -1,0 +1,38 @@
+
+func:notice
+notice 摧毁水晶阻止仪式！5
+
+func:cuihui
+notice 杀死怪物才能取消水晶保护！ 5
+
+func:notice1
+notice 他们躲在了角落里！当心被包围！ 5
+
+func:notice2
+notice 后面又出现了一个水晶！时间快要不够了！ 5
+
+func:showdirection
+showdirection direction
+
+func:showdirection1
+showdirection direction1
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow 114.4665 13.99927 160.3949 -90 57610
+
+func:removebuff
+removebuff 57601 10002
+
+func:removebuff1
+removebuff 57613 10002
+
+func:removebuff2
+removebuff 57614 10002
+
+
+func:talk
+talkl [player] [ffebad]察提，你在哪？咦，卡拉翰，你怎么在这？
+talkr 72 [ffebad]你这小家伙，是想成为我的崇拜者吗？哈哈，你是不是好奇我的故事，我可是最伟大的魔法师啊，哈哈哈哈
+talkl [player] [ffebad]好无语的家伙，不过他的实力好像确实很强。对了，卡拉翰，你知道怎么治疗察提的族人吗？
+talkr 72 [ffebad]当然，你看，我妹妹都已经是一个老太婆，我还如此年轻，治疗药剂我已经给了那个小姑娘了，为什么不回去见证一下呢。
+stoptalk

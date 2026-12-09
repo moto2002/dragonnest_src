@@ -1,0 +1,35 @@
+
+func:aicommand
+aicommand -1 wall2 0
+
+func:notice
+notice [ffdc00]3|[ffdc00]2|[ffdc00]1|[ffdc00]开始！ 3
+
+func:notice1
+notice [ffdc00]躲得漂亮！你获得了无敌的力量！
+
+func:notice2
+notice [ffdc00]小牛似乎变得更多了！
+
+func:notice3
+notice [ffdc00]请避开小牛前进至终点！ 4
+
+func:killspawn
+killspawn 5
+
+func:npcpopspeek
+npcpopspeek 1 43006 [403831]oh！好像有客人来了，孩子们，跑起来，用你们的牛角好好招待他。 6
+
+func:hidebillboard1
+hidebillboard 45033 36000
+
+func:addbuff
+addbuff 0 21136 1
+
+func:addbuff1
+addbuff 0 21291 1
+
+
+
+
+

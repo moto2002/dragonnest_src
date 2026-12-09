@@ -1,0 +1,229 @@
+--
+--  LuaSystemActivity_zjfl.lua
+--  Created by kaguraliu on 2016/06/02 10:10:53
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+LuaSystemActivity_mfsz={}
+local this = LuaSystemActivity_mfsz
+
+function LuaSystemActivity_mfsz.OnAwake(go)
+	
+	-- logic list
+	local _rewardList = {}
+	for i = 1,7,1 do
+		_rewardList[i] = { itemID = i, state = 1, day = i }
+	end
+	this.rewardList = _rewardList
+
+	this.WrapContent = go.transform:Find("ScrollView/WrapContent")
+	local _tItemTpl = go.transform:Find("ScrollView/ItemTpl")
+
+	Hotfix.InitWrapContent(this.WrapContent.gameObject, _tItemTpl.gameObject, 4, this._RankWrapItemListUpdated)
+	Hotfix.UpdateWrapContent(this.WrapContent.gameObject, 7, 4) 
+
+	-- require reward list
+	local msg = XSystemActivity_pb.LoginRewardReq()
+	local pb_data = msg:SerializeToString()  
+	if nil ~= pb_data then
+		Hotfix.SendLuaRPC(49761, pb_data, this.OnLoginRewardRep, this.OnLoginRewardErr)
+	end                    
+end
+
+function LuaSystemActivity_mfsz.OnDestroy(go)
+	-- body
+	Hotfix.DestroyWrapContent(this.WrapContent.gameObject)
+	this.WrapContent = nil
+end
+
+function LuaSystemActivity_mfsz.OnTabClick(go)
+	-- body
+	--print("LuaSystemActivity_mfsz click "..go.name)
+end
+
+function LuaSystemActivity_mfsz.Request(  )
+	-- body
+end
+
+function LuaSystemActivity_mfsz.ClaimRwd(  )
+	-- body
+end
+
+function LuaSystemActivity_mfsz._RankWrapItemListUpdated(trans, index)
+	local _lbText = trans:Find("T"):GetComponent("UILabel")
+	local _lbState = trans:Find("Text"):GetComponent("UILabel")
+	
+	local _goBtn = trans:Find("BtnGo").gameObject
+	local _goBtnIndex = trans:Find("BtnGo/T"):GetChild(0).gameObject;
+	local _transItems = trans:Find("Items")
+
+	local _reward = this.rewardList[index + 1]
+
+	if _reward == nil then return end
+
+	_lbText.text = "第".. _reward.day .."天"
+	_goBtnIndex.name = tostring(_reward.day)
+
+	_goBtn:SetActive(2 == _reward.state)
+
+	if 1 == _reward.state then
+		_lbState.text = "无法领取"
+	elseif 3 == _reward.state then
+		_lbState.text = "已经领取"
+	else
+		_lbState.text = ""
+	end
+
+	local _length = 0
+	if nil ~= _reward.items then
+		_length = table.getn(_reward.items)
+	end
+
+	local _id = _reward.itemID
+
+	if _length > 0 then
+		for i = 0,2 do
+			local _transItem = _transItems:GetChild(i)
+
+			if i < _length then
+				_transItem.gameObject:SetActive(true)
+
+				local _transIcon = _transItem:Find("Icon")
+				Hotfix.SetClickCallback(_transIcon.gameObject, this._OnClickItemIcon)
+
+				_id = _reward.items[i + 1].id
+
+				if _reward.items[i + 1].count > 1 then
+					Hotfix.DrawItemView(_transItem.gameObject, _id, _reward.items[i + 1].count, true)
+				else
+					Hotfix.DrawItemView(_transItem.gameObject, _id, 0, false)
+				end
+				
+				_transIcon:GetChild(0).gameObject.name = tostring(_id)
+			else
+				_transItem.gameObject:SetActive(false)
+			end
+		end
+	else
+		_transItems:GetChild(1).gameObject:SetActive(false)
+		_transItems:GetChild(2).gameObject:SetActive(false)
+
+		local _transItem = _transItems:GetChild(0)
+		local _transIcon = _transItem:Find("Icon")
+		_transItem.gameObject:SetActive(true)
+		Hotfix.SetClickCallback(_transIcon.gameObject, this._OnClickItemIcon)
+		Hotfix.DrawItemView(_transItem.gameObject, _id, 0, false)
+		_transIcon:GetChild(0).gameObject.name = tostring(_id)
+	end
+
+	Hotfix.SetClickCallback(_goBtn, this._OnClickGetAwardButton)
+end
+
+function LuaSystemActivity_mfsz._OnClickItemIcon(icon)
+	-- this.rewardList[tonumber(icon.transform.parent.parent.parent:Find("BtnGo/T"):GetChild(0).gameObject.name)].itemID
+	Hotfix.LuaShowItemTooltipDialog(tonumber(icon.transform:GetChild(0).gameObject.name) ,icon)
+end
+
+function LuaSystemActivity_mfsz._OnClickGetAwardButton(btn)
+	-- require reward list
+	local msg = XSystemActivity_pb.LoginRewardGetReq()
+	msg.day = tonumber(btn.transform:Find("T"):GetChild(0).gameObject.name)
+	local pb_data = msg:SerializeToString()  
+	local length = #pb_data
+	if nil ~= pb_data then
+		Hotfix.SendLuaRPCWithReq(44079, pb_data, this.OnLoginRewardGetRep, this.OnLoginRewardGetErr)
+	end   
+end
+
+function LuaSystemActivity_mfsz._CheckRedPoint()
+	local _redpoint = false
+	for key, value in ipairs(this.rewardList) do
+		if 2 == value.state then
+			_redpoint = true
+		end
+	end
+	LuaSystemActivity_redpoint.SetRedPoint(4, _redpoint)
+end
+
+function LuaSystemActivity_mfsz.OnListSort(a, b)
+	local r = (a.day < b.day)
+
+	if a.state == 2 then
+		if b.state ~= 2 then
+			r = true
+		end
+	else
+		if b.state == 2 then
+			r = false
+		end
+	end
+
+	return r
+end
+
+function LuaSystemActivity_mfsz.OnLoginRewardRep(data,length)
+	local msg = XSystemActivity_pb.LoginRewardRet()
+	if nil ~= msg then
+		msg:ParseFromString(data,length)
+
+		for i = 1,#msg.rewards do
+			local item = msg.rewards[i]
+			if nil ~= item then
+				this.rewardList[i] = {}
+				this.rewardList[i].day = item.day
+				this.rewardList[i].itemID = item.itemID
+				this.rewardList[i].state = item.state
+
+				if nil ~= item.items then
+					this.rewardList[i].items = {}
+					for j = 1,#item.items do
+						this.rewardList[i].items[j] = {id = item.items[j].itemID, count = item.items[j].itemCount}
+					end
+				else
+					this.rewardList[i].items = nil
+				end
+			end
+		end 
+
+		table.sort(this.rewardList, this.OnListSort)
+
+		this._CheckRedPoint()
+
+		Hotfix.UpdateWrapContent(this.WrapContent.gameObject, table.getn(msg.rewards), 4)
+	end
+end
+
+function LuaSystemActivity_mfsz.OnLoginRewardErr(data)
+	print("Lua Get Login Reward List Error")
+end
+
+function LuaSystemActivity_mfsz.OnLoginRewardGetRep(req, rep, length)
+	local msgReq = XSystemActivity_pb.LoginRewardGetReq()
+	local msgReply = XSystemActivity_pb.LoginRewardGetRet()
+	if nil ~= msgReq and nil ~= msgReply then
+		local reqLength = #req
+		msgReq:ParseFromString(req,reqLength)
+		msgReply:ParseFromString(rep,length)
+
+		--print("Msg Reply: get login reward day = " .. msgReq.day .. " errcode = " .. msgReply.ret)
+
+		if 0 == msgReply.ret then
+			for i = 1,#this.rewardList do
+				if msgReq.day == this.rewardList[i].day then
+					this.rewardList[i].state = 3
+					table.sort(this.rewardList, this.OnListSort)
+					break
+				end
+			end
+			
+			this._CheckRedPoint()
+			Hotfix.UpdateWrapContent(this.WrapContent.gameObject, 7, 4)
+		else
+			Hotfix.LuaShowSystemTipErrCode(msgReply.ret)
+		end
+	end
+end
+
+function LuaSystemActivity_mfsz.OnLoginRewardGetErr(data)
+	print("Lua Login Reward Get Error")
+end

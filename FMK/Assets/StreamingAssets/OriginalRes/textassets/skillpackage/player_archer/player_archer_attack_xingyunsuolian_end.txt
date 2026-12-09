@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_archer_attack_xingyunsuolian_end</Name>
+  <ClipName>Animation/Player_archer/Player_archer_attack_topspinning_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_archer/Player_archer_attack_topspinning_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_archer/Player_archer_attack_topspinning_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.533333361</Not_Move_End>
+    <CanCancelAt>0.533333361</CanCancelAt>
+  </Logical>
+  <CoolDown>0.5333334</CoolDown>
+  <Time>0.533333361</Time>
+</XSkillData>

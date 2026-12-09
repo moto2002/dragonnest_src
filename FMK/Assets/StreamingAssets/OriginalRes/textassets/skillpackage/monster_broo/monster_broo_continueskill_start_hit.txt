@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_broo_continueskill_start_hit</Name>
+  <ClipName>Animation/Monster_broo/Monster_broo_continueskill_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Result>
+    <XResultData>
+      <At>1.80000007</At>
+      <Range>10</Range>
+      <Scope>360</Scope>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <State>Hit_Free</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.86666679</Not_Move_End>
+    <CanCancelAt>1.86666679</CanCancelAt>
+  </Logical>
+  <CoolDown>1.866667</CoolDown>
+  <Time>1.86666679</Time>
+</XSkillData>

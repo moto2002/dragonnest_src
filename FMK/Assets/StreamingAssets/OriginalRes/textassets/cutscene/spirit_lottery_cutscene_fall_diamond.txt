@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XCutSceneData>
+  <TotalFrame>80</TotalFrame>
+  <CameraClip>Animation/Main_Camera/Cut_Scene/Main_Camera_Spirit_lottery_cutscene_fall</CameraClip>
+  <Name>Spirit_lottery_cutscene_fall_diamond</Name>
+  <Script />
+  <Scene>Assets/XScene/Scenelib/DN_maincity_sstt/DN_maincity_sstt</Scene>
+  <TypeMask>-1</TypeMask>
+  <OverrideBGM>true</OverrideBGM>
+  <Mourningborder>false</Mourningborder>
+  <AutoEnd>true</AutoEnd>
+  <Length>2.66666675</Length>
+  <FieldOfView>45</FieldOfView>
+  <Trigger>ToEffect</Trigger>
+  <GeneralShow>false</GeneralShow>
+  <GeneralBigGuy>false</GeneralBigGuy>
+  <Actors>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/Monster_dragonegg_diamond_lottery</Prefab>
+      <Clip>Animation/spirit/spirit_lottery_anim_fall</Clip>
+      <AppearX>0</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>0</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+  </Actors>
+  <Player />
+  <Fxs>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Fx>Effects/FX_Particle/UIfx/UI_jl_03_Clip02</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>0</AppearX>
+      <AppearY>-88.74</AppearY>
+      <AppearZ>-7.95</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Fx>Effects/FX_Particle/UIfx/UI_jl_03_Clip03</Fx>
+      <BindIdx>0</BindIdx>
+      <Bone>Point_dragonegg</Bone>
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>0</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>0</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>25</TimeLineAt>
+      <Fx>Effects/FX_Particle/UIfx/UI_jl_03_Clip01</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>0</AppearX>
+      <AppearY>-85.096</AppearY>
+      <AppearZ>0.135</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>45</TimeLineAt>
+      <Fx>Effects/FX_Particle/UIfx/UI_jl_03_Clip05</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>0</AppearX>
+      <AppearY>-85.096</AppearY>
+      <AppearZ>0.009</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>48</TimeLineAt>
+      <Fx>Effects/FX_Particle/UIfx/UI_jl_03_Clip06</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>0</AppearX>
+      <AppearY>-85.077</AppearY>
+      <AppearZ>-0.012</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+  </Fxs>
+  <Audios>
+    <XAudioDataClip>
+      <Type>Audio</Type>
+      <TimeLineAt>5</TimeLineAt>
+      <Clip>Audio/UI/UI_EggOne</Clip>
+      <BindIdx>0</BindIdx>
+      <Channel>Skill</Channel>
+    </XAudioDataClip>
+  </Audios>
+  <SubTitle />
+  <Slash />
+</XCutSceneData>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_warrior_dash_herobattlefield</Name>
+  <ClipName>Animation/Player_warrior/Player_warrior_dash</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_warrior/Player_warrior_dash_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_warrior/Player_warrior_dash_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>-1</End>
+      <Fx>Effects/FX_Particle/Roles/Lzg_zhanshi/zhanshi_run_01</Fx>
+      <Follow>false</Follow>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_warrior/Player_warrior_dash_start</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Script>
+    <Stop_Name>canfirecharge</Stop_Name>
+  </Script>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.49999997</Not_Move_End>
+    <Rotate_End>0.6666667</Rotate_End>
+    <CanCastAt_QTE>1048576</CanCastAt_QTE>
+    <QTE_Key>1</QTE_Key>
+    <CanCancelAt>0.49999997</CanCancelAt>
+    <AttackOnHitDown>false</AttackOnHitDown>
+  </Logical>
+  <Time>0.6666667</Time>
+</XSkillData>

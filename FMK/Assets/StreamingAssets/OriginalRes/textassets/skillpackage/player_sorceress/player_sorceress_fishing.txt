@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_sorceress_fishing</Name>
+  <TypeToken>3</TypeToken>
+  <NeedTarget>false</NeedTarget>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_sorceress/Player_sorceress_fishing</Clip>
+      <Channel>SkillCombine</Channel>
+    </XAudioData>
+  </Audio>
+  <Combined>
+    <XCombinedData>
+      <Name>Player_sorceress_fishing_casting</Name>
+      <End>2.33333349</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Player_sorceress_fishing_casting_loop</Name>
+      <End>120</End>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>122.333</Not_Move_End>
+    <CanCancelAt>122.333</CanCancelAt>
+  </Logical>
+  <CoolDown>122.333</CoolDown>
+  <Time>122.333</Time>
+</XSkillData>

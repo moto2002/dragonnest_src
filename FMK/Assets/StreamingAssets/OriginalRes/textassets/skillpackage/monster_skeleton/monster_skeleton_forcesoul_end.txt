@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_skeleton_forcesoul_end</Name>
+  <ClipName>Animation/Monster_skeleton/Monster_skeleton_forcesoul_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_skeleton/Monster_skeleton_forcesoul_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_skeleton/Monster_skeleton_forcesoul_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.00000024</Not_Move_End>
+    <CanCancelAt>2.00000024</CanCancelAt>
+  </Logical>
+  <CoolDown>2</CoolDown>
+  <Time>2.00000024</Time>
+</XSkillData>

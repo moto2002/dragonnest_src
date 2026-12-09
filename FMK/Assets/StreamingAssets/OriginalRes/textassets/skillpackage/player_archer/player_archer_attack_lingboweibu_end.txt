@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_archer_attack_lingboweibu_end</Name>
+  <ClipName>Animation/Player_archer/Player_archer_attack_lingboweibu_mid</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_archer/Player_archer_attack_lingboweibu_mid_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_archer/Player_archer_attack_lingboweibu_mid_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.3</Not_Move_End>
+    <CanCancelAt>0.3</CanCancelAt>
+  </Logical>
+  <CoolDown>0.3</CoolDown>
+  <Time>0.3</Time>
+</XSkillData>

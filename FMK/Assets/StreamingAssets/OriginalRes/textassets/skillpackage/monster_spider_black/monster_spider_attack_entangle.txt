@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spider_attack_entangle</Name>
+  <ClipName>Animation/Monster_spider/Monster_spider_attack</ClipName>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_spider/Monster_spider_attack_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_spider/Monster_spider_attack_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>63.33334</Not_Move_End>
+    <CanCancelAt>63.33334</CanCancelAt>
+    <AttackOnHitDown>false</AttackOnHitDown>
+  </Logical>
+  <CoolDown>3600</CoolDown>
+  <Time>0.633</Time>
+  <Cast_Range_Upper>1.3</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

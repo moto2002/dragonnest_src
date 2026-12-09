@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_ogre_weak_start</Name>
+  <ClipName>Animation/Monster_ogre/Monster_ogre_weak_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_ogre/Monster_ogre_weak_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_ogre/Monster_ogre_weak_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>1.66666675</End>
+      <Fx>Effects/FX_Particle/Roles/Lzg_Ty/Ty_pbt</Fx>
+      <Follow>false</Follow>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_ogre/Monster_ogre_weak_start</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.66666675</Not_Move_End>
+    <CanCancelAt>1.66666675</CanCancelAt>
+  </Logical>
+  <CoolDown>1.666667</CoolDown>
+  <Time>1.66666675</Time>
+</XSkillData>

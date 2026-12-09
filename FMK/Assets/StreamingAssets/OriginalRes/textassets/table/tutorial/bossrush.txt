@@ -1,0 +1,37 @@
+start tutorial
+
+step 点击日常玩法
+scond nostackui
+scond inlevel 1
+scond MainUI
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel2/SysGridV1/SysAActivity 1 1 0 25
+internaldelay 0.2
+text 点击这里进入日常玩法 -200 0
+
+step 点击日常活动
+scond inlevel 1
+forceclick DailyActivityDlg Bg/Tabs/XSys_Activity/Bg 1
+internaldelay 0.2
+
+step 进入BOSSRUSH
+scond inlevel 1
+scond activityopen
+scroll Activity 48
+forceclick DailyActivityDlg Bg/ActivityHandler/Bg/ActivityPanel/Item48/JoinBtn 1
+internaldelay 0.2
+text 这里就是BossRush的入口 200 0
+
+step 引导
+scond inlevel 1
+empty
+ailin [301b0a]每一关挑战成功可以获得不同品质的金属板袋子，金属板可以进行纹章制作哟！[-] -200
+audio Audio/VO/guide/guide12
+internaldelay 0.3
+
+--step 刷新
+--scond inlevel 1
+--forceclick BossRushNewDlg Bg/btm/Refresh 1
+--internaldelay 0.2
+--text 刷新一下吧 -200 0
+
+end tutorial

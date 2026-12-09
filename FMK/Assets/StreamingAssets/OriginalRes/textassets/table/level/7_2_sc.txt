@@ -1,0 +1,28 @@
+
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow 115.166 8.000668 32.27533 90 56104
+
+func:Blockwall
+opendoor Blockwall
+
+func:TransferWall
+opendoor TransferWall on
+
+func:tips
+notice 有人来闯宝库了，小的们，上！
+
+func:direction
+showdirection direction
+
+func:direction1
+showdirection direction1
+
+
+func:opendoor
+opendoor Door on
+
+
+
+info:Blockwall 110.72|12.35|117.14|0 on 20 22.35 0.1
+info:Door 108.55|8.87|33.14|90.00001 off 20 18.87 0.1

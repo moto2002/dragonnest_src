@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_karahan_sleepgas_end</Name>
+  <ClipName>Animation/Monster_karahan/Monster_karahan_sleepgas_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_karahan/Monster_karahan_sleepgas_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_karahan/Monster_karahan_sleepgas_end_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_karahan/Monster_karahan_sleepgas_end_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.66666675</Not_Move_End>
+    <CanCancelAt>1.66666675</CanCancelAt>
+  </Logical>
+  <Time>1.66666675</Time>
+</XSkillData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spider_attack_shangla_herobattle</Name>
+  <ClipName>Animation/Monster_spider/Monster_spider_Middleattack</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.166666672</At>
+      <End>1.56666672</End>
+      <Fx>Effects/High_Resources/Prefabs/Academic/Player_academic_buff_shangla_Clip01</Fx>
+      <ScaleX>1.5</ScaleX>
+      <ScaleZ>1.5</ScaleZ>
+      <Follow>false</Follow>
+      <Destroy_Delay>9</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+  </Logical>
+  <Time>10</Time>
+  <Cast_Range_Upper>200</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

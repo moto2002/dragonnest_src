@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_ogre_fireboom_elite</Name>
+  <TypeToken>3</TypeToken>
+  <NeedTarget>false</NeedTarget>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_ogre_fireboom_start</Name>
+      <End>0.333333343</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_ogre_fireboom_loop_elite</Name>
+      <End>9.999999</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_ogre_fireboom_end</Name>
+      <End>2.03333354</End>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>3.334</Not_Move_End>
+    <CanCancelAt>3.334</CanCancelAt>
+  </Logical>
+  <CoolDown>12.367</CoolDown>
+  <Time>12.367</Time>
+</XSkillData>

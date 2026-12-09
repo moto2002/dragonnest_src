@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_sorceress_buff_qianglidun</Name>
+  <ClipName>Animation/Player_sorceress/Player_sorceress_attack_fireshield</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_sorceress/Player_sorceress_attack_fireshield_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_sorceress/Player_sorceress_attack_fireshield_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>0.8333334</End>
+      <Fx>Effects/High_Resources/Prefabs/Soceress/Player_sorceress_bingdun_Clip02</Fx>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_sorceress/Player_sorceress_buff_qianglidun</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.733333349</Not_Move_End>
+    <Rotate_Speed>1</Rotate_Speed>
+    <QTEData>
+      <XQTEData>
+        <QTE>20</QTE>
+        <End>0.8333334</End>
+      </XQTEData>
+    </QTEData>
+    <CanCancelAt>0.733333349</CanCancelAt>
+  </Logical>
+  <CoolDown>10</CoolDown>
+  <Time>0.8333334</Time>
+  <CameraTurnBack>1.5</CameraTurnBack>
+</XSkillData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_desertdragon_flyattack_dragon</Name>
+  <ClipName>Animation/Monster_desertdragon/Monster_desertdragon_flyattack</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_desertdragon/Monster_desertdragon_flyattack_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_desertdragon/Monster_desertdragon_flyattack_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_desertdragon/Monster_desertdragon_flyattack_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>18.333334</Not_Move_End>
+    <CanCancelAt>18.333334</CanCancelAt>
+  </Logical>
+  <Time>18.333334</Time>
+</XSkillData>

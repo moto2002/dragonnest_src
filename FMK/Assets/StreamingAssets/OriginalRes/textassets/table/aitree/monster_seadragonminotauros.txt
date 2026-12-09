@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Monster_seadragonminotauros>
+  <EntryTask T_target="" F_heartrate="0.2" V_movedir="0:0:0" V_movedest="0:0:0" F_movespeed="1" V_bornpos="0:0:0" F_target_distance="0" F_min_keep_range="0" F_attack_range="0" F_random="0" B_IsInitialized="0" F_normal_attack_prob="0" I_type="0" F_StandProb="0.15" F_LeftProb="0.1" F_RightProb="0.1" F_ForwardProb="0" F_BackProb="0" F_AttackProb="0" F_SkillProb="0" F_KeepDistanceProb="0" F_TotalProb="0" F_CurrentProb="0" F_AverageAttackRange="0" F_KeepDistance="2.5" I_HeartRateCount="0" I_HeartRateMax="4" F_HeartRateMaxFloat="4" I_Compress="0">
+    <Selector>
+      <ReturnFailure>
+        <Sequence>
+          <DetectEnimyInSight />
+          <FindTargetByDistance Shared_DistanceName="" Shared_DistancemValue="8" FilterImmortal="0" />
+          <DoSelectNearest />
+          <PhysicalAttack Shared_TargetName="target" />
+          <CallScript FuncName="notice2" DelayTime="0" />
+        </Sequence>
+      </ReturnFailure>
+      <Sequence>
+        <IntOperator type="0" Shared_Int1Name="HeartRateCount" int1Value="0" Shared_Int2Name="" int2Value="1" Shared_StoredResultName="HeartRateCount" />
+        <Selector>
+          <IntComparison type="1" Shared_Int1Name="HeartRateCount" int1Value="0" Shared_Int2Name="HeartRateMax" int2Value="4" />
+          <ReturnFailure>
+            <IntOperator type="1" Shared_Int1Name="HeartRateCount" int1Value="0" Shared_Int2Name="HeartRateMax" int2Value="4" Shared_StoredResultName="HeartRateCount" />
+          </ReturnFailure>
+        </Selector>
+      </Sequence>
+      <Selector>
+        <Sequence>
+          <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="ExString" Shared_TypeIdName="" Shared_TypeIdmValue="0" Shared_PosName="" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+          <CompareTo Shared_FirstStringName="ExString" Shared_SecondStringName="" secondString="timeover" Shared_ResultName="Compress" />
+          <IntComparison type="2" Shared_Int1Name="Compress" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          <SendAIEvent MsgTo="3" MsgType="1" EntityTypeId="43010" MsgStr="timeover" Shared_PosName="" Shared_PosmValue="0:0:0" DelayTime="6" />
+          <DetectEnimyInSight />
+          <FindTargetByDistance Shared_DistanceName="" Shared_DistancemValue="50" FilterImmortal="0" />
+          <DoSelectNearest />
+          <FilterSkill Shared_TargetName="target" UseMP="0" UseName="1" UseHP="0" UseCoolDown="0" UseAttackField="0" UseCombo="0" UseInstall="0" SkillType="0" SkillName="Monster_minotauros_recovery_skill_dragonex" DetectAllPlayInAttackField="0" MaxSkillNum="0" />
+          <DoSelectSkillInOrder />
+          <DoCastSkill Shared_TargetName="target" />
+        </Sequence>
+        <Sequence>
+          <SetDest Shared_FinalDestName="movedest" Shared_FinalDestmValue="0:0:0" Shared_TargetName="target" Shared_NavName="" Shared_BornPosName="" Shared_BornPosmValue="143.66:5:100.89" Shared_TickCountName="" Shared_TickCountmValue="0" RandomMax="6" AdjustAngle="0" Shared_AdjustLengthName="" Shared_AdjustLengthmValue="0" AdjustDir="3" SetDestType="2" />
+          <ActionMove Shared_MoveDirName="movedir" Shared_MoveDirmValue="0:0:0" Shared_MoveDestName="movedest" Shared_MoveDestmValue="0:0:0" Shared_MoveSpeedName="movespeed" Shared_MoveSpeedmValue="1" />
+          <FloatOperator type="2" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="1" Shared_StoredResultName="heartrate" />
+        </Sequence>
+      </Selector>
+    </Selector>
+  </EntryTask>
+</Monster_seadragonminotauros>

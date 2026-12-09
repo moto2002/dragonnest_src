@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Scene_GreenDragon_Level2>
+  <EntryTask F_heartrate="0.3" I_compres="0" V_eventpos="0:0:0" I_typeid="0" I_monsternum="0" B_killall="0" B_IsInitialized="0" I_eventskillid="0" I_HashRes="0" F_floatarg="0" F_random="0">
+    <Selector>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="eventskillid" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="floatarg" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="trap" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <RandomFloat Shared_MinName="" minValue="0" Shared_MaxName="" maxValue="5" inclusive="0" Shared_StoredResultName="random" />
+        <Selector>
+          <Sequence>
+            <FloatComparison type="0" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="1" />
+            <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="floatarg" Shared_AnglemValue="0" MonsterId="43123" CopyMonsterId="0" MaxMonsterNum="10" LifeTime="12" DelayTime="0.1" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="66.2:16:75.53" Pos2="66.2:16:75.53" Pos3="66.2:16:75.53" Pos4="66.2:16:75.53" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+          </Sequence>
+          <Sequence>
+            <FloatComparison type="0" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="2" />
+            <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="floatarg" Shared_AnglemValue="0" MonsterId="43123" CopyMonsterId="0" MaxMonsterNum="10" LifeTime="12" DelayTime="0.1" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="77.29:16:77.28" Pos2="77.29:16:77.28" Pos3="77.29:16:77.28" Pos4="77.29:16:77.28" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+          </Sequence>
+          <Sequence>
+            <FloatComparison type="0" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="3" />
+            <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="floatarg" Shared_AnglemValue="0" MonsterId="43123" CopyMonsterId="0" MaxMonsterNum="10" LifeTime="12" DelayTime="0.1" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="83.42:16:87.99" Pos2="83.42:16:87.99" Pos3="83.42:16:87.99" Pos4="83.42:16:87.99" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+          </Sequence>
+          <Sequence>
+            <FloatComparison type="0" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="4" />
+            <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="floatarg" Shared_AnglemValue="0" MonsterId="43123" CopyMonsterId="0" MaxMonsterNum="10" LifeTime="12" DelayTime="0.1" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="72.75:16:93.2" Pos2="72.75:16:93.2" Pos3="72.75:16:93.2" Pos4="72.75:16:93.2" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+          </Sequence>
+          <Sequence>
+            <FloatComparison type="0" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="5" />
+            <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="floatarg" Shared_AnglemValue="0" MonsterId="43123" CopyMonsterId="0" MaxMonsterNum="10" LifeTime="12" DelayTime="0.1" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="64.95:16:84.78" Pos2="64.95:16:84.78" Pos3="64.95:16:84.78" Pos4="64.95:16:84.78" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+          </Sequence>
+        </Selector>
+        <CallScript FuncName="notice" DelayTime="0" />
+      </Sequence>
+    </Selector>
+  </EntryTask>
+</Scene_GreenDragon_Level2>

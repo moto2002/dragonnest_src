@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_cleric_attack_zhangwozhishou_ex_preview</Name>
+  <TypeToken>0</TypeToken>
+  <ClipName>Animation/Player_cleric/Player_cleric_RelicOfLightning</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.6</At>
+      <End>1.76666677</End>
+      <Fx>Effects/High_Resources/Prefabs/Cleric/Player_cleric_attack_zhangwuzhishou_ex_Clpi01</Fx>
+      <OffsetZ>3</OffsetZ>
+      <Follow>false</Follow>
+      <Destroy_Delay>5</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_cleric/Player_cleric_attack_zhangwozhishou_ex_preview</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>1.76666677</Time>
+</XSkillData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_desertdragon_downground_start</Name>
+  <ClipName>Animation/Monster_desertdragon/Monster_desertdragon_downground_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_desertdragon/Monster_desertdragon_downground_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_desertdragon/Monster_desertdragon_downground_start_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_desertdragon/Monster_desertdragon_downground_start_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>9.666667</Not_Move_End>
+    <CanCancelAt>9.666667</CanCancelAt>
+  </Logical>
+  <Time>9.666667</Time>
+</XSkillData>

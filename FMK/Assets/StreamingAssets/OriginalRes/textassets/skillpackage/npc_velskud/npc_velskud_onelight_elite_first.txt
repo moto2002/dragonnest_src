@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>NPC_Velskud_onelight_elite_first</Name>
+  <TypeToken>3</TypeToken>
+  <Combined>
+    <XCombinedData>
+      <Name>NPC_Velskud_onelight_elite_first_start</Name>
+      <End>2</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>NPC_Velskud_onelight_elite_first_end</Name>
+      <End>2.6</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>4.59999943</Not_Move_End>
+    <CanCancelAt>4.59999943</CanCancelAt>
+  </Logical>
+  <CoolDown>9.2</CoolDown>
+  <Time>4.6</Time>
+  <Cast_Range_Upper>14</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

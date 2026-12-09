@@ -1,0 +1,30 @@
+
+func:door
+opendoor TransferWall on
+
+func:door1
+opendoor TransferWall1 on
+
+func:showdirection
+showdirection direction1
+
+func:showdirection1
+showdirection direction2
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow 57411
+
+func:opendoor
+opendoor Blockwall
+
+func:opendoor1
+opendoor Blockwall1
+
+func:talk
+talkr 18 [ffebad]察提，你的手？是怎么回事？
+talkr 15 [ffebad]不用你管。哼，我终于救出我的族人了，爷爷，为什么爷爷不在这里？
+talkl [player] [ffebad]西戴尔怎么跑了？族长爷爷不在吗？我们先把大家转移到安全的地方吧。
+talkr 15 [ffebad]我来带大家离开吧，西戴尔，他……大概是被我的手吓坏了吧……你快去看看他吧。
+stoptalk
+
+

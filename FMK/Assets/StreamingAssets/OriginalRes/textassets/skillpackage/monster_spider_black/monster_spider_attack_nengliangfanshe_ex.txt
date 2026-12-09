@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spider_attack_nengliangfanshe_ex</Name>
+  <ClipName>Animation/Monster_spider/Monster_spider_attack</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Result>
+    <XResultData>
+      <At>0.06666667</At>
+      <Range>4.5</Range>
+      <Scope>360</Scope>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.1333</Time_Present_Straight>
+      <Time_Hard_Straight>0.5</Time_Hard_Straight>
+      <Offset>0.4</Offset>
+      <State>Hit_Back</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/NPC/xiaobing/Jz_putong</Fx>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>0.6333334</End>
+      <Fx>Effects/High_Resources/Prefabs/Soceress/Player_sorceress_attack_nengliangfanshe_ex_Clip01</Fx>
+      <OffsetY>-0.78</OffsetY>
+      <Follow>false</Follow>
+      <Destroy_Delay>2</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2</Not_Move_End>
+    <CanCancelAt>2</CanCancelAt>
+  </Logical>
+  <Time>2</Time>
+  <Cast_Range_Upper>50</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

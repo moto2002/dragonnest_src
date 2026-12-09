@@ -1,0 +1,33 @@
+start tutorial
+
+step 打开装备界面
+scond inlevel 1
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel1/SysGridH1/SysCItem 1
+internaldelay 0.3
+--text 打开装备界面 -200 0
+
+step 点击武器1
+scond inlevel 1
+forceclick ItemDlg Bg/ItemPanel/Panel/WrapContent/{1}/Icon 1
+internaldelay 0.3
+text 请选择一件装备 -200 0
+
+step 点击装备1
+scond inlevel 1
+forceclick EquipToolTipDlg Bg/Bg/main/FuncFrame/Button1 1
+text 装备上试试吧 200 0
+econd UseItem
+
+step 关闭装备界面
+scond inlevel 1
+forceclick ItemDlg Bg/Close
+internaldelay 0.2
+text 返回主城 210 0
+
+--step 点击绑定装备1
+--scond inlevel 1
+--forceclick GreyModalDlg Bg/OK 1
+--internaldelay 0.3
+--econd UseItem
+
+end tutorial

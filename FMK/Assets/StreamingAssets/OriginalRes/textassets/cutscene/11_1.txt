@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XCutSceneData>
+  <TotalFrame>125.000008</TotalFrame>
+  <CameraClip>Animation/Main_Camera/Cut_Scene/1-1</CameraClip>
+  <Name>11_1</Name>
+  <Script />
+  <Scene>Assets/XScene/Scenelib/DN_Lv_1/DN_Lv1_1_2/DN_Lv1_1_2</Scene>
+  <TypeMask>-1</TypeMask>
+  <OverrideBGM>true</OverrideBGM>
+  <Mourningborder>true</Mourningborder>
+  <AutoEnd>true</AutoEnd>
+  <Length>4.166667</Length>
+  <FieldOfView>45</FieldOfView>
+  <Trigger>ToEffect</Trigger>
+  <GeneralShow>false</GeneralShow>
+  <GeneralBigGuy>false</GeneralBigGuy>
+  <Actors>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/Monster_broo_black</Prefab>
+      <Clip>Animation/Monster_broo/Monster_broo_cutscene</Clip>
+      <AppearX>104.154663</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>138.836288</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/Monster_broo_white</Prefab>
+      <Clip>Animation/Monster_broo/Monster_broo_cutscene</Clip>
+      <AppearX>103.5005</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>137.8061</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+  </Actors>
+  <Player />
+  <Fxs>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>15</TimeLineAt>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/yjsf/yjsh_sd_qs_01</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>103.5</AppearX>
+      <AppearY>8.51</AppearY>
+      <AppearZ>137.81</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>30</TimeLineAt>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Gw/blackyj_rain_qs</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>104.193</AppearX>
+      <AppearY>9.565</AppearY>
+      <AppearZ>138.8</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>45</TimeLineAt>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/yjsf/yjsh_sd_qs_01</Fx>
+      <BindIdx>-1</BindIdx>
+      <Bone />
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>103.5</AppearX>
+      <AppearY>8.51</AppearY>
+      <AppearZ>137.81</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+  </Fxs>
+  <Audios>
+    <XAudioDataClip>
+      <Type>Audio</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Clip>Audio/cut_scene/11_1</Clip>
+      <BindIdx>0</BindIdx>
+      <Channel>Skill</Channel>
+    </XAudioDataClip>
+  </Audios>
+  <SubTitle>
+    <XSubTitleDataClip>
+      <Type>SubTitle</Type>
+      <TimeLineAt>11</TimeLineAt>
+      <Context>为了维护魔物的荣耀，出击！我们是！布！洛！怪！兄！弟！</Context>
+      <Duration>123</Duration>
+    </XSubTitleDataClip>
+  </SubTitle>
+  <Slash>
+    <XSlashDataClip>
+      <Type>Slash</Type>
+      <TimeLineAt>50</TimeLineAt>
+      <Duration>10</Duration>
+      <Name>黑白双煞布洛怪</Name>
+      <Discription />
+      <AnchorX>0</AnchorX>
+      <AnchorY>-200</AnchorY>
+    </XSlashDataClip>
+  </Slash>
+</XCutSceneData>

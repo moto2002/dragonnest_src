@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_warrior_attack_huikanzitai_ex_start</Name>
+  <ClipName>Animation/Player_warrior/Player_warrior_attack_hackingstance_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_warrior/Player_warrior_attack_hackingstance_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_warrior/Player_warrior_attack_hackingstance_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>0.400000036</Time>
+</XSkillData>

@@ -1,0 +1,32 @@
+start tutorial
+
+step 切换
+skip MenuBtnInState1
+scond inlevel 1
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/MenuSwitchBtn 1.4
+
+step 头衔
+scond nostackui
+scond inlevel 1
+directsys 94
+econd SysOpened
+
+step 点击切换
+scond inlevel 1
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/MenuSwitchBtn 1 1 0 0
+internaldelay 0.5
+
+step 打开头衔界面
+scond inlevel 1
+function refreshtitle
+skip PPTLess 0 1000
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel1/SysGridH0/SysE_Title 1 1 0 0
+internaldelay 0.5
+
+step 点击晋升
+scond inlevel 1
+skip PPTLess 0 1000
+forceclick TitleDlg Bg/Promote
+internaldelay 0.5
+
+end tutorial

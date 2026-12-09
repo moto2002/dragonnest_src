@@ -1,0 +1,263 @@
+--
+--  LuaFashionComposeListDlg.lua.lua
+--  Created by Administrator on 2016/12/26 05:11:44
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+require "LuaFashionComposeDlg.lua"
+require "LuaFashionComposeData.lua"
+require "LuaFashionComposeSetTable.lua"
+LuaFashionComposeListDlg={}
+local this = LuaFashionComposeListDlg
+
+-- ui
+local Go
+local m_go_close
+local m_scrollview
+local m_table
+
+local m_spritePool
+local m_uigrids = {}
+local m_titles = {}
+
+
+-- logical
+local quality_str = {'L', 'S', 'A'}
+local quality_enum = {5, 4, 3}
+local fashionL = {}
+local fashionS = {}
+local fashionA = {}
+
+local suitTable
+
+
+--called by MonoBehaviour.Awake
+function LuaFashionComposeListDlg.Awake(go)
+	Go = go
+
+	m_go_close = go.transform:Find("Bg/Close").gameObject
+
+	local t =  go.transform:Find("Bg/ScrollView/ItemTpl")
+	m_spritePool = Hotfix.SetupPool(t.parent.gameObject, t.gameObject, 10)
+
+	m_scrollview = go.transform:Find("Bg/ScrollView"):GetComponent("UIScrollView")
+	m_table = go.transform:Find("Bg/ScrollView/Table"):GetComponent("UITable")
+
+	for i = 1, #quality_str, 1 do
+		local s2 = "Bg/ScrollView/Table/"..quality_str[i].."/TypeL"
+		print("s2="..s2)
+		m_titles[i] = go.transform:Find(s2).gameObject
+
+		if(m_titles[i] == nil) then
+			print("why null??")
+		end
+
+		local s = "Bg/ScrollView/Table/"..quality_str[i].."/Grid"
+		m_uigrids[i] = go.transform:Find(s):GetComponent("UIGrid")
+		m_uigrids[i].onReposition = this.OnListRefreshFinished
+	end
+end
+
+function LuaFashionComposeListDlg.Start()
+	Hotfix.SetClickCallback(m_go_close, this.Close)
+end
+
+function LuaFashionComposeListDlg.Close( ... )
+	LuaUIManager.Instance:Destroy("UI/GameSystem/FashionComposeListDlg")
+end
+
+function LuaFashionComposeListDlg.OnEnable()
+end
+
+function LuaFashionComposeListDlg.OnDisable()
+end
+
+function LuaFashionComposeListDlg.OnDestroy()
+end
+
+function LuaFashionComposeListDlg.OnShow()
+	print("LuaFashionComposeListDlg.OnShow")
+	if(suitTable == nil) then
+		suitTable = ReadFashionComposeSetTable("Table/FashionComposeSet")
+	end
+
+	this.GetAllItem(suitTable)
+	m_scrollview:ResetPosition()
+
+	m_spritePool:FakeReturnAll()
+	this.CreateFashionIcon(1)
+	this.CreateFashionIcon(2)
+	this.CreateFashionIcon(3)
+	m_spritePool:ActualReturnAll()
+end
+
+function LuaFashionComposeListDlg.OnListRefreshFinished()
+	m_table:Reposition()
+	m_scrollview:ResetPosition()
+end
+
+function LuaFashionComposeListDlg.GetAllItem(table)
+	-- body
+	print("LuaFashionComposeListDlg.GetAllItem")
+
+	local showSuit = {}
+	local cnt = 1
+	for i = 1, #table, 1 do
+		-- 各种条件判断
+		local showed = false
+
+		print("type="..table[i].Type)
+		--print("time="..table[i].Time)
+		--print("set="..table[i].FashionSet)
+
+		if(tonumber(table[i].Type) == 1) then
+			showed = true
+		elseif(tonumber(table[i].Type) == 2) then
+			local sealtype = Hotfix.GetDocumentMember("LevelSealDocument", "SealType", true, false)
+			if(sealtype >= tonumber(table[i].LevelSeal)) then
+				showed = true
+			end
+		elseif(tonumber(table[i].Type) == 3) then
+			local dates = table[i].Time
+			print("d0:"..dates[1].."d1:"..dates[2].."d2:"..dates[3].."d3:"..dates[4])
+			showed = this.dateInRange(dates[1]..dates[2], dates[3]..dates[4])
+		end
+
+		if(showed == true) then
+			--print(tostring(table[i].Type))
+			showSuit[cnt] = table[i].FashionSet
+			cnt = cnt + 1
+		end
+	end
+
+	fashionA = {}
+	fashionS = {}
+	fashionL = {}
+	local cntA = 1
+	local cntS = 1
+	local cntL = 1
+
+	local compose1pos = LuaFashionComposeDlg.GetCompose1Pos()
+	print("LuaFashionComposeDlgm_compose1pos =".. tostring(LuaFashionComposeData.m_compose1pos))
+
+	for j = 1, #showSuit, 1 do
+		local suitlist = showSuit[j]
+		local suitID = suitlist[1]
+
+		print(tostring(suitID))
+
+		local partData = Hotfix.CallDocumentMethod("FashionDocument", true, "GetSuitData", suitID)
+		local parts = partData.FashionID
+
+		if(partData.SuitQuality >= 3 and parts ~= nil) then
+			for k = 0, parts.Length - 1, 1 do
+				--print(tostring(parts[k]))
+
+				while true do 
+					if(compose1pos ~= -1 ) then
+						local eData = Hotfix.CallDocumentStaticMethod("XBagDocument", true, "GetFashionConf", parts[k])
+						if(eData.EquipPos ~= compose1pos) then
+							break
+						end
+					end
+
+					if(partData.SuitQuality == 3) then
+						 fashionA[cntA] = parts[k]
+						 cntA = cntA + 1
+					end
+
+					if(partData.SuitQuality == 4) then
+						 fashionS[cntS] = parts[k]
+						 cntS = cntS + 1
+					end
+
+					if(partData.SuitQuality == 5) then
+						 fashionL[cntL] = parts[k]
+						 cntL = cntL + 1
+					end
+				break
+				end 
+			end
+		end
+	end
+end
+
+function LuaFashionComposeListDlg.CreateFashionIcon(index)
+	local quality = quality_enum[index]
+
+	local uigrid = m_uigrids[index]
+	local fashionList
+
+	if(index == 1) then
+		fashionList = fashionL
+	elseif (index == 2) then
+		fashionList = fashionS
+	else
+		fashionList = fashionA
+	end
+
+	--print("index = "..index)
+
+	if #fashionList == 0 then
+		m_titles[index]:SetActive(false)
+	else
+		m_titles[index]:SetActive(true)
+	end
+
+	for i = 1, #fashionList, 1
+	do
+		local sp = m_spritePool:FetchGameObject()
+		sp.transform.parent = uigrid.gameObject.transform
+
+		Hotfix.DrawItemView(sp, fashionList[i], 1, false)
+
+		local icon = sp.transform:FindChild("Icon").gameObject
+		local iconsprite = icon:GetComponent("UISprite")
+		iconsprite.uid = fashionList[i]
+
+		Hotfix.SetClickCallback(icon, this.OnItemClick)
+	end
+
+end
+
+function LuaFashionComposeListDlg.OnItemClick(sp)
+	local iconsprite = sp:GetComponent("UISprite")
+	local uid = iconsprite.uid
+
+	Hotfix.LuaShowItemTooltipDialog(uid, sp.gameObject)
+end
+
+
+function LuaFashionComposeListDlg.dateInRange(startDate, endDate)
+	local tab = os.date("*t")
+	
+	local strYear = tostring(tab.year)
+	local strMonth
+	local strDay
+
+	if(tab.month < 10) then
+		strMonth = "0"..tab.month
+	else
+		strMonth = tostring(tab.month)
+	end
+
+
+	if(tab.day < 10) then
+		strDay = "0"..tab.day
+	else
+		strDay = tostring(tab.day)
+	end
+
+	local currentDate = strYear..strMonth..strDay
+	print(currentDate)
+
+	if(currentDate >= startDate and currentDate <= endDate) then
+		return true
+	end
+
+	return
+
+	--print(startYear..startMonth..startDay..endYear..endMonth..endDay)
+
+
+
+end

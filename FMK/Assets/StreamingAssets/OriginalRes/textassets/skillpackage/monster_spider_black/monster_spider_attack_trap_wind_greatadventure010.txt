@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spider_attack_trap_wind_greatadventure010</Name>
+  <ClipName>Animation/Monster_spider/Monster_spider_attack</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Result>
+    <XResultData>
+      <LongAttackEffect>true</LongAttackEffect>
+      <Range>1.5</Range>
+      <Scope>360</Scope>
+      <LongAttackData>
+        <Type>Sphere</Type>
+        <Lifetime>10</Lifetime>
+        <Velocity>10</Velocity>
+        <Radius>1.5</Radius>
+        <Prefab>Prefabs/Bullets/niutou_run_effect_big</Prefab>
+        <TriggerOnce>false</TriggerOnce>
+        <Audio_Channel>Skill</Audio_Channel>
+        <End_Audio_Channel>Skill</End_Audio_Channel>
+        <AimTargetCenter>false</AimTargetCenter>
+      </LongAttackData>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.7</Time_Present_Straight>
+      <Time_Hard_Straight>1</Time_Hard_Straight>
+      <Offset>0.5</Offset>
+      <Height>2</Height>
+      <State>Hit_Freezed</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/Roles/Lzg_Ty/Ty_pbt_02</Fx>
+      <CurveUsing>true</CurveUsing>
+      <FreezeDuration>0.5</FreezeDuration>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>0.633</Not_Move_End>
+    <CanCancelAt>0.633</CanCancelAt>
+    <AttackOnHitDown>false</AttackOnHitDown>
+  </Logical>
+  <Time>0.633</Time>
+  <Cast_Range_Upper>200</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

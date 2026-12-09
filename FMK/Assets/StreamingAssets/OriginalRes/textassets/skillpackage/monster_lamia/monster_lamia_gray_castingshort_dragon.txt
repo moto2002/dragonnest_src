@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_lamia_gray_castingshort_dragon</Name>
+  <ClipName>Animation/Monster_lamia/Monster_lamia_gray_castingshort</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_lamia/Monster_lamia_gray_castingshort_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_lamia/Monster_lamia_gray_castingshort_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.33333349</Not_Move_End>
+    <CanCancelAt>2.33333349</CanCancelAt>
+  </Logical>
+  <Time>2.33333349</Time>
+</XSkillData>

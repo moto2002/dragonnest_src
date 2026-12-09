@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_golem_lotus_bashright</Name>
+  <ClipName>Animation/Monster_golem_lotus/Monster_golem_lotus_bashright</ClipName>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>1.30000007</At>
+      <End>-1</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/golem_lotus_bashright</Fx>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <At>1.06666768</At>
+      <End>-1</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/golem_lotus_bashright_01</Fx>
+      <Bone>Bip01_golem/Bip01 Pelvis_golem/Bip01 Spine_golem/Bip01 Spine1_golem/Bip01 Spine2_golem/Bip01 Spine3_golem/Bip01 Spine4_golem/Bip01 Spine5_golem/Bip01 Spine6_golem/Bip01 Neck/Bip01 R Clavicle_golem/Bip01 R UpperArm_golem/Bip01 R Forearm_golem/Bip01 R Hand_golem/Bip01 R Finger2_golem</Bone>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_golem_lotus/Monster_golem_lotus_bashright</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>4.20000029</Not_Move_End>
+    <CanCancelAt>4.20000029</CanCancelAt>
+  </Logical>
+  <CoolDown>4.2</CoolDown>
+  <Time>4.20000029</Time>
+  <Cast_Range_Upper>10</Cast_Range_Upper>
+  <Cast_Scope>120</Cast_Scope>
+  <Cast_Scope_Shift>60</Cast_Scope_Shift>
+</XSkillData>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_gigantesmaha_hammer</Name>
+  <ClipName>Animation/Monster_gigantesmaha/Monster_gigantesmaha_hammer</ClipName>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_gigantesmaha/Monster_gigantesmaha_hammer_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_gigantesmaha/Monster_gigantesmaha_hammer_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_gigantesmaha/Monster_gigantesmaha_hammer_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>2.66666675</At>
+      <End>5.83333349</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/gigantesmaha_hummer_01</Fx>
+      <ScaleX>1.3</ScaleX>
+      <ScaleZ>1.3</ScaleZ>
+      <Follow>false</Follow>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <At>2.66666675</At>
+      <End>5.83333349</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/gigantesmaha_hummer_02</Fx>
+      <ScaleX>1.3</ScaleX>
+      <ScaleZ>1.3</ScaleZ>
+      <Follow>false</Follow>
+    </XFxData>
+    <XFxData>
+      <Index>2</Index>
+      <Type>FirerBased</Type>
+      <At>1.6</At>
+      <End>2.30000019</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_gigantesmaha_hammer_01</Fx>
+      <Bone>Bip01 L Foot_gigantesmaha</Bone>
+    </XFxData>
+    <XFxData>
+      <Index>3</Index>
+      <Type>FirerBased</Type>
+      <At>1.6</At>
+      <End>2.30000019</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_gigantesmaha_hammer_02</Fx>
+      <Bone>Bip01 R Foot_gigantesmaha</Bone>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_gigantesmaha/Monster_gigantesmaha_hammer</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>5.83333349</Not_Move_End>
+    <CanCancelAt>5.83333349</CanCancelAt>
+  </Logical>
+  <CoolDown>5.833333</CoolDown>
+  <Time>5.83333349</Time>
+</XSkillData>

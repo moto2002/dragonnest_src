@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_dragonsycophant_puni_crazyattack_Start</Name>
+  <ClipName>Animation/Monster_dragonsycophant_puni/Monster_dragonsycophant_puni_crazyattack_Start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_dragonsycophant_puni/Monster_dragonsycophant_puni_crazyattack_Start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_dragonsycophant_puni/Monster_dragonsycophant_puni_crazyattack_Start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.08333373</Not_Move_End>
+    <CanCancelAt>1.08333373</CanCancelAt>
+  </Logical>
+  <CoolDown>1.083334</CoolDown>
+  <Time>1.08333373</Time>
+</XSkillData>

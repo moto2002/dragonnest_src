@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XCutSceneData>
+  <TotalFrame>122.000015</TotalFrame>
+  <CameraClip>Animation/Main_Camera/Cut_Scene/3-4_Start</CameraClip>
+  <Name>3_4_Start</Name>
+  <Script />
+  <Scene>Assets/XScene/Scenelib/DN_Lv_3/DN_Lv3_3_2/DN_Lv3_3_2</Scene>
+  <TypeMask>-1</TypeMask>
+  <OverrideBGM>true</OverrideBGM>
+  <Mourningborder>true</Mourningborder>
+  <AutoEnd>true</AutoEnd>
+  <Length>4.066667</Length>
+  <FieldOfView>45</FieldOfView>
+  <Trigger>ToEffect</Trigger>
+  <GeneralShow>false</GeneralShow>
+  <GeneralBigGuy>false</GeneralBigGuy>
+  <Actors>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/Monster_darkelf_blue</Prefab>
+      <Clip>Animation/Monster_darkelf/Monster_darkelf_blue_cutscene_3_4</Clip>
+      <AppearX>163.4819</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>109.743492</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+    <XActorDataClip>
+      <Type>Actor</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Prefab>Prefabs/Monster_darkelf_realred</Prefab>
+      <Clip>Animation/Monster_darkelf/Monster_darkelf_realred_cutscene_3_4</Clip>
+      <AppearX>164.388382</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>108.404137</AppearZ>
+      <StatisticsID>0</StatisticsID>
+      <bUsingID>false</bUsingID>
+      <bToCommonPool>false</bToCommonPool>
+      <Tag />
+    </XActorDataClip>
+  </Actors>
+  <Player />
+  <Fxs>
+    <XFxDataClip>
+      <Type>Fx</Type>
+      <TimeLineAt>97</TimeLineAt>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/darkelf_blue_Lightning</Fx>
+      <BindIdx>0</BindIdx>
+      <Bone>Bip001_darkelf/Bip001 Pelvis_darkelf/Bip001 Spine_darkelf/Bip001 Spine1_darkelf</Bone>
+      <Scale>1</Scale>
+      <Follow>true</Follow>
+      <Destroy_Delay>0</Destroy_Delay>
+      <AppearX>0</AppearX>
+      <AppearY>0</AppearY>
+      <AppearZ>0</AppearZ>
+      <Face>0</Face>
+    </XFxDataClip>
+  </Fxs>
+  <Audios>
+    <XAudioDataClip>
+      <Type>Audio</Type>
+      <TimeLineAt>0</TimeLineAt>
+      <Clip>Audio/cut_scene/3_4_start</Clip>
+      <BindIdx>0</BindIdx>
+      <Channel>Skill</Channel>
+    </XAudioDataClip>
+  </Audios>
+  <SubTitle />
+  <Slash>
+    <XSlashDataClip>
+      <Type>Slash</Type>
+      <TimeLineAt>40</TimeLineAt>
+      <Duration>5</Duration>
+      <Name>黑暗精灵姊妹</Name>
+      <Discription />
+      <AnchorX>0</AnchorX>
+      <AnchorY>-200</AnchorY>
+    </XSlashDataClip>
+  </Slash>
+</XCutSceneData>

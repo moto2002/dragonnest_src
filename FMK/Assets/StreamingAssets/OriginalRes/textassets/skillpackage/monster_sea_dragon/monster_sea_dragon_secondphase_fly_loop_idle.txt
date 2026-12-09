@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_sea_dragon_secondphase_fly_loop_idle</Name>
+  <ClipName>Animation/Monster_sea_dragon/Monster_sea_dragon_secondphase_fly_loop</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_sea_dragon/Monster_sea_dragon_secondphase_fly_loop_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_sea_dragon/Monster_sea_dragon_secondphase_fly_loop_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_sea_dragon/Monster_sea_dragon_secondphase_fly_loop_up</Curve_Up>
+      <StandOnAtEnd>false</StandOnAtEnd>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.99999952</Not_Move_End>
+    <CanCancelAt>2.99999952</CanCancelAt>
+  </Logical>
+  <CoolDown>1.5</CoolDown>
+  <Time>1.5</Time>
+</XSkillData>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_orc_green_summon</Name>
+  <ClipName>Animation/Monster_orc/Monster_orc_summon</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_orc/Monster_orc_summon_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_orc/Monster_orc_summon_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Full_Endure</StrickenMask>
+    <Not_Move_End>3.833</Not_Move_End>
+    <CanCancelAt>3.83333349</CanCancelAt>
+  </Logical>
+  <CoolDown>3600</CoolDown>
+  <Time>3.833</Time>
+</XSkillData>

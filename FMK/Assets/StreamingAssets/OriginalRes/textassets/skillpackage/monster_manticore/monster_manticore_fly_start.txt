@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_manticore_fly_start</Name>
+  <ClipName>Animation/Monster_manticore/Monster_manticore_fly_start</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_manticore/Monster_manticore_fly_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_manticore/Monster_manticore_fly_start_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_manticore/Monster_manticore_fly_start_up</Curve_Up>
+      <StandOnAtEnd>false</StandOnAtEnd>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.83333337</Not_Move_End>
+    <CanCancelAt>1.83333337</CanCancelAt>
+  </Logical>
+  <CoolDown>1.833333</CoolDown>
+  <Time>1.83333337</Time>
+</XSkillData>

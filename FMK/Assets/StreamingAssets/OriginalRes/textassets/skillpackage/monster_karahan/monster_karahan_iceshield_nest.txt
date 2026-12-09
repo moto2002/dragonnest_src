@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_karahan_iceshield_nest</Name>
+  <ClipName>Animation/Monster_karahan/Monster_karahan_iceshield</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.8333334</At>
+      <End>3.33333349</End>
+      <Fx>Effects/High_Resources/Prefabs/Soceress/Player_sorceress_bingdun_Clip02</Fx>
+      <OffsetZ>0.2</OffsetZ>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_karahan/Monster_karahan_darkshield_nest</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>3.33333349</Not_Move_End>
+    <CanCancelAt>3.33333349</CanCancelAt>
+    <Exstring>bingdun</Exstring>
+  </Logical>
+  <Time>3.33333349</Time>
+  <Cast_Range_Upper>30</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

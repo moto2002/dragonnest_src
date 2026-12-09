@@ -1,0 +1,74 @@
+# Lua 绑定清单（自动生成，勿手改）
+# 生成工具: Tools/Lua/导出绑定清单   选型: MoonSharp 反射自动导出 (docs/adr/lua-binding.md)
+# Lua 调用形态: 全局名.成员（方法用冒号或点均可，MoonSharp 静态 userdata）
+
+== UIMgr  →  NewFramework.UI.UIMgr ==
+  method  Initialize()
+  method  RegisterPrefab(String key, GameObject prefab)
+  method  RegisterWindow(String prefabKey, Func`1 factory)
+  method  Open(String prefabKey, UILayer layer = default)
+  method  Open(String prefabKey, UILayer layer = default)
+  method  Close(UIWindow window)
+  method  Close(String prefabKey)
+  method  Back()
+  method  CloseAll()
+  method  IsOpen(String prefabKey)
+  method  Get(String prefabKey)
+  method  GetInstance(String prefabKey)
+  method  Shutdown()
+  method  Uninit()
+  prop    IsInitialized : Boolean (get)
+  prop    StackDepth : Int32 (get)
+  prop    Stack : IReadOnlyList`1 (get)
+  field   ReferenceWidth : Int32
+  field   ReferenceHeight : Int32
+
+== XSceneMgr  →  NewFramework.Scene.XSceneMgr ==
+  method  LoadScene(String sceneName, String bundleName = default, LoadSceneMode mode = default, Action`2 onComplete = default)
+  method  AllowActivation()
+  method  UnloadScene(String sceneName, Action`2 onComplete = default)
+  method  Update(Single deltaTime)
+  method  Shutdown()
+  prop    SceneOpFactory : Func`3 (get/set)
+  prop    Progress : SceneLoadProgress (get)
+  prop    IsLoading : Boolean (get)
+  prop    IsUnloading : Boolean (get)
+  prop    CurrentScene : String (get/set)
+  prop    CurrentBundle : String (get/set)
+  field   BundleWeight : Single
+  field   SceneCeiling : Single
+  field   WaitForActivation : Boolean
+
+== TaskService  →  GameUI.TaskService ==
+  method  Reset()
+  method  Get(Int32 index)
+  method  ApplyClaimedRewards()
+  method  Claim(Int32 index)
+  prop    Tasks : IReadOnlyList`1 (get)
+
+== XDebug  →  NewFramework.Core.XDebug ==
+  method  AddLog(String[] messages)
+  method  AddLog(XDebugColor color, String[] messages)
+  method  AddLog(XDebugChannel channel, String[] messages)
+  method  AddLog(XDebugChannel channel, XDebugColor color, String[] messages)
+  method  AddLog(String log1, String log2 = default, String log3 = default, String log4 = default, String log5 = default, String log6 = default, XDebugColor color = default)
+  method  AddLog(XDebugChannel channel, String log1, String log2 = default, String log3 = default, String log4 = default, String log5 = default, String log6 = default, XDebugColor color = default)
+  method  AddGreenLog(String[] messages)
+  method  AddWarningLog(String[] messages)
+  method  AddWarningLog2(String format, Object[] args)
+  method  AddErrorLog(String[] messages)
+  method  AddErrorLog2(String format, Object[] args)
+  method  AddGreenLog(String log1, String log2 = default, String log3 = default, String log4 = default, String log5 = default, String log6 = default)
+  method  AddWarningLog(String log1, String log2 = default, String log3 = default, String log4 = default, String log5 = default, String log6 = default)
+  method  AddErrorLog(String log1, String log2 = default, String log3 = default, String log4 = default, String log5 = default, String log6 = default)
+  method  BeginProfile(String title)
+  method  RegisterGroupProfile(String title)
+  method  BeginGroupProfile(String title)
+  method  EndProfile()
+  method  EndGroupProfile(String title)
+  method  InitProfiler()
+  method  PrintProfiler()
+  prop    OutputChannels : Int32 (get/set)
+  prop    ShowLog : Boolean (get/set)
+  prop    ShowTimestamp : Boolean (get/set)
+

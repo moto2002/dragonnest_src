@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spittler_red_firehound</Name>
+  <ClipName>Animation/Monster_spittler/Monster_spittler_breath</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>1.61666679</At>
+      <End>5.166667</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_spittler_red_firehound_01</Fx>
+      <Bone>Bip01_spittler/Bip01 Pelvis_spittler/Bip01 Spine_spittler/Bip01 Spine1_spittler/Bip01 Spine2_spittler/Bip01 Neck_spittler/Bip01 Head_spittler/Bone_MouseUp_spittler</Bone>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>5.166667</Not_Move_End>
+    <CanCancelAt>5.166667</CanCancelAt>
+  </Logical>
+  <Time>5.166667</Time>
+</XSkillData>

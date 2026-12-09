@@ -1,0 +1,52 @@
+
+func:Door
+opendoor Door on
+
+func:TransferWall
+opendoor TransferWall on
+
+func:TransferWall_part2
+opendoor TransferWall_part2 on
+
+func:blockpart1
+opendoor blockpart1
+
+func:blockpart2
+opendoor blockpart2
+
+func:blockpart3
+opendoor blockpart3
+
+func:start
+notice 守护水晶不要被怪物打破！ 6
+
+func:part1
+notice 小心！第一波攻击怪物出现了！分三路进攻 6
+
+func:part2
+notice 小心！第二波攻击怪物出现了！左右两路进攻 6
+
+func:hammerspeak
+bubble 12009 吃我一锤，入侵者！ 6
+
+func:part3
+notice 小心！第三波攻击怪物出现了！分三路进攻 6
+
+func:part4
+notice 是时候来一波决战了！ 6
+
+func:direction1
+showdirection direction1
+
+func:direction2
+showdirection direction2
+
+func:direction3
+showdirection direction3
+
+
+
+
+
+
+

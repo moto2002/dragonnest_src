@@ -1,0 +1,32 @@
+start tutorial
+
+step 
+scond nostackui
+scond inlevel 1
+scond MainUI
+directsys 57
+econd SysOpened
+
+step 
+scond inlevel 1
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel2/SysGridV1/SysAActivity 1 1 0 25
+internaldelay 0.2
+text  -200 0
+
+end tutorial
+
+step 
+scond inlevel 1
+scond activityopen
+scroll Activity 0
+forceclick ActivityHandler Bg/ActivityPanel/Warp/Tpl/Icon 1
+internaldelay 0.2
+text  200 0 
+
+step 
+scond inlevel 1
+empty
+ailin [301b0a]20[-] -200
+internaldelay 0.3
+
+end tutorial

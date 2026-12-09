@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_lizardman_downground</Name>
+  <ClipName>Animation/Monster_lizardman/Monster_lizardman_downground</ClipName>
+  <IgnoreCollision>true</IgnoreCollision>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_lizardman/Mnoster_lizardman_downground_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_lizardman/Mnoster_lizardman_downground_side</Curve_Side>
+      <Curve_Up>Curve/Monster_lizardman/Mnoster_lizardman_downground_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+  </Logical>
+  <CoolDown>2.5</CoolDown>
+  <Time>2.50000024</Time>
+</XSkillData>

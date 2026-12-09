@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_darkelf_gray_roll</Name>
+  <ClipName>Animation/Monster_darkelf/Monster_darkelf_roll</ClipName>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_darkelf/Monster_darkelf_roll_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_darkelf/Monster_darkelf_roll_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_darkelf/Monster_darkelf_roll_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_darkelf/Monster_darkelf_gray_roll</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>2</CanReplacedby>
+    <Not_Move_End>1.4</Not_Move_End>
+    <CanCancelAt>1.24666679</CanCancelAt>
+  </Logical>
+  <CoolDown>3</CoolDown>
+  <Time>1.4</Time>
+  <Cast_Range_Upper>15</Cast_Range_Upper>
+  <Cast_Range_Lower>3</Cast_Range_Lower>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

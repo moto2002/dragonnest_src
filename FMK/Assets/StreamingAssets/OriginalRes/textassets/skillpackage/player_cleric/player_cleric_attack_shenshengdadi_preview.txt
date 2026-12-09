@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_cleric_attack_shenshengdadi_preview</Name>
+  <ClipName>Animation/Player_cleric/Player_cleric_attack_consecration</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.9333334</At>
+      <End>2.50000024</End>
+      <Fx>Effects/High_Resources/Prefabs/Cleric/Player_cleric_attack_shenshengdadi_Clip01</Fx>
+      <OffsetZ>4</OffsetZ>
+      <Destroy_Delay>10</Destroy_Delay>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <End>2.50000024</End>
+      <Fx>Effects/High_Resources/Prefabs/Cleric/Player_cleric_attack_shenshengdadi_Clip03</Fx>
+      <Bone>Bip01 R Hand_Cleric</Bone>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>10</Time>
+</XSkillData>

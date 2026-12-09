@@ -1,0 +1,203 @@
+--
+--  LuaActivityDlg.lua
+--  Created by alexpeng on 2016/06/01 08:47:32
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+require "LuaSystemActivity_redpoint.lua"
+require "LuaSystemActivity_xkcb.lua"
+require "LuaSystemActivity_jyjc.lua"
+require "LuaSystemActivity_hlyf.lua"
+require "LuaSystemActivity_cxtz.lua"
+require "LuaSystemActivity_mfsz.lua"
+
+LuaSystemActivityDlg={}
+local this = LuaSystemActivityDlg
+
+
+local m_tab_mwcx
+local m_tab_xkcb
+local m_tab_zjfl
+local m_tab_mfsz
+local m_tab_cxtz
+local m_tab_jyjc
+local m_tab_zsbl
+local m_tab_hlfy
+local m_tab_shzf
+local m_tab_yzxz
+
+local m_go_1
+local m_go_2
+local m_go_3
+local m_go_4
+local m_go_5
+local m_go_6
+local m_go_close
+local Go
+
+--called by MonoBehaviour.Awake
+function LuaSystemActivityDlg.Awake(go)
+	Go = go
+	m_tab_mwcx=go.transform:Find("padTabs/Grid/TabTpl0/Bg").gameObject
+	m_tab_xkcb=go.transform:Find("padTabs/Grid/TabTpl1/Bg").gameObject
+	m_tab_zjfl=go.transform:Find("padTabs/Grid/TabTpl2/Bg").gameObject
+	m_tab_mfsz=go.transform:Find("padTabs/Grid/TabTpl3/Bg").gameObject
+	m_tab_cxtz=go.transform:Find("padTabs/Grid/TabTpl4/Bg").gameObject
+	m_tab_jyjc=go.transform:Find("padTabs/Grid/TabTpl5/Bg").gameObject
+	m_tab_zsbl=go.transform:Find("padTabs/Grid/TabTpl6/Bg").gameObject
+	m_tab_hlfy=go.transform:Find("padTabs/Grid/TabTpl7/Bg").gameObject
+	m_tab_shzf=go.transform:Find("padTabs/Grid/TabTpl8/Bg").gameObject
+	m_tab_yzxz=go.transform:Find("padTabs/Grid/TabTpl9/Bg").gameObject
+
+	local toggle = m_tab_mwcx:GetComponent("UIToggle")
+	toggle.value = true
+	m_tab_mfsz:SetActive(false)
+	m_tab_hlfy:SetActive(false)
+	m_tab_zsbl:SetActive(false)
+	m_tab_cxtz.transform.parent.transform.localPosition = Vector3(11,-237,0)
+	m_tab_jyjc.transform.parent.transform.localPosition = Vector3(11,-317,0)
+	m_tab_shzf.transform.parent.transform.localPosition = Vector3(11,-397,0)
+	m_tab_yzxz.transform.parent.transform.localPosition = Vector3(11,-477,0)
+
+	m_go_1=go.transform:Find("Bg/1").gameObject
+	m_go_2=go.transform:Find("Bg/2").gameObject
+	m_go_3=go.transform:Find("Bg/3").gameObject
+	m_go_4=go.transform:Find("Bg/4").gameObject
+	m_go_5=go.transform:Find("Bg/5").gameObject
+	m_go_6=go.transform:Find("Bg/6").gameObject
+	m_go_close=go.transform:Find("Bg/Close").gameObject
+
+	
+	LuaSystemActivity_redpoint.OnAwake(go)
+	LuaSystemActivity_xkcb.OnAwake(m_go_2)
+	--LuaSystemActivity_mfsz.OnAwake(m_go_3)
+	LuaSystemActivity_cxtz.OnAwake(m_go_4)
+	LuaSystemActivity_hlyf.OnAwake(m_go_6)
+end
+
+function LuaSystemActivityDlg.Start()
+	Hotfix.SetClickCallback(m_tab_mwcx,this.OnMwcxClick)
+	Hotfix.SetClickCallback(m_tab_xkcb,this.OnXKcbClick)
+	Hotfix.SetClickCallback(m_tab_zjfl,this.OnZjflClick)
+	--Hotfix.SetClickCallback(m_tab_mfsz,this.OnMfszClick)
+	Hotfix.SetClickCallback(m_tab_cxtz,this.OnCxtzClick)
+	Hotfix.SetClickCallback(m_tab_jyjc,this.OnJyjcClick)
+	Hotfix.SetClickCallback(m_tab_zsbl,this.OnZsblClick)
+	Hotfix.SetClickCallback(m_tab_hlfy,this.OnHlfyClick)
+	Hotfix.SetClickCallback(m_tab_shzf,this.OnShzfClick)
+	Hotfix.SetClickCallback(m_tab_yzxz,this.OnYzxzClick)
+	Hotfix.SetClickCallback(m_go_close,this.Close)
+	this.OnMwcxClick()
+end
+
+function LuaSystemActivityDlg.OnEnable()
+	print(" LuaSystemActivityDlg.OnEnable")
+end
+
+function LuaSystemActivityDlg.OnDisable()
+	print(" LuaSystemActivityDlg.OnDisable")
+end
+
+function LuaSystemActivityDlg.OnDestroy()
+	--LuaSystemActivity_mfsz.OnDestroy(m_go_3)
+	LuaSystemActivity_redpoint.OnDestroy(Go)
+	LuaSystemActivity_xkcb.OnDestroy()
+	LuaSystemActivity_cxtz.OnDestroy()
+end
+
+function LuaSystemActivityDlg.OnShow()
+	print(" LuaSystemActivityDlg.OnShow")
+end
+
+function  LuaSystemActivityDlg.OnXkcbStatus(status,left)
+	LuaSystemActivity_xkcb.GetTime(status,left)
+end
+
+function  LuaSystemActivityDlg.OnXkcbOnline(index,canclaim)
+	LuaSystemActivity_xkcb.GetTOnlineTime(index,canclaim)
+end
+
+
+function LuaSystemActivityDlg.OnMwcxClick(go)
+	print("LuaSystemActivityDlg.OnMwcxClick")
+	this.CloseAll()
+	m_go_1:SetActive(true)
+	print("OnMwcxClick")
+end
+
+function LuaSystemActivityDlg.OnXKcbClick(go)
+	print("OnXKcbClick "..m_go_2.name)
+	this.CloseAll()
+	m_go_2:SetActive(true)
+	LuaSystemActivity_xkcb.OnTabXkcbClick(2,m_go_2)
+end
+
+function LuaSystemActivityDlg.OnZjflClick(go)
+	print("OnZjflClick")
+	this.CloseAll()
+	m_go_2:SetActive(true)
+	LuaSystemActivity_xkcb.OnTabXkcbClick(3,m_go_2)
+end
+
+function LuaSystemActivityDlg.OnMfszClick(go)
+	print("OnMfszClick")
+	this.CloseAll()
+	m_go_3:SetActive(true)
+	LuaSystemActivity_mfsz.OnTabClick(go)
+end
+
+function LuaSystemActivityDlg.OnCxtzClick(go)
+	print("OnCxtzClick")
+	this.CloseAll()
+	m_go_4:SetActive(true)
+	LuaSystemActivity_cxtz.OnTabXkcbClick(5,m_go_4)
+end
+
+function LuaSystemActivityDlg.OnJyjcClick(go)
+	print("OnJyjcClick")
+	this.CloseAll()
+	m_go_5:SetActive(true)
+	LuaSystemActivity_jyjc.OnTabXkcbClick(6,m_go_5)
+end
+
+function LuaSystemActivityDlg.OnZsblClick(go)
+	print("OnZsblClick")
+	this.CloseAll()
+	m_go_5:SetActive(true)
+	LuaSystemActivity_jyjc.OnTabXkcbClick(7,m_go_5)
+end
+
+function LuaSystemActivityDlg.OnHlfyClick(go)
+	print("OnHlfyClick")
+	this.CloseAll()
+	m_go_6:SetActive(true)
+end
+
+function LuaSystemActivityDlg.OnShzfClick(go)
+	print("OnShzfClick")
+	this.CloseAll()
+	m_go_4:SetActive(true)
+	LuaSystemActivity_cxtz.OnTabXkcbClick(8,m_go_4)
+end
+
+function LuaSystemActivityDlg.OnYzxzClick(go)
+	print("OnYzxzClick")
+	this.CloseAll()
+	m_go_4:SetActive(true)
+	LuaSystemActivity_cxtz.OnTabXkcbClick(9,m_go_4)
+end
+
+function LuaSystemActivityDlg.Close(go)
+	print("Close activity")
+	LuaUIManager.Instance:Destroy("UI/GameSystem/SystemActivityDlg")
+end
+
+function LuaSystemActivityDlg.CloseAll( ... )
+	-- body
+	m_go_1:SetActive(false)
+	m_go_2:SetActive(false)
+	m_go_3:SetActive(false)
+	m_go_4:SetActive(false)
+	m_go_5:SetActive(false)
+	m_go_6:SetActive(false)
+end

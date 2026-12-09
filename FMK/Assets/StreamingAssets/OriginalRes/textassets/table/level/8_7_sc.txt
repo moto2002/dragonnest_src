@@ -1,0 +1,19 @@
+
+func:opendoor
+opendoor Blockwall
+
+func:door
+opendoor TransferWall on
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow 108.0172 7.996138 82.68163 9 57707
+
+
+info:Blockwall 142.656|16.906|47.182|259.5116 on 50 41.906 0.1
+
+func:talk
+talkr 36 [ffebad]你最擅长的，看来就是不厌其烦的纠缠了，你又想问什么？
+talkl [player] [ffebad]你也在觊觎绿龙的宝玉吗？
+talkr 36 [ffebad]哼，我已经有了黑龙的力量。我找卡拉翰，只是我们之间的私人恩怨罢了。这不是你该关心的事……
+talkl [player] [ffebad]又突然跑了，他好像发现了什么？
+stoptalk

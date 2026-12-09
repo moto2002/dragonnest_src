@@ -1,0 +1,320 @@
+--
+--  LuaFpLevelUpDlg.lua
+--  Created by alexpeng on 2016/06/11 09:40:32
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+--UI相关
+require "LuaBackflowDocument.lua"
+
+--回流系统管理界面
+LuaBackflowDlg={}
+local this = LuaBackflowDlg
+
+local Xsys_Backflow = 580 --回流系统总id
+local Xsys_Backflow_LavishGift = 581 --重礼
+local Xsys_Backflow_Dailylogin = 582 --每日登陆
+local Xsys_Backflow_GiftBag = 583 --回归礼包,等级
+
+local m_ParentGo
+local m_timeLab
+local m_closeGo
+local m_tabTra
+local m_tabsPool
+
+local m_lavishGiftGo
+local m_dailyLoginGo
+local m_giftBagGo
+
+local m_bannerRedDot = nil
+local m_dailyLoginRedDot = nil
+local m_levelRedDot = nil
+
+local m_tempGo
+
+local m_bIsVisible = false
+local m_bIsLoad = false
+
+--called by MonoBehaviour.Awake
+function LuaBackflowDlg.Awake(go)
+	--print("Awake")
+	m_ParentGo = go
+	m_closeGo = go.transform:Find("Bg/Close").gameObject
+	m_timeLab = go.transform:Find("Bg/Time"):GetComponent("UILabel")
+	m_tabTra = go.transform:Find("Bg/Tabs/TabTpl")
+	m_tabsPool = Hotfix.SetupPool(m_tabTra.parent.gameObject, m_tabTra.gameObject, 3)
+	LuaBackflowDocument.SetBackflowDlg(this)
+	m_bIsLoad = true
+end
+
+function LuaBackflowDlg.Start()
+	--print("Start")
+end
+
+
+function LuaBackflowDlg.OnEnable()
+	--print("LuaBackflowDlg.OnEnable  m_bIsVisible = "..tostring(m_bIsVisible))
+	m_bIsVisible = true
+	Hotfix.SetClickCallback(m_closeGo,this.Close)
+end
+
+
+function LuaBackflowDlg.OnDisable()
+	--print("LuaBackflowDlg.OnDisable  m_bIsVisible =" ..tostring(m_bIsVisible))
+
+	m_bIsVisible = false
+	if not IsNil(m_tabsPool) then
+		m_tabsPool:FakeReturnAll()
+	end
+
+	if m_token ~= nil then
+		Hotfix.RemoveTimer(m_token)
+	end
+end
+
+
+function LuaBackflowDlg.OnDestroy()
+	--print("LuaBackflowDlg.OnDestroy m_bIsVisible = "..tostring(m_bIsVisible))
+	m_bIsLoad = false
+	m_bIsVisible = false
+	if m_token ~= nil then
+		Hotfix.RemoveTimer(m_token)
+	end
+
+	if not IsNil(m_tabsPool) then
+		m_tabsPool:FakeReturnAll()
+	end
+
+	m_lavishGiftGo = nil
+	m_dailyLoginGo = nil
+	m_giftBagGo = nil
+	m_tempGo = nil
+	--print("LuaBackflowDlg.OnDestroy  m_tempGo = "..tostring(m_tempGo))
+end
+
+function LuaBackflowDlg.OnShow()
+	--print("LuaBackflowDlg.OnShow")
+	LuaBackflowDocument:InitData()
+	LuaBackflowDocument:ReqBackflowTime()
+	this.FillContent()
+end
+
+function LuaBackflowDlg.OnHide()
+	--print("LuaBackflowDlg.OnHide")
+end
+
+function LuaBackflowDlg.IsVisible( ... )
+	return m_bIsVisible
+end
+
+function LuaBackflowDlg.IsLoad( ... )
+	return m_bIsLoad
+end
+
+function LuaBackflowDlg.PerfabGo( ... )
+	return m_ParentGo
+end
+
+function LuaBackflowDlg.ShowTime( ... )
+	if m_token ~= nil then
+		Hotfix.RemoveTimer(m_token)
+	end
+
+	if IsNil(m_timeLab)  then return end
+
+	m_timeLab.text = LuaBackflowDocument:GetShowTime()
+	m_token = Hotfix.LuaLoop(1000,0,this.LoopShowTime)	
+end
+
+function LuaBackflowDlg.LoopShowTime( ... )
+	--print("LoopShowTime")
+	if not IsNil(m_timeLab) then
+		m_timeLab.text = LuaBackflowDocument:GetShowTime()
+	end
+end
+
+function LuaBackflowDlg.FillContent( ... )
+	this.SetTabs()
+	m_timeLab.text = ""	
+end
+
+function LuaBackflowDlg.SetTabs( ... )
+	--print("LuaBackflowDlg.SetTabs")
+
+	m_tabsPool:FakeReturnAll()
+
+	local selectTra
+	local go
+	local lab1
+	local lab2
+	local redDot
+
+	m_bannerRedDot = nil
+	m_dailyLoginRedDot = nil
+	m_levelRedDot = nil
+	for i=1,3 do
+		go = m_tabsPool:FetchGameObject()
+		go.name = tostring(i)
+
+		go.transform.localScale = Vector3.one
+		go.transform.localPosition = Vector3(0,-m_tabsPool.TplHeight * (i-1),0)
+
+		go = go.transform:Find("Bg")
+		lab1 = go:Find("SelectedTextLabel"):GetComponent("UILabel")
+		lab2 = go:Find("TextLabel"):GetComponent("UILabel")
+		redDot = go:Find("RedPoint").gameObject
+
+		if i== 1 then
+			selectTra = go
+			m_bannerRedDot = redDot
+			lab1.text = "回归重礼"
+			lab2.text = "回归重礼"
+			redDot:SetActive(LuaBackflowDocument:GetRedDotBySysId(Xsys_Backflow_LavishGift))
+			Hotfix.SetClickCallback(go.gameObject,this.OnClickLavishGiftTab)
+		elseif i==2 then
+			m_dailyLoginRedDot = redDot
+			lab1.text = "每日登陆"
+			lab2.text = "每日登陆"
+			redDot:SetActive(LuaBackflowDocument:GetRedDotBySysId(Xsys_Backflow_Dailylogin))
+			Hotfix.SetClickCallback(go.gameObject,this.OnClickDailyLoginTab)
+		elseif i== 3 then
+			m_levelRedDot = redDot
+			lab1.text = "回归礼包"
+			lab2.text = "回归礼包"
+			redDot:SetActive(LuaBackflowDocument:GetRedDotBySysId(Xsys_Backflow_GiftBag))
+			Hotfix.SetClickCallback(go.gameObject,this.OnClickGiftbagTab)
+		else
+			lab1.text = ""
+			lab2.text = ""
+			redDot:SetActive(false)
+			Hotfix.SetClickCallback(go.gameObject,this.OnClickNil)
+		end
+	end
+
+	if not IsNil(m_lavishGiftGo) then
+		m_lavishGiftGo:SetActive(false)
+	end
+
+	if not IsNil(m_dailyLoginGo) then
+		m_dailyLoginGo:SetActive(false)
+	end
+
+	if not IsNil(m_giftBagGo) then
+		m_giftBagGo:SetActive(false)
+	end
+
+	--设置默认显示的页签，目前默认第一个
+	if not IsNil(selectTra) then
+		local toggle = selectTra:GetComponent("UIToggle")
+		toggle.value = true
+		if selectTra.parent.gameObject.name == "1" then
+			this.OnClickLavishGiftTab(selectTra.gameObject)
+		elseif selectTra.parent.gameObject.name == "2" then
+			this.OnClickDailyLoginTab(selectTra.gameObject)
+		elseif selectTra.parent.gameObject.name == "3" then
+			this.OnClickGiftbagTab(selectTra.gameObject)
+		end
+	end
+end
+
+--刷新tab红点状态
+function LuaBackflowDlg.RefreshRedDot()
+	if not IsNil(m_bannerRedDot) then
+		m_bannerRedDot:SetActive(LuaBackflowDocument:GetRedDotBySysId(Xsys_Backflow_LavishGift))
+	end
+
+	if not IsNil(m_dailyLoginRedDot) then
+		m_dailyLoginRedDot:SetActive(LuaBackflowDocument:GetRedDotBySysId(Xsys_Backflow_Dailylogin))
+	end
+
+	if not IsNil(m_levelRedDot) then
+		m_levelRedDot:SetActive(LuaBackflowDocument:GetRedDotBySysId(Xsys_Backflow_GiftBag))
+	end
+end
+
+--回归重礼
+function LuaBackflowDlg.OnClickLavishGiftTab(go)
+	--print("LuaBackflowDlg.OnClickLavishGiftTab")
+
+	--print("m_tempGo = "..tostring(m_tempGo))
+
+	if not IsNil(m_tempGo) then 	--关掉前一个界面
+		m_tempGo:SetActive(false)
+	end
+
+	LuaBackflowDocument:SetSelectTab(Xsys_Backflow_LavishGift)
+
+	if IsNil(m_lavishGiftGo) then
+		LuaUIManager.Instance:Load("UI/Hall/BfBannerHandler")
+		m_lavishGiftGo = GameObject.Find("BfBannerHandler")
+		m_lavishGiftGo.transform.parent = m_ParentGo.transform:Find("Bg/Handler")
+		m_lavishGiftGo.transform.localPosition = Vector3.zero
+		m_lavishGiftGo.transform.localScale = Vector3.one
+		m_lavishGiftGo:SetActive(true)
+	else
+		m_lavishGiftGo:SetActive(true)
+	end
+
+	m_tempGo = m_lavishGiftGo
+end
+
+--每日登陆
+function LuaBackflowDlg.OnClickDailyLoginTab(go)
+	--print("LuaBackflowDlg.OnClickDailyLoginTab")
+
+	if not IsNil(m_tempGo) then		--关掉前一个界面
+		m_tempGo:SetActive(false)
+	end
+
+	LuaBackflowDocument:SetSelectTab(Xsys_Backflow_Dailylogin)
+
+	if IsNil(m_dailyLoginGo) then
+		LuaUIManager.Instance:Load("UI/Hall/BfDailyRewardHandler")
+		m_dailyLoginGo = GameObject.Find("BfDailyRewardHandler")
+		m_dailyLoginGo.transform.parent = m_ParentGo.transform:Find("Bg/Handler")
+		m_dailyLoginGo.transform.localPosition = Vector3.zero
+		m_dailyLoginGo.transform.localScale = Vector3.one
+		m_dailyLoginGo:SetActive(true)
+	else
+		m_dailyLoginGo:SetActive(true)
+	end
+
+	m_tempGo = m_dailyLoginGo
+end
+
+--回归礼包
+function LuaBackflowDlg.OnClickGiftbagTab(go)
+	--print("LuaBackflowDlg.OnClickGiftbagTab")
+
+	if not IsNil(m_tempGo) then		--关掉前一个界面
+		m_tempGo:SetActive(false)
+	end
+
+	LuaBackflowDocument:SetSelectTab(Xsys_Backflow_GiftBag)
+
+	if IsNil(m_giftBagGo) then
+		LuaUIManager.Instance:Load("UI/Hall/BfLevelRewardHandler")
+		m_giftBagGo = GameObject.Find("BfLevelRewardHandler")
+		m_giftBagGo.transform.parent = m_ParentGo.transform:Find("Bg/Handler")
+		m_giftBagGo.transform.localPosition = Vector3.zero
+		m_giftBagGo.transform.localScale = Vector3.one
+		m_giftBagGo:SetActive(true)
+	else
+		m_giftBagGo:SetActive(true)
+	end
+
+	m_tempGo = m_giftBagGo
+end
+
+--空事件
+function LuaBackflowDlg.OnClickNil(go)
+	print("LuaBackflowDlg.OnClickGiftbagTab")
+end
+
+function LuaBackflowDlg.Close(go)
+	LuaUIManager.Instance:Destroy("UI/Hall/BfBannerHandler")
+	LuaUIManager.Instance:Destroy("UI/Hall/BfLevelRewardHandler")
+	LuaUIManager.Instance:Destroy("UI/Hall/BfDailyRewardHandler")
+	LuaUIManager.Instance:Destroy("UI/Hall/BackflowDlg")
+	print("Close LuaBackflowDlg")
+end

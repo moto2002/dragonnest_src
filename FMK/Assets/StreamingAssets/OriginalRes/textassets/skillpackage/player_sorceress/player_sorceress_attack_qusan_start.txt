@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_sorceress_attack_qusan_start</Name>
+  <ClipName>Animation/Player_sorceress/Player_sorceress_attack_disperse_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_sorceress/Player_sorceress_attack_disperse_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_sorceress/Player_sorceress_attack_disperse_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.33333337</Not_Move_End>
+    <CanCancelAt>1.33333337</CanCancelAt>
+  </Logical>
+  <CoolDown>1.333333</CoolDown>
+  <Time>1.33333337</Time>
+</XSkillData>

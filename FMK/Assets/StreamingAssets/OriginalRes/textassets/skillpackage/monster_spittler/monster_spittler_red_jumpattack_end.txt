@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spittler_red_jumpattack_end</Name>
+  <ClipName>Animation/Monster_spittler/Monster_spittler_red_jumpattack_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_spittler/Monster_spittler_red_jumpattack_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_spittler/Monster_spittler_red_jumpattack_end_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_spittler/Monster_spittler_red_jumpattack_end_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>3.50000024</Not_Move_End>
+    <CanCancelAt>3.50000024</CanCancelAt>
+  </Logical>
+  <Time>3.50000024</Time>
+</XSkillData>

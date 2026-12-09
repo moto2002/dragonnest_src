@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>NPC_germain_addholyaura</Name>
+  <ClipName>Animation/NPC_germain/NPC_germain_skill</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Mob>
+    <XMobUnitData>
+      <At>1.03333342</At>
+      <TemplateID>51710</TemplateID>
+      <Offset_At_Z>2</Offset_At_Z>
+    </XMobUnitData>
+  </Mob>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.49999976</Not_Move_End>
+    <CanCancelAt>2.49999976</CanCancelAt>
+    <Exstring>call</Exstring>
+    <Exstring_At>1.03333342</Exstring_At>
+  </Logical>
+  <Time>2.5</Time>
+  <Cast_Range_Upper>50</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

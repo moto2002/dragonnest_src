@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    测试入口程序集：模拟原版 XMainClient.dll。
+    用法（仓库根目录）：
+      dotnet build tools/TestEntrance/TestEntrance.csproj -c Release
+    然后把 bin/Release/netstandard2.1/TestEntrance.dll 复制到
+      FMK/Assets/StreamingAssets/TestScripts/TestEntrance.dll
+    并生成同名 .md5 边车文件（见 README / docs/p9-tasks.md）。
+  -->
+
+  <PropertyGroup>
+    <!-- 重要：热更 dll 使用 .NET Framework 4.7.2 profile（引用 mscorlib），
+         与 Unity IL2CPP 运行时一致，避免 netstandard 门面在裁剪后不可解析。 -->
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>TestEntrance</AssemblyName>
+    <RootNamespace>XMainClient</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Nullable>disable</Nullable>
+    <LangVersion>9.0</LangVersion>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="TestEntrance.cs" />
+
+    <!-- Unity 编译产物：提供 NewFramework.Update.IEntrance / NewFramework.Core.IXInterface。
+         注意：框架已拆分为独立程序集 NewFramework.Runtime（Framework/ 下的 asmdef），
+         IEntrance 不再位于 Assembly-CSharp；热更测试 DLL 必须引用 NewFramework.Runtime，
+         否则 typeref 会指向不存在的 [Assembly-CSharp]NewFramework.Update.IEntrance，
+         运行时 Assembly.GetTypes() 抛 ReflectionTypeLoadException。 -->
+    <Reference Include="NewFramework.Runtime">
+      <HintPath>..\..\FMK\Library\ScriptAssemblies\NewFramework.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <!-- UnityEngine.CoreModule：提供 Debug.Log -->
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2022.3.62f3c1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

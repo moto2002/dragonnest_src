@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_manticore_fly_heavyattack</Name>
+  <ClipName>Animation/Monster_manticore/Monster_manticore_fly_heavyattack</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Result>
+    <XResultData>
+      <At>2.53333259</At>
+      <Range>15</Range>
+      <Scope>360</Scope>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_manticore/Monster_manticore_fly_heavyattack_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_manticore/Monster_manticore_fly_heavyattack_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_manticore/Monster_manticore_fly_heavyattack_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.7332</Time_Present_Straight>
+      <Time_Hard_Straight>1.5</Time_Hard_Straight>
+      <Offset>0.5</Offset>
+      <Height>1.5</Height>
+      <State>Hit_Fly</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Gw/Jz_play_red_U</Fx>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>7.70000029</Not_Move_End>
+    <CanCancelAt>7.70000029</CanCancelAt>
+  </Logical>
+  <CoolDown>7.7</CoolDown>
+  <Time>7.70000029</Time>
+</XSkillData>

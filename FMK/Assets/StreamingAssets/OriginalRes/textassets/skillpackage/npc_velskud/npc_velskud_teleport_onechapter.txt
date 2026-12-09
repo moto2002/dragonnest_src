@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>NPC_Velskud_teleport_onechapter</Name>
+  <TypeToken>3</TypeToken>
+  <Combined>
+    <XCombinedData>
+      <Name>NPC_Velskud_teleport_onechapter_start</Name>
+      <End>1.367</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>NPC_Velskud_attack_onechapter</Name>
+      <End>1.76666677</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>3.134</Not_Move_End>
+    <CanCancelAt>3.134</CanCancelAt>
+  </Logical>
+  <CoolDown>5</CoolDown>
+  <Time>3.134</Time>
+  <Cast_Range_Upper>15</Cast_Range_Upper>
+  <Cast_Range_Lower>4</Cast_Range_Lower>
+  <Cast_Scope>150</Cast_Scope>
+</XSkillData>

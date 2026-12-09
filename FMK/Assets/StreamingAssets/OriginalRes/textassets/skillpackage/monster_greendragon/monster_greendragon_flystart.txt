@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_greendragon_flystart</Name>
+  <ClipName>Animation/Monster_greendragon/Monster_greendragon_flystart</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_greendragon/Monster_greendragon_flystart_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_greendragon/Monster_greendragon_flystart_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_greendragon/Monster_greendragon_flystart_up</Curve_Up>
+      <StandOnAtEnd>false</StandOnAtEnd>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>7.833</Not_Move_End>
+    <CanCancelAt>7.833334</CanCancelAt>
+  </Logical>
+  <CoolDown>7.833</CoolDown>
+  <Time>7.833</Time>
+</XSkillData>

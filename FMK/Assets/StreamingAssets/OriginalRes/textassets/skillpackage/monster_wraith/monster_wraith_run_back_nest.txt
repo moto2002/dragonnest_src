@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_wraith_run_back_nest</Name>
+  <ClipName>Animation/Monster_wraith/Monster_wraith_run_back</ClipName>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_wraith/Monster_wraith_run_back_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_wraith/Monster_wraith_run_back_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_wraith/Monster_wraith_run_back_nest</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Half_Endure</StrickenMask>
+    <Not_Move_End>1.33333337</Not_Move_End>
+    <CanCancelAt>1.33333337</CanCancelAt>
+  </Logical>
+  <CoolDown>50</CoolDown>
+  <Time>1.33333337</Time>
+  <Cast_Range_Upper>4</Cast_Range_Upper>
+  <Cast_Scope>180</Cast_Scope>
+</XSkillData>

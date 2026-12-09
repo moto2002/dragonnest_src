@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_archer_attack_baowei_ex_end</Name>
+  <ClipName>Animation/Player_archer/Player_archer_attack_siegestance_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_archer/Player_archer_attack_siegestance_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_archer/Player_archer_attack_siegestance_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>0.8333334</Time>
+</XSkillData>

@@ -1,0 +1,15 @@
+start tutorial
+
+step 开放回收系统
+--scond inlevel 1
+directsys 18
+--newsys 18
+--econd SysOpened
+
+--step 打开回收界面
+--scond inlevel 1
+--forceclick HallDlg _canvas/MainMenu/Panel1/SysGridH1/SysERecycle 1
+--internaldelay 0.1
+--text 打开回收界面 -200 0
+
+end tutorial

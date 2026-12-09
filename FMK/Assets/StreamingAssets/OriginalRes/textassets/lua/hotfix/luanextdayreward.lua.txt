@@ -1,0 +1,137 @@
+--
+--  LuaNextDayReward.lua
+--  Created by alexpeng on 2016/06/11 09:40:32
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+--UI相关
+
+require "LuaNextDayReward_data.lua"
+
+
+LuaNextDayReward={}
+local this = LuaNextDayReward
+
+local m_btn_rwd
+local m_spr_rwd
+local m_lbl_rwd
+local m_go_close
+local m_spr_title
+local m_lbl_day
+local m_go_icon
+local m_go_icon2 
+local m_go_pad2
+local m_go_pad5
+local Go
+
+
+--called by MonoBehaviour.Awake
+function LuaNextDayReward.Awake(go)
+	Go = go
+	m_btn_rwd=go.transform:Find("Bg/GetReward").gameObject
+	m_spr_rwd=m_btn_rwd:GetComponent("UISprite")
+	m_lbl_rwd=go.transform:Find("Bg/GetReward/Text").gameObject:GetComponent("UILabel")
+	m_spr_title=go.transform:Find("Bg/Bg").gameObject:GetComponent("UISprite")
+	m_lbl_day=go.transform:Find("Bg/LoginDay").gameObject:GetComponent("UILabel")
+	m_go_close=go.transform:Find("Bg/Close").gameObject
+	m_go_icon=go.transform:Find("Bg/ItemTpl").gameObject
+	m_go_icon2=go.transform:Find("Bg/ItemTpl2").gameObject
+	m_go_pad2=go.transform:Find("Bg/twod").gameObject
+	m_go_pad5=go.transform:Find("Bg/fived").gameObject
+end
+
+
+function LuaNextDayReward.Start()
+	Hotfix.SetClickCallback(m_btn_rwd,this.OnRwdClick)
+	Hotfix.SetClickCallback(m_go_close,this.Close)
+	LuaNextDayReward_data.SetNextDay(this)
+end
+
+
+function LuaNextDayReward.OnEnable()
+	print("LuaNextDayReward.OnEnable")
+end
+
+
+function LuaNextDayReward.OnDisable()
+	print("LuaNextDayReward.OnDisable")
+end
+
+
+function LuaNextDayReward.OnDestroy()
+	if not IsNil(m_go_icon) then m_go_icon.name = "ItemTpl" end
+	if not IsNil(m_go_icon2) then m_go_icon2.name = "ItemTpl2" end
+end
+
+
+function LuaNextDayReward.OnShow()
+	print("LuaNextDayReward.OnShow")
+	this.RefreshUI()
+end
+
+--refresh iCONS and login days and claim btns
+function LuaNextDayReward.RefreshUI()
+	local loginday,two,five,three,seven=LuaNextDayReward_data.GetInfo()
+	print("go_icon: "..tostring(IsNil(Go)))
+	if IsNil(Go) then return end
+	if three <= 2 then
+		Hotfix.DrawItemView(m_go_icon,11017,1,false)
+		m_go_icon.name="11017"
+		Hotfix.SetClickCallback(m_go_icon,this.ShowIconTip)
+		Hotfix.DrawItemView(m_go_icon2,9,500,true)
+		m_go_icon2.name="9"
+		Hotfix.SetClickCallback(m_go_icon2,this.ShowIconTip)
+		m_lbl_rwd.text="第三日领取"
+		--m_lbl_day.enabled=false
+		m_go_pad5:SetActive(false)
+		m_go_pad2:SetActive(true)
+		if three == 2 then
+			m_spr_rwd.color=Color.white
+		else
+			m_spr_rwd.color=Color.black
+		end
+	else
+		Hotfix.DrawItemView(m_go_icon,11019,1,false)
+		m_go_icon.name="11019"
+		Hotfix.SetClickCallback(m_go_icon,this.ShowIconTip)
+		Hotfix.DrawItemView(m_go_icon2,9,1000,true)
+		m_go_icon2.name="9"
+		Hotfix.SetClickCallback(m_go_icon2,this.ShowIconTip)
+		m_lbl_rwd.text="第七日领取"
+		--m_lbl_day.enabled=true
+		m_go_pad5:SetActive(true)
+		m_go_pad2:SetActive(false)
+		if seven == 2 then
+			m_spr_rwd.color=Color.white
+		else
+			m_spr_rwd.color=Color.black
+		end
+	end
+
+	if loginday <= 7 then
+		m_lbl_day.text = "已登录"..loginday.."天"
+	else
+		m_lbl_day.text ="已登录7天"
+	end
+end
+
+
+function LuaNextDayReward.OnRwdClick(go)
+	print("click: "..go.name)
+	local loginday,two,five,three,seven=LuaNextDayReward_data.GetInfo()
+	if three == 2 or seven == 2 then
+		LuaNextDayReward_data.Claims()
+	end
+end
+
+
+function LuaNextDayReward.Close(go)
+	print("Close LuaNextDayReward")
+	LuaUIManager.Instance:Destroy("UI/GameSystem/NextDayReward")
+end
+
+
+function  LuaNextDayReward.ShowIconTip(go)
+	Hotfix.LuaShowItemTooltipDialog(tonumber(go.name),go)
+end
+

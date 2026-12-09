@@ -1,0 +1,78 @@
+--
+--  HotfixPandoraDocument.lua
+--
+
+local cjson = require "cjson"
+
+XSys_PandoraRabbit = 730
+XSys_PandoraSprite = 731
+
+local RabbitContent = "rabbitNotice"
+local SpriteContent = "elf"
+
+HotfixPandoraDocument = {}
+local this = HotfixPandoraDocument
+
+local m_OperatingActivityDlg
+
+function HotfixPandoraDocument.EnterScene()
+	--print("EnterScene")
+end
+
+function HotfixPandoraDocument.EnterSceneFinally()
+	print("HotfixPandoraDocument EnterSceneFinally")
+	Hotfix.AttachSysRedPointRelative(600, XSys_PandoraRabbit, false)
+	Hotfix.AttachSysRedPointRelative(600, XSys_PandoraSprite, false)
+end
+
+function HotfixPandoraDocument.Attach()
+end
+
+function HotfixPandoraDocument.Detach()
+end
+
+function HotfixPandoraDocument.Reconnect()
+end
+
+function HotfixPandoraDocument.SetOperatingActivityDlg(dlg)
+	m_OperatingActivityDlg = dlg
+end
+
+function HotfixPandoraDocument.PandoraCallback( jsonStr )
+
+	local data = cjson.decode(jsonStr)
+
+    if data.type == "showRedpoint" then
+    	print("HotfixPandoraDocument PandoraCallback showRedpoint ")
+
+    	local isRabbitShow = Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "IsActivityTabShowByContent", RabbitContent)
+    	local isSpriteShow = Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "IsActivityTabShowByContent", SpriteContent)
+
+    	if data.content == RabbitContent and isRabbitShow == true then
+    		Hotfix.ForceUpdateSysRedPointImmediately(XSys_PandoraRabbit, true)
+    	elseif data.content == SpriteContent and isSpriteShow == true then
+    		Hotfix.ForceUpdateSysRedPointImmediately(XSys_PandoraSprite, true)
+    	end
+
+    	local sys = Hotfix.GetEnumType("XSysDefine","XSys_OperatingActivity")
+		Hotfix.CallSingleMethod("XGameSysMgr", true, false, "RecalculateRedPointState", sys)
+    end
+
+    if data.type == "hideRedpoint" then
+    	print("HotfixPandoraDocument PandoraCallback hideRedpoint ")
+    	if data.content == RabbitContent then
+    		Hotfix.ForceUpdateSysRedPointImmediately(XSys_PandoraRabbit, false)
+    		m_OperatingActivityDlg.HidePandoraRabbitRedpoint()
+    	elseif data.content == SpriteContent then
+    		Hotfix.ForceUpdateSysRedPointImmediately(XSys_PandoraSprite, false)
+    		m_OperatingActivityDlg.HidePandoraSpriteRedpoint()
+    	end
+
+    	local sys = Hotfix.GetEnumType("XSysDefine","XSys_OperatingActivity")
+		Hotfix.CallSingleMethod("XGameSysMgr", true, false, "RecalculateRedPointState", sys)
+    end
+
+end
+
+
+

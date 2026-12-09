@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_duck_bomb_loop_ex</Name>
+  <ClipName>Animation/Monster_duck/Monster_duck_bomb_loop</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <End>1.5</End>
+      <Offset>5.5</Offset>
+      <Curve_Forward>Curve/Monster_duck/Monster_duck_run_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_duck/Monster_duck_run_side</Curve_Side>
+      <AimTarget>true</AimTarget>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2</Not_Move_End>
+    <CanCancelAt>2</CanCancelAt>
+  </Logical>
+  <CoolDown>1.5</CoolDown>
+  <Time>1.5</Time>
+</XSkillData>

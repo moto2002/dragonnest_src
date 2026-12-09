@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_lizardman_electricbolt_dragon</Name>
+  <TypeToken>3</TypeToken>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_lizardman/Monster_lizardman_electricbolt_dragon</Clip>
+      <Channel>SkillCombine</Channel>
+    </XAudioData>
+  </Audio>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_lizardman_electricbolt_start</Name>
+      <End>1</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_lizardman_electricbolt_roofing_elite</Name>
+      <End>4.99999952</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_lizardman_electricbolt_end</Name>
+      <End>1.00000024</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>7</Not_Move_End>
+    <CanCancelAt>7</CanCancelAt>
+  </Logical>
+  <Time>7</Time>
+  <Cast_Range_Upper>30</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

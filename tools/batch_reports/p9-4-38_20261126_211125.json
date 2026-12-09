@@ -1,0 +1,31 @@
+{
+ "manifest": "tools/manifests/p9-4-38.json",
+ "ok": true,
+ "elapsed_sec": 4.8,
+ "results": [
+  {
+   "job": "批1 音频全库补全（monster+player+UI+MonsterPatch1+VO+Cutscene）",
+   "type": "sounds",
+   "ok": true,
+   "entries": 2645,
+   "by_bank": {
+    "legacy": 1427,
+    "player.bank": 675,
+    "MonsterPatch1.bank": 247,
+    "UI.bank": 128,
+    "Cutscene.bank": 168
+   }
+  },
+  {
+   "job": "批1b UI 贴图抽样验证（管线验收，限 300 张）",
+   "type": "textures",
+   "ok": true,
+   "scanned": 55,
+   "done": 0,
+   "skipped": 0,
+   "failed": 0,
+   "failures": [],
+   "out": "C:\\Users\\moto2\\Desktop\\game_src\\dragonnest_src\\FMK\\Assets\\StreamingAssets\\OriginalRes\\textures_lib"
+  }
+ ]
+}

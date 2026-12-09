@@ -1,0 +1,64 @@
+--
+--  LuaProfessionChangeDlg.lua
+--  Created by alexpeng on 2017/03/31 16:47:32
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+require "HotfixDocument.lua"
+
+ProfessionChangeDlg={}
+local this = ProfessionChangeDlg
+
+function ProfessionChangeDlg.AfterRefresh(go)
+	
+	if not IsNil(go) then
+		local prof = LastExperienceProfID
+
+		local XPlayerData = Hotfix.GetSingleMember("XAttributeMgr", "XPlayerData", true, false, false)
+		if IsNil(XPlayerData) then
+			print("XPlayerData is null")
+			return false
+		end
+
+		local myProf = XPlayerData.TypeID % 10;
+		if myProf < LastExperienceProfID then
+			prof = LastExperienceProfID - 1   --如果体验的职业大于自己的职业的话，那么-1
+		end
+
+		for i = 3,0,-1 do
+			local str = "Bg/Tabs/item"..tostring(i)
+			print(str)
+			local ts = go.transform:Find(str)
+			if IsNil(ts) then
+				print("item is null")
+				return false
+			end
+
+			local checkBox = ts:GetComponent("XUICheckBox")
+			if IsNil(checkBox) then
+				print("checkbox is null")
+				return false
+			end
+
+			if i == prof - 1 then
+				checkBox.bChecked = true
+			else
+				checkBox.bChecked = false
+			end
+		end
+
+		LastExperienceProfID = 1
+	else
+		print("AfterRefresh: There is nil lua script ")
+	end
+	
+	return false
+end
+
+
+
+
+
+
+
+

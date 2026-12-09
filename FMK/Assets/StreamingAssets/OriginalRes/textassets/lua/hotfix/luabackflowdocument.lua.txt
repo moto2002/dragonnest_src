@@ -1,0 +1,626 @@
+--
+--  LuaBackflowDocument.lua.lua
+--
+require "LuaBackflowActivityTable.lua"
+require "XGetBackflowTime_pb.lua"
+require "XSpActivity_pb.lua"
+
+--回流活动数据
+LuaBackflowDocument = {}
+local this = LuaBackflowDocument
+
+local Xsys_Backflow = 580 --回流系统总id
+local Xsys_Backflow_LavishGift = 581 --重礼
+local Xsys_Backflow_Dailylogin = 582 --每日登陆
+local Xsys_Backflow_GiftBag = 583 --回归礼包,等级
+
+local CurSelectTab = 581
+
+local m_backflowTab
+local m_superActivityTimeTab
+local m_superActivityTaskTab
+
+local m_levelDataList = {}
+local m_dailyLoginDataList = {}
+local m_bannerDataList = {}
+
+local m_sealLevelFlag = -1 --  -1默认值不能改
+local m_leftTime = 0 --活动结束剩余的时间
+
+local m_backflowDlg
+local m_bannerDlg
+local m_dailyRewardDlg
+local m_LevelRewardDlg
+
+local m_backflowRedDot = false
+local m_bannerRedDot = false
+local m_dailyLoginRedDot = false
+local m_levelRedDot = false
+
+local m_hadInitData = false
+
+local m_secondMenuFrame
+
+local m_getRewardArg
+
+function LuaBackflowDocument.GetLevelData( ... )
+	return m_levelDataList
+end
+
+function LuaBackflowDocument.GetDailyLoginData( ... )
+	return m_dailyLoginDataList
+end
+
+function LuaBackflowDocument.GetBannerData( ... )
+	return m_bannerDataList
+end
+
+function LuaBackflowDocument.SetSelectTab(self,id)
+	CurSelectTab = id
+end
+
+function LuaBackflowDocument.GetSelectTab()
+	return CurSelectTab
+end
+
+function LuaBackflowDocument.GetBackflowDlg()
+	return m_backflowDlg
+end
+
+function LuaBackflowDocument.SetBackflowDlg(dlg)
+	m_backflowDlg = dlg
+end
+
+function LuaBackflowDocument.SetBannerDlg(dlg)
+	m_bannerDlg = dlg
+end
+
+function LuaBackflowDocument.SetDailyRewardDlg(dlg)
+	m_dailyRewardDlg = dlg
+end
+
+function LuaBackflowDocument.SetLevelRewardDlg(dlg)
+	m_LevelRewardDlg = dlg
+end
+
+function LuaBackflowDocument.EnterSceneFinally()
+	print("LuaBackflowDocument EnterSceneFinally-------------------------------------------------------------------------")
+	m_backflowDlg = nil
+	m_bannerDlg = nil
+	m_dailyRewardDlg = nil
+	m_LevelRewardDlg = nil
+
+	m_secondMenuFrame = GameObject.Find("UIRoot(Clone)/HallDlg(Clone)/_canvas/SecondMenuFrame")
+	if not IsNil(m_secondMenuFrame) then
+		--print("------------------------find m_secondMenuFrame----------------------------------")
+		this.RefreshBackflowUIRedDot()
+	else
+		print("-----------------------------------m_secondMenuFrame not find ----------------------------")
+	end
+end
+
+function LuaBackflowDocument.EnterScene()
+	--print("LuaBackflowDocument.EnterScene")
+end
+
+function LuaBackflowDocument.Attach()
+	--print("LuaBackflowDocument Attach")
+end
+
+
+function LuaBackflowDocument.Detach()
+	print("LuaBackflowDocument Detach")
+	m_backflowDlg = nil
+	m_bannerDlg = nil
+	m_dailyRewardDlg = nil
+	m_LevelRewardDlg = nil
+	m_sealLevelFlag = -1
+	m_hadInitData = false
+	--print("=============================》m_hadInitData = "..tostring(m_hadInitData))
+
+	this.RecycleData()
+end
+
+function LuaBackflowDocument.Reconnect()
+	this.RefreshData() --断线重连后刷新一下数据
+end
+
+function LuaBackflowDocument.SetLevelSealType(levelSealType)
+	print("LuaBackflowDocument.SetLevelSealType")
+	m_sealLevelFlag = levelSealType
+	this.InitData()
+end
+--初始化tab数据,当封印等级改变的时候更新
+function LuaBackflowDocument.InitData( ... )
+	--print("LuaBackflowDocument.InitData--------------------------------")
+
+	--local sealLevel = this.GetSealLevel()
+	print("m_sealLevelFlag = "..tostring(m_sealLevelFlag).."    m_hadInitData = "..tostring(m_hadInitData))
+	if m_sealLevelFlag == -1 then return end
+	if m_hadInitData == true then return end
+	--print("InitData ----------------------------")
+	m_hadInitData = true
+	--print("InitData =============================》m_hadInitData = "..tostring(m_hadInitData))
+
+	this.RecycleData()
+
+	local actid = this.GetActidBySysId(Xsys_Backflow)
+
+	this.GetBackflowTab()
+
+	for i=1,#m_backflowTab,1 do
+		--print("m_backflowTab = "..tostring(m_backflowTab[i].TaskId))
+		if m_backflowTab[i].Type == 1 then
+			if m_backflowTab[i].SealType == m_sealLevelFlag then
+				m_dailyLoginDataList[#m_dailyLoginDataList+1] = this.SetInintData(actid,m_backflowTab[i])
+			end
+		elseif m_backflowTab[i].Type == 2 then
+			if m_backflowTab[i].SealType == m_sealLevelFlag then
+				m_levelDataList[#m_levelDataList+1] = this.SetInintData(actid,m_backflowTab[i])
+			end
+		elseif m_backflowTab[i].Type == 3 then
+			--print("mmmmmmmmmmmmmmmmmm  SealType = "..tostring(m_backflowTab[i].SealType))
+			if m_backflowTab[i].SealType == m_sealLevelFlag then
+				m_bannerDataList[#m_bannerDataList+1] = this.SetInintData(actid,m_backflowTab[i])
+			end
+		end
+	end
+
+	this.RefreshData()
+end
+
+function LuaBackflowDocument.SetInintData(actid,row)
+	local data = {}
+	data.actid = actid
+	data.taskid = row.TaskId
+	data.backFlowRow = row
+	data.taskRow = this.GetTaskRow(actid,data.taskid)
+	data.hadRedDot = false
+	data.state = 0
+	data.progress = 0
+	data.num = 0
+	if data.taskRow ~= nil and data.taskRow.num.Length > 0 then
+		data.num = data.taskRow.num[0]
+	else
+		print("data.taskRow Is nil or num length is 0")
+	end
+	return data
+end
+--回收数据
+function LuaBackflowDocument.RecycleData( ... )
+	for i=#m_dailyLoginDataList,1,-1 do
+		--m_dailyLoginDataList[i]:Recycle()
+		m_dailyLoginDataList[i] = nil
+	end
+
+	for i=#m_levelDataList,1,-1 do
+		--m_levelDataList[i]:Recycle()
+		m_levelDataList[i] = nil
+	end
+
+	for i=#m_bannerDataList,1,-1 do
+		--m_bannerDataList[i]:Recycle()
+		m_bannerDataList[i] = nil
+	end
+end
+
+--当任务更新的时候,刷新此条数据和对应系统的ui,一次只有一条
+function LuaBackflowDocument.OnTaskChanged(msg)
+	print("LuaBackflowDocument.OnTaskChanged")
+
+	local actid = this.GetActidBySysId(Xsys_Backflow)
+	print("msg.actid = "..tostring(msg.actid).."  msg.taskid ="..tostring(msg.taskid).."   actid = "..tostring(actid))
+	if msg.actid ~= actid then return end
+
+	local hadFind = false
+	for i=1,#m_dailyLoginDataList,1 do
+		if msg.actid == m_dailyLoginDataList[i].actid and msg.taskid == m_dailyLoginDataList[i].taskid then
+			m_dailyLoginDataList[i].state = msg.state
+			m_dailyLoginDataList[i].progress = msg.progress
+			m_dailyLoginDataList[i].hadRedDot = (m_dailyLoginDataList[i].state == 1)
+			--print("单单 每日登陆：state ="..tostring(m_dailyLoginDataList[i].state)..";progress ="..tostring(m_dailyLoginDataList[i].progress)..";actid = "..tostring(m_dailyLoginDataList[i].actid)..";taskid ="..tostring(m_dailyLoginDataList[i].taskid))
+			hadFind = true
+			break
+		end
+	end
+
+	if hadFind == false then 
+		for i=1,#m_levelDataList,1 do
+			if msg.actid == m_levelDataList[i].actid and msg.taskid == m_levelDataList[i].taskid then
+				m_levelDataList[i].state = msg.state
+				m_levelDataList[i].progress = msg.progress
+				m_levelDataList[i].hadRedDot = (m_levelDataList[i].state == 1)
+				--print("单单 等级奖励：state ="..tostring(m_levelDataList[i].state)..";progress ="..tostring(m_levelDataList[i].progress)..";actid = "..tostring(m_levelDataList[i].actid)..";taskid ="..tostring(m_levelDataList[i].taskid))
+				hadFind = true
+				break
+			end
+		end
+	end
+
+	if hadFind == false then 
+		for i=1,#m_bannerDataList,1 do
+			if msg.actid == m_bannerDataList[i].actid and msg.taskid == m_bannerDataList[i].taskid then
+				m_bannerDataList[i].state = msg.state
+				m_bannerDataList[i].progress = msg.progress
+				m_bannerDataList[i].hadRedDot = (m_bannerDataList[i].state == 1 and m_bannerDataList[i].progress >= m_bannerDataList[i].taskRow.num[0])
+				--print("单单 重礼：state ="..tostring(m_bannerDataList[i].state)..";progress ="..tostring(m_bannerDataList[i].progress)..";actid = "..tostring(m_bannerDataList[i].actid)..";taskid ="..tostring(m_bannerDataList[i].taskid))
+				hadFind = true
+				break
+			end
+		end
+	end
+	
+	--print("####################### hadFind = "..tostring(hadFind)..";CurSelectTab = "..tostring(CurSelectTab))
+	if hadFind == true then
+		this.SetBackflowChildSysRedDot()
+
+		if CurSelectTab == Xsys_Backflow_LavishGift then
+			--print("1111111111111111111111111111")
+			if m_bannerDlg ~= nil then
+				m_bannerDlg.RefreshUi()
+			end
+		elseif CurSelectTab == Xsys_Backflow_Dailylogin then
+			--print("22222222222222222222222222222")
+			if m_dailyRewardDlg ~= nil then
+				m_dailyRewardDlg.RefreshUi()
+			end
+		elseif CurSelectTab == Xsys_Backflow_GiftBag then
+			--print("33333333333333333333333333333")
+			if m_LevelRewardDlg ~= nil then
+				m_LevelRewardDlg.RefreshUi()
+			end
+		end
+	end
+end
+
+--登录推送所有任务信息，和等级封印变化的时候更新
+function LuaBackflowDocument.RefreshData( ... )
+	print("LuaBackflowDocument.RefreshData")
+
+	for i=1,#m_dailyLoginDataList,1 do
+		m_dailyLoginDataList[i].state = this.GetActivityState(m_dailyLoginDataList[i].actid,m_dailyLoginDataList[i].taskid)
+		m_dailyLoginDataList[i].hadRedDot = (m_dailyLoginDataList[i].state == 1)
+		--print("多条 每日登陆：state ="..tostring(m_dailyLoginDataList[i].state)..";actid = "..tostring(m_dailyLoginDataList[i].actid)..";taskid ="..tostring(m_dailyLoginDataList[i].taskid))
+	end
+
+	for i=1,#m_levelDataList,1 do
+		m_levelDataList[i].state = this.GetActivityState(m_levelDataList[i].actid,m_levelDataList[i].taskid)
+		m_levelDataList[i].hadRedDot = (m_levelDataList[i].state == 1)
+		--print("多条 等级奖励：state ="..tostring(m_levelDataList[i].state)..";actid = "..tostring(m_levelDataList[i].actid)..";taskid ="..tostring(m_levelDataList[i].taskid))
+	end
+
+	for i=1,#m_bannerDataList,1 do
+		m_bannerDataList[i].state = this.GetActivityState(m_bannerDataList[i].actid,m_bannerDataList[i].taskid)
+		m_bannerDataList[i].progress = this.GetActivityProgress(m_bannerDataList[i].actid,m_bannerDataList[i].taskid)
+		m_bannerDataList[i].hadRedDot = (m_bannerDataList[i].progress >= m_bannerDataList[i].num and m_bannerDataList[i].state == 1)
+		--print("多条 重礼：state ="..tostring(m_bannerDataList[i].state)..";progress ="..tostring(m_bannerDataList[i].progress)..";actid = "..tostring(m_bannerDataList[i].actid)..";taskid ="..tostring(m_bannerDataList[i].taskid))
+	end
+
+	this.SetBackflowChildSysRedDot()
+end
+
+--0；未完成 1：已完成未领取 2：已领取
+function LuaBackflowDocument.GetActivityState(actid,taskid)
+	return Hotfix.CallDocumentMethod("TempActivityDocument", true, "GetActivityState", actid, taskid)
+end
+
+--获取进度
+function LuaBackflowDocument.GetActivityProgress(actid,taskid)
+	return Hotfix.CallDocumentMethod("TempActivityDocument", true, "GetActivityProgress", actid, taskid)
+end
+--获取actId
+function LuaBackflowDocument.GetActidBySysId(sysId)
+	--print("LuaBackflowDocument.GetActidBySysId")
+
+	this.GetSATime()
+	for i=0,m_superActivityTimeTab.Table.Count - 1,1 do
+		--print("mmmmmmmm .."..m_superActivityTimeTab.Table[i].systemid)
+		if m_superActivityTimeTab.Table[i].systemid == sysId then
+			return m_superActivityTimeTab.Table[i].actid
+		end
+	end
+
+	print("not find actid sysId = "..tostring(sysId))
+	return 5
+end
+
+--获取目标任务row
+function LuaBackflowDocument.GetTaskRow(actid,taskid)
+	--print("LuaBackflowDocument.GetTaskRow")
+
+	this.GetSATask()
+	for i=0,m_superActivityTaskTab.Table.Count-1,1 do
+		if m_superActivityTaskTab.Table[i].actid == actid and m_superActivityTaskTab.Table[i].taskid == taskid then
+			return m_superActivityTaskTab.Table[i]
+		end
+	end
+
+	--print("not find target row actid = "..tostring(actid).."   taskid = "..tostring(taskid))
+	return nil
+end
+
+--回流活动的tab,lua读表
+function LuaBackflowDocument.GetBackflowTab( ... )
+	print("LuaBackflowDocument.GetBackflowTab")
+
+	if m_backflowTab == nil then
+		--print("Init BackflowTab")
+		m_backflowTab = ReadBackflowActivityTable("Table/BackflowActivity")
+	end
+	return m_backflowTab
+end
+
+--c#读表
+function LuaBackflowDocument.GetSATime( ... )
+	--print("LuaBackflowDocument.GetSATime")
+
+	if m_superActivityTimeTab == nil then
+		m_superActivityTimeTab = Hotfix.GetDocumentStaticMember("XTempActivityDocument", "SuperActivityTimeTable", true, false)
+	end
+	return m_superActivityTimeTab
+end
+
+--c#读表
+function LuaBackflowDocument.GetSATask( ... )
+	--print("LuaBackflowDocument.GetSATask")
+
+	if m_superActivityTaskTab == nil then
+		m_superActivityTaskTab = Hotfix.GetDocumentStaticMember("XTempActivityDocument", "SuperActivityTaskTable", true, false)
+	end
+	return m_superActivityTaskTab
+end
+
+--获取当前封印等级
+--function LuaBackflowDocument.GetSealLevel( ... )
+--	print("LuaBackflowDocument.GetSealLevel")
+--
+--	local level = Hotfix.GetDocumentMember("LevelSealDocument","SealType",true,false)
+--	if level ~= nil then
+--		return level
+--	else 
+--		return 1
+--	end
+--end
+
+--界面的倒计时用，参数传剩余秒数
+function LuaBackflowDocument.GetShowTime()
+	--print("LuaBackflowDocument.GetShowTime leftTime = "..m_leftTime)
+
+	leftTime = m_leftTime
+	m_leftTime = m_leftTime - 1
+	local str = ""
+
+	if leftTime <= 0 then
+		str = "活动已结束" 
+	 	return str
+	end
+	
+	local temp = math.modf(leftTime / 60) --剩余总分钟
+	local leftMin = math.modf(temp % 60)
+
+	--print("111  temp="..tostring(temp).."  leftMin="..tostring(leftMin))
+
+	temp = math.modf(temp / 60) --剩余总小时
+	local leftHour = math.modf(temp % 24)
+	local leftDay = math.modf(temp / 24)
+
+	--print("222  temp="..tostring(temp).."  leftHour="..tostring(leftHour).."   leftDay="..tostring(leftDay))
+	if leftDay ~= 0 then
+		if leftHour ~= 0 then
+			if leftMin ~= 0 then
+				str = "活动结束还有 "..tostring(leftDay).."天"..tostring(leftHour).."小时"..tostring(leftMin).."分"
+			else
+				str = "活动结束还有 "..tostring(leftDay).."天"..tostring(leftHour).."小时"
+			end
+		else 
+			if leftMin ~= 0 then
+				str = "活动结束还有 "..tostring(leftDay).."天"..tostring(leftMin).."分"
+			else
+				str = "活动结束还有 "..tostring(leftDay).."天"
+			end
+		end
+	else
+		if leftHour ~= 0 then
+			if leftMin ~= 0 then
+				str = "活动结束还有 "..tostring(leftHour).."小时"..tostring(leftMin).."分"
+			else
+				str = "活动结束还有 "..tostring(leftHour).."小时"
+			end
+		else 
+			if leftMin ~= 0 then
+				local second = math.modf(leftTime % 60)
+				if second == 0 then
+					str = "活动结束还有 "..tostring(leftMin + 1).."分"
+				else 
+					str = "活动结束还有 "..tostring(leftMin + 1).."分"..tostring(second).."秒"
+				end
+			else
+				str = "活动结束还有 "..tostring(leftTime % 60).."秒"
+			end
+		end
+	end
+	return str
+end
+
+--获取各系统的小红点
+function LuaBackflowDocument.GetRedDotBySysId(self,sysId)
+
+	if sysId == Xsys_Backflow then
+		return m_backflowRedDot
+	elseif sysId == Xsys_Backflow_LavishGift then
+		return m_bannerRedDot
+	elseif sysId == Xsys_Backflow_Dailylogin then
+		return m_dailyLoginRedDot
+	elseif sysId == Xsys_Backflow_GiftBag then
+		return m_levelRedDot
+	end
+end
+
+--设置回流tab页的小红点
+function LuaBackflowDocument.SetBackflowChildSysRedDot()
+
+	local ischanged = false
+	--------------------------------
+	local tempFlag = false
+	for i=1,#m_bannerDataList,1 do
+		if m_bannerDataList[i].hadRedDot == true then
+			tempFlag = true
+			break
+		end
+	end
+	if tempFlag ~= m_bannerRedDot then
+		m_bannerRedDot = tempFlag
+		ischanged = true
+	end
+	--------------------------------
+	tempFlag = false
+	for i=1,#m_dailyLoginDataList,1 do
+		if m_dailyLoginDataList[i].hadRedDot == true then
+			tempFlag = true
+			break 
+		end
+	end
+	if tempFlag ~= m_dailyLoginRedDot then
+		m_dailyLoginRedDot = tempFlag
+		ischanged = true
+	end
+	--------------------------------
+	tempFlag = false
+	for i=1,#m_levelDataList,1 do
+		if m_levelDataList[i].hadRedDot == true then
+			tempFlag = true
+			break 
+		end
+	end
+	if tempFlag ~= m_levelRedDot then
+		m_levelRedDot = tempFlag
+		ischanged = true
+	end
+
+	print("------------ ischanged = "..tostring(ischanged))
+	--------------------------------
+	if ischanged == true then
+		this.SetBackflowRedDot()
+		if m_backflowDlg ~= nil then
+			m_backflowDlg.RefreshRedDot()
+		end
+	end
+end
+
+--设置主界面的小红点
+function LuaBackflowDocument.SetBackflowRedDot( ... )
+
+	print("--------------------------------------m_bannerRedDot = "..tostring(m_bannerRedDot)..";m_dailyLoginRedDot = "..tostring(m_dailyLoginRedDot)..";m_levelRedDot = "..tostring(m_levelRedDot))
+	local hadRedDot = m_bannerRedDot or m_dailyLoginRedDot or m_levelRedDot
+
+	if hadRedDot ~= m_backflowRedDot then
+		m_backflowRedDot = hadRedDot
+		this.RefreshBackflowUIRedDot()
+	end
+end
+
+--刷新主城回流的红点
+function LuaBackflowDocument.RefreshBackflowUIRedDot( ... )
+	if not IsNil(m_secondMenuFrame) then
+		local tra = m_secondMenuFrame.transform:Find("SecondMenu/H2/SysGridH2_2/SysKBackflow/RedPoint")
+		if not IsNil(tra) then
+			tra.gameObject:SetActive(m_backflowRedDot)
+		else
+			print("-----------------not find SysKBackflow RedPoint")
+		end
+	else
+		print("--------------not find SecondMenuFrame")
+	end
+end
+
+function LuaBackflowDocument.ReqGetActivityReward(self,actid,taskid)
+	print("LuaBackflowDocument.ReqGetActivityReward")
+
+	--print("actid == "..tostring(actid)..", taskid = "..tostring(taskid))
+	local msg = XSpActivity_pb.GetSpActivityRewardArg()
+	msg.actid = actid
+	msg.taskid = taskid
+
+	m_getRewardArg = msg
+	print("send request msg: "..msg.taskid)
+
+	local pb_data = msg:SerializeToString()
+	TestProtol.data = pb_data
+	if TestProtol.data ~= nil then
+		Hotfix.SendLuaRPC(7905, TestProtol.data, this.OnGetReward, this.OnErr)
+	else
+		print("test proto data is nil")
+	end
+end
+
+function LuaBackflowDocument.ReqBackflowTime( ... )
+
+	local msg = XGetBackflowTime_pb.GetBackFlowSpActTimeArg()
+
+	local pb_data = msg:SerializeToString()
+	TestProtol.data = pb_data
+	if TestProtol.data ~= nil then
+		Hotfix.SendLuaRPC(29909, TestProtol.data, this.OnGetTimeMes, this.OnErr)
+		--print("send mes success")
+	end
+end
+
+--领取奖励的回调
+function LuaBackflowDocument.OnGetReward(data,length)
+	--print("GetReward back success")
+	local  msg = XSpActivity_pb.GetSpActivityRewardRes()
+	if msg ~= nil then
+		msg:ParseFromString(data,length)
+		print("errorcode is: "..tostring(msg.errorcode))
+		if msg.errorcode ~= 0 then
+			-- exclude INVALID_REQUEST
+			if msg.errorcode ~= ERR_INVALID_REQUEST then
+				Hotfix.LuaShowSystemTipErrCode(msg.errorcode)
+			end
+		else
+			--print("玫瑰公主arg  actid = "..tostring(arg.actid)..";taskid = "..tostring(arg.taskid))
+			--print("玫瑰公主m_bannerDataList  actid = "..tostring(m_bannerDataList[1].actid)..";taskid = "..tostring(m_bannerDataList[1].taskid))
+			if m_getRewardArg ~= nil then
+				if m_bannerDataList ~= nil and #m_bannerDataList > 0 then
+					if m_getRewardArg.actid == m_bannerDataList[1].actid and m_getRewardArg.taskid == m_bannerDataList[1].taskid then
+						Hotfix.LuaShowSystemTip("恭喜你获得了A级精灵玫瑰公主")
+					end
+				end
+				m_getRewardArg = nil
+			end
+		end
+	else
+		print("GetReward msg is nil")
+	end
+end
+
+function LuaBackflowDocument.OnGetTimeMes(data,length)
+	--print("GetTimeMes back success----------------")
+	local  msg = XGetBackflowTime_pb.GetBackFlowSpActTimeRes()
+	if msg ~= nil then
+		msg:ParseFromString(data,length)
+		print("errorcode is: "..tostring(msg.errorcode))
+		if msg.errorcode ~= 0 then
+			-- exclude INVALID_REQUEST
+			if msg.errorcode ~= ERR_INVALID_REQUEST then
+				Hotfix.LuaShowSystemTipErrCode(msg.errorcode)
+			end
+		else
+
+			m_leftTime = tonumber(msg.lefttime)--Hotfix.GetLuaLong(msg.lefttime)
+			--print("m_leftTime = "..tostring(m_leftTime))
+			if m_backflowDlg ~= nil then
+				local isVisible = m_backflowDlg.IsVisible()
+				if isVisible == true then
+					m_backflowDlg.ShowTime()
+				end
+			end
+		end
+	else
+		print("change name reply msg is nil")
+	end
+end
+
+function LuaBackflowDocument.OnErr( ... )
+	print("lua LuaBackflowDocument OnErr!")
+end

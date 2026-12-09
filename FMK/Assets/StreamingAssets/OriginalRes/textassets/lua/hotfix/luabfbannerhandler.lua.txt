@@ -1,0 +1,234 @@
+--
+--  LuaBfBannerHandler.lua
+--  Created by alexpeng on 2016/06/11 09:40:32
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+--UI相关
+require "LuaBackflowDocument.lua"
+
+--回流重礼ui(handler)
+LuaBfBannerHandler={}
+local this = LuaBfBannerHandler
+
+local m_bIsVisible = false
+
+local m_getBtn
+local m_gotBtn
+local m_progress
+local m_dayTplPool
+local m_effect
+local m_xFxMgr
+local m_colorLab
+--called by MonoBehaviour.Awake
+function LuaBfBannerHandler.Awake(go)
+	--print("Awake")
+	m_getBtn = go.transform:Find("Chest").gameObject
+	m_gotBtn = go.transform:Find("Got").gameObject
+	m_progress = go.transform:Find("Progress"):GetComponent("UISlider")
+	local tra = go.transform:Find("Day/Daytpl")
+	m_dayTplPool = Hotfix.SetupPool(tra.parent.gameObject, tra.gameObject, 3)
+	m_colorLab = tra:Find("num"):GetComponent("UILabel")
+	LuaBackflowDocument.SetBannerDlg(this)
+end
+
+
+function LuaBfBannerHandler.Start()
+	--print("Start")
+end
+
+
+function LuaBfBannerHandler.OnEnable()
+	--print("LuaBfBannerHandler.OnEnable")
+	m_bIsVisible = true
+	this.FillContent()
+end
+
+
+function LuaBfBannerHandler.OnDisable()
+	--print("LuaBfBannerHandler.OnDisable")
+	m_bIsVisible = false
+	if not IsNil(m_dayTplPool) then
+		m_dayTplPool:FakeReturnAll()
+	end
+
+	if m_effect ~= nil and not IsNil(m_effect.Fx) then
+		m_effect.Fx:SetActive(false)
+	end
+end
+
+
+function LuaBfBannerHandler.OnDestroy()
+	--print("LuaBfBannerHandler.OnDestroy")
+	m_bIsVisible = false
+	if not IsNil(m_dayTplPool) then
+		m_dayTplPool:FakeReturnAll()
+	end
+
+	this.SetFxMgr()
+	if m_effect ~= nil and not IsNil(m_effect.Fx) and m_xFxMgr ~= nil then
+		m_xFxMgr.singleton:DestroyFx(m_effect,true)
+	end
+
+	m_effect = nil
+	m_xFxMgr = nil
+end
+
+
+function LuaBfBannerHandler.OnShow()
+	--print("LuaBfBannerHandler.OnShow")
+end
+
+function LuaBfBannerHandler.OnHide()
+	--print("LuaBfBannerHandler.OnHide")
+end
+
+function LuaBfBannerHandler.IsVisible()
+	return m_bIsVisible
+end
+
+function LuaBfBannerHandler.RefreshUi( ... )
+	print("LuaBfBannerHandler.RefreshUi m_bIsVisible = "..tostring(m_bIsVisible))
+	if m_bIsVisible == false then return end
+
+	this.FillContent()
+end
+
+function LuaBfBannerHandler.FillContent( ... )
+	--print("LuaBfBannerHandler.FillContent")
+	this.FillDayItem()
+	this.ShowEffect(m_getBtn)
+
+	local data = LuaBackflowDocument:GetBannerData()
+	--print("#data = "..tostring(#data))
+	if data == nil or #data < 1 then return end
+
+	local totalLoginDays = data[1].num
+	local loginDay = data[1].progress
+	--print("FillContent progress = "..tostring(data[1].progress..";state = "..tostring(data[1].state)))
+
+	m_progress.value = loginDay / totalLoginDays 
+	if m_progress.value > 1 then 
+		m_progress.value = 1
+	end
+
+	local redDot = m_getBtn.transform:Find("RedPoint").gameObject
+	local spr = m_getBtn.transform:GetComponent("UISprite")
+	--print("data.state[1] == "..tostring(data[1].state))
+	if data[1].state == 0 then
+		spr.color = Color.black
+		Hotfix.SetClickCallback(m_getBtn,this.OnClickNil)
+	elseif data[1].state == 1 then
+		spr.color = Color.white
+		Hotfix.SetClickCallback(m_getBtn,this.OnClickGetBtn)
+	else
+		Hotfix.SetClickCallback(m_getBtn,this.OnClickNil)
+	end 
+	redDot:SetActive(data[1].state == 1)
+	m_getBtn:SetActive(data[1].state == 1 or data[1].state == 0)
+	m_gotBtn:SetActive(data[1].state == 2)
+	if m_effect ~= nil and not IsNil(m_effect.Fx) then
+		m_effect.Fx:SetActive(data[1].state == 1)
+	end
+end
+
+function LuaBfBannerHandler.FillDayItem( ... )
+	--print("LuaBfBannerHandler.FillDayItem")
+
+	local data = LuaBackflowDocument:GetBannerData()
+	if data == nil or #data < 1 then return end
+
+	m_dayTplPool:FakeReturnAll()
+
+	local totalLoginDays = data[1].num
+	--print("totalLoginDays = "..tostring(totalLoginDays))
+	--print("FillDayItem progress = "..tostring(data[1].progress))
+
+	local go
+	local lab
+	local lab1
+	local spr
+	for i=1,totalLoginDays - 1,1 do
+		go = m_dayTplPool:FetchGameObject()
+		go.name = tostring(i)
+
+		go.transform.localScale = Vector3.one
+		go.transform.localPosition = Vector3(m_dayTplPool.TplWidth * (i-1),0,0)
+
+		lab1 = go.transform:Find("T"):GetComponent("UILabel")
+		lab = go.transform:Find("num"):GetComponent("UILabel")
+		lab.text = tostring(i)
+
+
+		spr = go.transform:Find("P"):GetComponent("UISprite")
+		
+		if(data[1].progress >= i) then
+			lab.color = m_colorLab.color
+			lab.alpha = 1
+			lab1.color = m_colorLab.color
+			lab1.alpha = 1
+			spr.color = Color.white
+		else
+			lab.color = Color.gray
+			lab.alpha = 0.5
+			lab1.color = Color.gray
+			lab1.alpha = 0.5
+			spr.color = Color.black
+		end
+	end
+end
+
+function LuaBfBannerHandler.ShowEffect(goParent)
+	if IsNil(goParent) then return true end
+
+	if m_effect == nil then
+		this.SetFxMgr()
+		if m_xFxMgr == nil then 
+			print("m_xFxMgr is nil")
+			return 
+		end
+		--print("loading effect")
+		m_effect = m_xFxMgr.singleton:CreateFx("Effects/FX_Particle/UIfx/UI_BfBannerHandler_fx")
+		if m_effect ~= nil and not IsNil(m_effect.Fx) then
+			--print("set effect info")
+			m_effect.Fx.transform.parent = goParent.transform
+			m_effect.Fx.transform.localScale = Vector3.one
+			m_effect.Fx.transform.localPosition = Vector3.zero
+			m_effect.Fx:SetActive(true)
+		end
+	else
+		if not IsNil(m_effect.Fx) then
+			m_effect.Fx:SetActive(true)
+		end
+	end
+end
+
+function LuaBfBannerHandler.SetFxMgr( ... )
+	if m_xFxMgr == nil then
+		m_xFxMgr = luanet.import_type('XUtliPoolLib.XFxMgr')
+	end
+end
+
+function LuaBfBannerHandler.OnClickGetBtn(go)
+	--print("LuaBfBannerHandler.OnClickGetBtn")
+
+	local datas = LuaBackflowDocument:GetBannerData()
+	if datas == nil or #datas < 1 then 
+		print("datas is nil")
+		return 
+	end
+
+	data = datas[1]
+	if data == nil then 
+		print("data is nil")
+		return
+	end
+
+	--print("actid == "..tostring(data.actid)..", taskid = "..tostring(data.taskid))
+	LuaBackflowDocument:ReqGetActivityReward(data.actid,data.taskid)
+
+end
+
+function LuaBfBannerHandler.OnClickNil(go)
+	print("LuaBfBannerHandler.OnClickGiftbagTab")
+end

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_gigantesmaha_aroundlaser_start</Name>
+  <ClipName>Animation/Monster_gigantesmaha/Monster_gigantesmaha_aroundlaser_start</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_gigantesmaha/Monster_gigantesmaha_aroundlaser_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_gigantesmaha/Monster_gigantesmaha_aroundlaser_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>5</Not_Move_End>
+    <CanCancelAt>5</CanCancelAt>
+  </Logical>
+  <Time>5.00000048</Time>
+</XSkillData>

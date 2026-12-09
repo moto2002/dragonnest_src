@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>NPC_geraint_defenseshield_start</Name>
+  <ClipName>Animation/NPC_geraint/NPC_geraint_bloodshield_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/NPC_geraint/NPC_geraint_bloodshield_start_forward</Curve_Forward>
+      <Curve_Side>Curve/NPC_geraint/NPC_geraint_bloodshield_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.16666675</Not_Move_End>
+    <CanCancelAt>1.16666675</CanCancelAt>
+  </Logical>
+  <CoolDown>1.166667</CoolDown>
+  <Time>1.16666675</Time>
+</XSkillData>

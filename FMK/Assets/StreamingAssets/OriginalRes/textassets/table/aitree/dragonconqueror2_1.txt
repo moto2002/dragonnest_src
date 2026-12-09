@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DragonConqueror2_1>
+  <EntryTask F_heartrate="0.3" I_compres="0" V_eventpos="0:0:0" I_typeid="0" I_monsternum="0">
+    <Sequence>
+      <Sequence>
+        <ConditionMonsterNum Shared_NumName="monsternum" Shared_NummValue="0" MonsterId="44029" />
+        <IntComparison type="5" Shared_Int1Name="monsternum" int1Value="0" Shared_Int2Name="" int2Value="0" />
+      </Sequence>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="Dead" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <IntComparison type="2" Shared_Int1Name="typeid" int1Value="0" Shared_Int2Name="" int2Value="5019" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="40306" CopyMonsterId="0" MaxMonsterNum="0" LifeTime="30" DelayTime="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="173.62:0:64.18" Pos2="184.59:0:64.27" Pos3="173.35:0:51.91" Pos4="184.69:0:51.82" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <AddBuff Shared_MonsterIdName="" Shared_MonsterIdmValue="40306" Shared_BuffIdName="" Shared_BuffIdmValue="21244" Shared_BuffId2Name="" Shared_BuffId2mValue="0" Shared_AddBuffTargetName="" Shared_AddBuffTargetmValue="0" Shared_AddBuffWayName="" Shared_AddBuffWaymValue="0" Shared_PlayerProfIdName="" Shared_PlayerProfIdmValue="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="5019" CopyMonsterId="0" MaxMonsterNum="0" LifeTime="0" DelayTime="30" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="0" Pos1="173.62:0:64.18" Pos2="184.59:0:64.27" Pos3="173.35:0:51.91" Pos4="184.69:0:51.82" FinalPos="0:0:0" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <Sequence>
+          <ConditionMonsterNum Shared_NumName="monsternum" Shared_NummValue="0" MonsterId="5019" />
+          <IntComparison type="1" Shared_Int1Name="monsternum" int1Value="0" Shared_Int2Name="" int2Value="0" />
+          <CallScript FuncName="notice3" DelayTime="0" />
+          <CallScript FuncName="npcpopspeek2" DelayTime="0" />
+          <CallScript FuncName="npcpopspeek3" DelayTime="30" />
+        </Sequence>
+      </Sequence>
+    </Sequence>
+  </EntryTask>
+</DragonConqueror2_1>

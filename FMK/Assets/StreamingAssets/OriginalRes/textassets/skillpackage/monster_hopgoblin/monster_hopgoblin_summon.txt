@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_hopgoblin_summon</Name>
+  <TypeToken>3</TypeToken>
+  <NeedTarget>false</NeedTarget>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_hopgoblin/Monster_hopgoblin_summon</Clip>
+      <Channel>SkillCombine</Channel>
+    </XAudioData>
+  </Audio>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_hopgoblin_summon_start</Name>
+      <End>1.16666675</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_hopgoblin_summon_start</Name>
+      <End>1.16666675</End>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_hopgoblin_summon_end</Name>
+      <End>1.80000007</End>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Invincible</StrickenMask>
+    <Not_Move_End>4.13333368</Not_Move_End>
+    <CanCancelAt>4.13333368</CanCancelAt>
+  </Logical>
+  <CoolDown>3600</CoolDown>
+  <Time>4.133</Time>
+  <Cast_Range_Upper>40</Cast_Range_Upper>
+  <Cast_Scope>180</Cast_Scope>
+</XSkillData>

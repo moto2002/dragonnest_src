@@ -1,0 +1,83 @@
+--
+--  LuaSystemActivity_xkcb.lua
+--  Created by alexpeng on 2016/06/01 09:10:23
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+--经验加成 专属部落
+
+LuaSystemActivity_jyjc={}
+local this = LuaSystemActivity_jyjc
+
+local Go
+
+function LuaSystemActivity_jyjc.OnTabXkcbClick(index,go)
+	-- body
+	Go = go
+	print("LuaSystemActivity_jyjc click "..go.name.." index: "..index)
+	local  go_p = go.transform:Find("P").gameObject
+	local  go_t = go.transform:Find("T").gameObject
+	local  go_b = go.transform:Find("BtnGo").gameObject
+	local  go_btn_label =  go.transform:Find("BtnGo/T").gameObject
+	local  go_green_t = go.transform:Find("eee/T").gameObject
+	local  go_green_d = go.transform:Find("eee/D").gameObject
+	if not IsNil(go_p) then
+		local txture_p = go_p:GetComponent("UITexture")
+		local label_t = go_t:GetComponent("UILabel")
+		local label_b = go_btn_label:GetComponent("UILabel")
+		local label_green_t = go_green_t:GetComponent("UILabel")
+		local label_green_d = go_green_d:GetComponent("UILabel")
+		if index == 6 then
+			Hotfix.SetTexture(txture_p,"atlas/UI/common/Pic/kfhd_pic_5",false)
+			label_t.text="龙之谷手游不但有你消逝的回忆，还有你的新旅程！\n和自己同一公会的成员组队通关任意深渊或巢穴副本，即可享受强力加成！"
+			label_b.text="前往组队"
+			label_green_t.text="公会组队加成"
+			label_green_d.text="生命值 +10%\n公会荣誉奖励\n公会经验奖励"
+			Hotfix.SetClickCallback(go_b,this.OnExpClick)
+		elseif index == 7 then
+			Hotfix.SetTexture(txture_p,"atlas/UI/common/Pic/kfhd_pic_6",false)
+			label_t.text="龙之谷手游专属部落成立啦！在这里可以分享你的游戏心得、帅气侧脸、通关瞬间\n乐于分享的谷迷们更有机会进驻部落名人堂，让广大谷迷认识更闪耀的你！"
+			label_b.text="进入部落"
+			label_green_t.text="加入条件"
+			label_green_d.text="点击链接打开兴趣部落，即可快速登录，敬请畅游"
+			Hotfix.SetClickCallback(go_b,this.OnTribeClick)
+		end
+	else
+		print("go_p is nil")
+	end
+end
+
+
+
+function  LuaSystemActivity_jyjc.OnExpClick( ... )
+	print("OnExpClick")
+	LuaUIManager.Instance:Destroy("UI/GameSystem/SystemActivityDlg")
+	local open = Hotfix.OpenSys(90)
+	if not open then
+		Hotfix.LuaShowSystemTip("等级不足，组队功能未开启")
+	end
+end
+
+
+function  LuaSystemActivity_jyjc.OnTribeClick( ... )
+	print("OnTribeClick")
+	Application.OpenURL("http://buluo.qq.com/p/barindex.html?bid=318916");
+end
+
+function LuaSystemActivity_jyjc.DrawIcon( ... )
+--	XItemDrawerMgrr.singleton.normalItemDrawer:DrawItem(item, _rewardID[i], _rewardCount[i]);
+end
+
+
+
+function LuaSystemActivity_jyjc.Request(  )
+	
+end
+
+
+
+function LuaSystemActivity_jyjc.ClaimRwd(  )
+	
+end
+
+

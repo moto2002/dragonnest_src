@@ -1,0 +1,24 @@
+--
+--  LuaNotifyProcess.lua
+--  Created by alexpeng on 2016/06/07 07:26:47
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+LuaNotifyProcess={}
+local this = LuaNotifyProcess
+
+require "LuaNotifyRoute.lua"
+
+
+--派发消息
+function LuaNotifyProcess.Process(type,data,length)  
+	--print("process: "..type)
+    LuaNotifyRoute.Route(type,data,length)
+end
+
+
+--获取注册消息ID
+function LuaNotifyProcess.FetchRegistedID()
+	local registeds = {23114,1,38651,1,37452,1,24832,1,4059,1, 63366,1, 41168,1,3009,1, 53586,1,11558,1}
+	return unpack(registeds)
+end

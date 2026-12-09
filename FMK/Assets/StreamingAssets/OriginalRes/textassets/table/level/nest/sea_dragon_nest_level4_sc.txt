@@ -1,0 +1,37 @@
+
+func:notice1
+notice [ffdc00]请在两分钟之内清除所有骨爪以解除boss无敌状态 10
+
+func:notice2
+notice [ffdc00]小心！BOSS释放技能群牛狂奔
+
+func:notice3
+notice [ffdc00]一起摇摆吧，伙计！现在是跳舞时间！
+
+func:notice4
+notice [ffdc00]时间已到，boss发狂了!
+
+func:notice5
+notice [ffdc00]诺巴尔克被激怒了!
+
+func:notice6
+notice [ffdc00]如果仇恨目标距离诺巴尔克太远，诺巴尔克将会被激怒!
+
+func:jiesuan
+notice 5秒以后进入结算界面|4秒以后进入结算界面|3秒以后进入结算界面|2秒以后进入结算界面|1秒以后进入结算界面 2
+
+func:transferWall3
+opendoor TransferWall3 on 142.45|6.7|99.56|2 0|0|0|0
+
+func:killspawn
+killspawn 10
+
+func:aicommand
+aicommand -1 dancetime 43006
+
+func:aicommand1
+aicommand 43010 timeover 43010
+
+func:cutscene
+showcutscene CutScene/Seadragon_Minotauros
+

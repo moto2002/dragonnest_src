@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_shehunguai_jianta_herobattlefield</Name>
+  <ClipName>Animation/Monster_alfredo/Monster_alfredo_attack_jianta</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_alfredo/Monster_alfredo_attack_jianta_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_alfredo/Monster_alfredo_attack_jianta_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_alfredo/Monster_alfredo_attack_jianta_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>2.166667</CoolDown>
+  <Time>2.16666675</Time>
+</XSkillData>

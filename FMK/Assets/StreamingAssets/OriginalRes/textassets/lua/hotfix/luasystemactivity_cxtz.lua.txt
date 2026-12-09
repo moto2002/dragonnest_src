@@ -1,0 +1,150 @@
+--
+--  LuaSystemActivity_cxtz.lua
+--  Created by alexpeng on 2016/06/01 09:10:23
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+--巢穴挑战 水手制服 炎之象征
+
+--XItemDrawerMgr = luanet.import_type('XMainClient.XItemDrawerMgr')
+LuaSystemActivity_cxtz={}
+local this = LuaSystemActivity_cxtz
+require "HotfixGlobal.lua"
+
+--配置信息
+local cxtz_ids={10150,10151,10152,10153,10154,10155,10156}
+local cxtz_cnt={1,1,1,1,1,1,1}
+local shzf_ids={10060,10061,10062,10063,10064,10065,10066}
+local shzf_cnt={1,1,1,1,1,1,1}
+local yzxz_ids={10030,10031,10032,10033,10034,10035,10036}
+local yzxz_cnt={1,1,1,1,1,1,1}
+
+
+
+local Go
+local go_icons={}
+local  go_t
+local  go_b
+local  label_t
+local  btn_label
+local  des_label
+local  til_label
+local  txture_p
+function LuaSystemActivity_cxtz.OnAwake(go)
+	-- body
+	Go = go
+	go_t = go.transform:Find("T").gameObject
+	go_b = go.transform:Find("BtnGo").gameObject
+	label_t = go_t:GetComponent("UILabel")
+	txture_p = go.transform:Find("P").gameObject:GetComponent("UITexture")
+	btn_label = go_b.transform:Find("T").gameObject:GetComponent("UILabel")
+	des_label = go.transform:Find("eee/TT").gameObject:GetComponent("UILabel")
+	til_label = go.transform:Find("eee/T").gameObject:GetComponent("UILabel")
+	for i = 0,6 do
+		go_icons[i] =  go.transform:Find("eee/Item"..tostring(i)).gameObject
+	end
+end
+
+function LuaSystemActivity_cxtz.OnDestroy()
+	for i = 0,6 do
+		go_icons[i].name =  "Item"..tostring(i)
+	end
+end
+
+function LuaSystemActivity_cxtz.OnTabXkcbClick(index,go)
+	Go = go
+	print("CXTZ:"..index)
+	if not IsNil(go) then
+		if index == 5 then
+			for i =0,6 do
+				Hotfix.DrawItemView(go_icons[i],cxtz_ids[i+1],cxtz_cnt[i+1],false)
+				go_icons[i].name = tostring(cxtz_ids[i+1])
+				Hotfix.SetClickCallback(go_icons[i],this.ShowIconTip)
+			end
+			Hotfix.SetClickCallback(go_b,this.OnTeamClick)
+			label_t.text = "狗狗虐我千百遍，我待狗狗如初恋，看看谁才是本次测试狗狗的初恋挑战地狱犬巢穴\n（困难模式），并在当前服务器首个通关即可获得驱魔师时装宝箱（内含七件驱魔师\n时装）"
+			btn_label.text = "前往组队"
+			des_label.text = "（七件套效果： 物理攻击+3%  魔法攻击+3%）"
+			til_label.text = "首通奖励"
+			Hotfix.SetTexture(txture_p,"atlas/UI/common/Pic/kfhd_pic_4",false)
+		elseif index == 8 then
+			for i=0,6 do
+				Hotfix.DrawItemView(go_icons[i],shzf_ids[i+1],shzf_cnt[i+1],false)
+				go_icons[i].name = tostring(shzf_ids[i+1])
+				Hotfix.SetClickCallback(go_icons[i],this.ShowIconTip)
+			end
+			Hotfix.SetClickCallback(go_b,this.OnGoStore)
+			label_t.text = "大力水手要被玩坏了，全民cos大力水手。\n活动期间，谷迷们可在商店购买水手cos服，一秒变身大力水手。"
+			btn_label.text = "前往商店"
+			des_label.text = "（七件套效果： 物理攻击+2%  魔法攻击+2%）"
+			til_label.text = "时装加成"
+			Hotfix.SetTexture(txture_p,"atlas/UI/common/Pic/kfhd_pic_8",false)
+		else
+			for i=0,6 do
+				Hotfix.DrawItemView(go_icons[i],yzxz_ids[i+1],yzxz_cnt[i+1],false)
+				go_icons[i].name = tostring(yzxz_ids[i+1])
+				Hotfix.SetClickCallback(go_icons[i],this.ShowIconTip)
+			end
+			Hotfix.SetClickCallback(go_b,this.OnEgg)
+			label_t.text = "这是一套由熔岩怪的熔岩核心打造的神器，它炙热且坚不可摧，\n只有真正的勇士才能装备，测试期间勇士们在“龙蛋”系统有机会获得“熔岩套装”。"
+			btn_label.text = "去砸龙蛋"
+			des_label.text = "（七件套效果： 物理攻击+3%  魔法攻击+3%）"
+			til_label.text = "时装加成"
+			Hotfix.SetTexture(txture_p,"atlas/UI/common/Pic/kfhd_pic_7",false)
+		end
+	else
+		print("go_p is nil")
+	end
+end
+
+function  LuaSystemActivity_cxtz.OnTeamClick( ... )
+	print("OnTeamClick")
+	LuaUIManager.Instance:Destroy("UI/GameSystem/SystemActivityDlg")
+	local open = Hotfix.OpenSys(520)
+	if not open then
+		Hotfix.LuaShowSystemTip("您的等级不足，巢穴尚未开启")
+	end
+end
+
+
+--前往商店
+function LuaSystemActivity_cxtz.OnGoStore()
+	LuaUIManager.Instance:Destroy("UI/GameSystem/SystemActivityDlg")
+	local open = Hotfix.OpenSys(322)
+	if not open then
+		Hotfix.LuaShowSystemTip("您的等级不足，商店尚未开启")
+	end
+end
+
+
+--炎之象征
+function LuaSystemActivity_cxtz.OnEgg()
+	LuaUIManager.Instance:Destroy("UI/GameSystem/SystemActivityDlg")
+	local open = Hotfix.OpenSys(31)
+	if not open then
+		Hotfix.LuaShowSystemTip("您的等级不足，龙蛋尚未开启")
+	end
+end
+
+
+function  LuaSystemActivity_cxtz.ShowIconTip(go)
+	Hotfix.LuaShowDetailTooltipDialog(tonumber(go.name),go.transform:Find("Icon").gameObject)
+end
+
+function LuaSystemActivity_cxtz.DrawIcon( ... )
+	--XItemDrawerMgrr.singleton.normalItemDrawer:DrawItem(item, _rewardID[i], _rewardCount[i]);
+end
+
+
+
+function LuaSystemActivity_cxtz.Request(  )
+	
+end
+
+
+
+function LuaSystemActivity_cxtz.ClaimRwd(  )
+	
+end
+
+

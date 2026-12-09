@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_deathknight_whirltyphoon_end_herobattlefield</Name>
+  <ClipName>Animation/Monster_deathknight/Monster_deathknight_whirltyphoon_end_herobattlefield</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_deathknight/Monster_deathknight_whirltyphoon_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_deathknight/Monster_deathknight_whirltyphoon_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.50000048</Not_Move_End>
+    <CanCancelAt>2.50000048</CanCancelAt>
+  </Logical>
+  <CoolDown>1.5</CoolDown>
+  <Time>1.5</Time>
+</XSkillData>

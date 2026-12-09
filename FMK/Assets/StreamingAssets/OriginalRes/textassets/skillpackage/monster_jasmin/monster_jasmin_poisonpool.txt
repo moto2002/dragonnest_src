@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_jasmin_poisonpool</Name>
+  <TypeToken>3</TypeToken>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_jasmin_poisonpool_start</Name>
+      <End>3.20000029</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_jasmin_poisonpool_loop</Name>
+      <End>1</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_jasmin_poisonpool_loop_neihuan</Name>
+      <End>1</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>3</Index>
+      <Name>Monster_jasmin_poisonpool_loop_zhonghuan</Name>
+      <End>1</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>4</Index>
+      <Name>Monster_jasmin_poisonpool_end</Name>
+      <End>2.50000024</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>11.7</Not_Move_End>
+    <CanCancelAt>11.7</CanCancelAt>
+  </Logical>
+  <Time>8.7</Time>
+  <Cast_Range_Upper>8</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

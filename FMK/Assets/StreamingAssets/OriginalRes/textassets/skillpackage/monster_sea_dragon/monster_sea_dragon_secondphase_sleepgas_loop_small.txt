@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_sea_dragon_secondphase_sleepgas_loop_small</Name>
+  <ClipName>Animation/Monster_sea_dragon/Monster_sea_dragon_secondphase_sleepgas_loop</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Result>
+    <XResultData>
+      <At>0.6666667</At>
+      <Range>5</Range>
+      <Scope>360</Scope>
+      <Offset_Z>0.8</Offset_Z>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.7</Time_Present_Straight>
+      <Time_Hard_Straight>0.3</Time_Hard_Straight>
+      <Offset>3</Offset>
+      <State>Hit_Roll</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/NPC/xiaobing/Jz_putong</Fx>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Manipulation>
+    <XManipulationData>
+      <End>0.900000036</End>
+      <OffsetZ>0.8</OffsetZ>
+      <Degree>360</Degree>
+      <Radius>10</Radius>
+      <Force>6</Force>
+    </XManipulationData>
+  </Manipulation>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.99999952</Not_Move_End>
+    <CanCancelAt>2.99999952</CanCancelAt>
+  </Logical>
+  <CoolDown>0.9</CoolDown>
+  <Time>0.9</Time>
+</XSkillData>

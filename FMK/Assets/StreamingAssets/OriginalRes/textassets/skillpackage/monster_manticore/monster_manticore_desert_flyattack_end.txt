@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_manticore_desert_flyattack_end</Name>
+  <ClipName>Animation/Monster_manticore/Monster_manticore_fly_heavyattack</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_manticore/Monster_manticore_fly_heavyattack_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_manticore/Monster_manticore_fly_heavyattack_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Monster_manticore/Monster_manticore_fly_heavyattack_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>7.70000029</Not_Move_End>
+    <CanCancelAt>7.70000029</CanCancelAt>
+  </Logical>
+  <CoolDown>7.7</CoolDown>
+  <Time>7.70000029</Time>
+</XSkillData>

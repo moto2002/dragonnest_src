@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Scene_314>
+  <EntryTask F_heartrate="2" I_monsternum1="0" I_monsternum2="0" I_totalnum="0" I_compres="0" I_typeid="0" V_eventpos="0:0:0">
+    <Sequence>
+      <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+      <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="Dead" Shared_ResultName="compres" />
+      <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+      <SetInt Shared_ValueName="" value="0" Shared_StoredResultName="totalnum" />
+      <ConditionMonsterNum Shared_NumName="monsternum1" Shared_NummValue="0" MonsterId="17330" />
+      <ConditionMonsterNum Shared_NumName="monsternum2" Shared_NummValue="0" MonsterId="17331" />
+      <IntOperator type="0" Shared_Int1Name="monsternum1" int1Value="0" Shared_Int2Name="monsternum2" int2Value="0" Shared_StoredResultName="totalnum" />
+      <IntComparison type="2" Shared_Int1Name="totalnum" int1Value="0" Shared_Int2Name="" int2Value="0" />
+      <KillMonster MonsterId="17361" />
+    </Sequence>
+  </EntryTask>
+</Scene_314>

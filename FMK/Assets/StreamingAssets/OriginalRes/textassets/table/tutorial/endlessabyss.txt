@@ -1,0 +1,31 @@
+start tutorial
+
+step 点击日常玩法
+scond nostackui
+scond inlevel 1
+scond MainUI
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel2/SysGridV1/SysAActivity 1 1 0 25
+internaldelay 0.2
+text 点击这里进入日常玩法 -200 0
+
+step 点击日常活动
+scond inlevel 1
+forceclick DailyActivityDlg Bg/Tabs/XSys_Activity/Bg 1
+internaldelay 0.2
+
+step 进入无尽深渊
+scond inlevel 1
+scond activityopen
+scroll Activity 540
+forceclick DailyActivityDlg Bg/ActivityHandler/Bg/ActivityPanel/Item540/JoinBtn 1
+internaldelay 0.2
+text 这里就是无尽深渊的入口 200 0
+
+step 引导
+scond inlevel 1
+empty
+ailin [301b0a]和伙伴一起挑战无尽的深渊，兑换A级装备！[-] -200
+audio Audio/VO/guide/guide24
+internaldelay 0.3
+
+end tutorial

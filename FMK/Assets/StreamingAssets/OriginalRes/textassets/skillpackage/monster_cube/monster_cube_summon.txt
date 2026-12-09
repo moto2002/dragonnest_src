@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_cube_summon</Name>
+  <ClipName>Animation/Monster_cube/Monster_cube_summon</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.433333367</At>
+      <End>-1</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/deathknight_attack_02</Fx>
+      <Follow>false</Follow>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/monster_cube/Monster_cube_summon</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.16666675</Not_Move_End>
+    <CanCancelAt>2.16666675</CanCancelAt>
+  </Logical>
+  <CoolDown>3600</CoolDown>
+  <Time>2.16666675</Time>
+  <Cast_Range_Upper>20</Cast_Range_Upper>
+  <Cast_Scope>180</Cast_Scope>
+</XSkillData>

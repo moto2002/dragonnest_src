@@ -1,0 +1,88 @@
+--
+--  LuaPandoraFrame.lua
+--  Created by alexpeng on 2017/02/09 10:13:13
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+require "HotfixGlobal.lua"
+require "XSpActivity_pb.lua"
+require "HotfixPandoraDocument.lua"
+
+LuaPandoraFrame = {}
+local this = LuaPandoraFrame
+
+local m_Go
+local m_bIsVisible = false
+local m_CurrSysID
+
+--called by MonoBehaviour.Awake
+function LuaPandoraFrame.Awake(go)
+	if(IsNil(m_Go)) then
+		m_Go = go
+	end
+	
+end
+
+function LuaPandoraFrame.Start()
+
+end
+
+function LuaPandoraFrame.OnEnable()
+	print("LuaPandoraFrame.OnEnable")
+	m_bIsVisible = true
+end
+
+
+function LuaPandoraFrame.OnDisable()
+	m_bIsVisible = false
+	print("LuaPandoraFrame.OnDisable")
+end
+
+
+function LuaPandoraFrame.OnDestroy()
+	m_bIsVisible = false
+end
+
+
+function LuaPandoraFrame.OnShow()
+	print("LuaPandoraFrame.OnShow currPandoraTabSysID = "..tostring(currPandoraTabSysID))	
+
+	if currPandoraTabSysID == XSys_PandoraRabbit then		
+
+		Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "PandoraSetPanelParent", "rabbitNotice", m_Go)
+
+		local json = '{"type":"open", "content":"rabbitNotice"}'
+		print("LuaPandoraFrame.OnShow json = "..json)
+
+		Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "PandoraDoJson", json)
+	elseif currPandoraTabSysID == XSys_PandoraSprite then
+
+		Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "PandoraSetPanelParent", "elf", m_Go)
+
+		local json = '{"type":"open", "content":"elf"}'
+		print("LuaPandoraFrame.OnShow json = "..json)
+
+		Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "PandoraDoJson", json)
+	end
+end
+
+function LuaPandoraFrame.OnHide()
+	print("LuaPandoraFrame.OnHide currPandoraTabSysID = "..tostring(currPandoraTabSysID))
+
+	if currPandoraTabSysID == XSys_PandoraRabbit then
+		local json = '{"type":"hide", "content":"rabbitNotice"}'
+		print("LuaPandoraFrame.OnShow json = "..json)
+
+		Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "PandoraDoJson", json)
+	elseif currPandoraTabSysID == XSys_PandoraSprite then
+		local json = '{"type":"hide", "content":"elf"}'
+		print("LuaPandoraFrame.OnShow json = "..json)
+
+		Hotfix.CallSingleMethod("XPandoraSDKDocument", true, false, "PandoraDoJson", json)
+	end
+end
+
+function LuaPandoraFrame.IsVisible()
+	return m_bIsVisible
+end
+

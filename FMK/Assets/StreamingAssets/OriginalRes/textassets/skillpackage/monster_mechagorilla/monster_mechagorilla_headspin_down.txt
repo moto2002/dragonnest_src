@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_mechagorilla_headspin_down</Name>
+  <ClipName>Animation/Monster_mechagorilla/Monster_mechagorilla_headspin_down</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Result>
+    <XResultData>
+      <Sector_Type>false</Sector_Type>
+      <At>4.166667</At>
+      <Range>10</Range>
+      <Scope>6</Scope>
+      <Offset_Z>-4</Offset_Z>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.01</Time_Present_Straight>
+      <Time_Hard_Straight>0.01</Time_Hard_Straight>
+      <Offset>0.01</Offset>
+      <Height>0.01</Height>
+      <State>Hit_Fly</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Gw/Jz_play_red_U</Fx>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>5.0333333</Not_Move_End>
+    <CanCancelAt>5.0333333</CanCancelAt>
+  </Logical>
+  <CoolDown>5</CoolDown>
+  <Time>5</Time>
+</XSkillData>

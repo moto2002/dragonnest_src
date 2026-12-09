@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_rhinoman_weak_start</Name>
+  <ClipName>Animation/Monster_rhinoman/Monster_rhinoman_weak_start</ClipName>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_rhinoman/Monster_rhinoman_weak_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_rhinoman/Monster_rhinoman_weak_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>2</End>
+      <Fx>Effects/FX_Particle/Roles/Lzg_Ty/Ty_pbt</Fx>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2</Not_Move_End>
+    <CanCancelAt>2</CanCancelAt>
+  </Logical>
+  <CoolDown>2</CoolDown>
+  <Time>2</Time>
+</XSkillData>

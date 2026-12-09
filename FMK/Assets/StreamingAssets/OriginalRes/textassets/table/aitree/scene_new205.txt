@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Scene_new205>
+  <EntryTask F_heartrate="0.3" I_compres="0" V_eventpos="0:0:0" I_typeid="0" I_monsternum="0" B_IsInitialized="0" I_eventskillid="0" F_random="0" I_HeartRateCount="0" I_HeartRateMax="13" B_SubTreeBool1="0" B_SubTreeBool2="0">
+    <Selector>
+      <Sequence>
+        <ReceiveAIEvent Deprecate="0" MsgType="1" Shared_MsgStrName="eventcmd" Shared_TypeIdName="typeid" Shared_TypeIdmValue="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" Shared_SkillTemplateIdName="" Shared_SkillTemplateIdmValue="0" Shared_SkillIdName="" Shared_SkillIdmValue="0" Shared_FloatArgName="" Shared_FloatArgmValue="0" />
+        <CompareTo Shared_FirstStringName="eventcmd" Shared_SecondStringName="" secondString="earthquerk" Shared_ResultName="compres" />
+        <IntComparison type="2" Shared_Int1Name="compres" int1Value="0" Shared_Int2Name="" int2Value="0" />
+        <CallScript FuncName="bossturnchapter" DelayTime="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="51412" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="16" DelayTime="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="135:12.02:142.17" Pos2="140:12.02:138.6" Pos3="135:12.02:142.17" Pos4="140:12.02:138.6" FinalPos="147:12.02:141" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="51413" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="16" DelayTime="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="141.7:12.02:147.32" Pos2="149.2:12.02:150.2" Pos3="148:12.02:156.8" Pos4="149.2:12.02:150.2" FinalPos="148:12.02:156.8" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="51414" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="16" DelayTime="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="139.5:12.02:163" Pos2="142.4:12.02:159" Pos3="129:12.02:153.8" Pos4="142.4:12.02:159" FinalPos="134.76:12.02:149.5" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="51415" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="16" DelayTime="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="130.8:12.02:147" Pos2="136:12.02:152" Pos3="142:12.02:153.4" Pos4="153.3:12.02:152.5" FinalPos="148.57:12.02:149.5" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+        <CallMonster Shared_DistName="" Shared_DistmValue="0" Shared_AngleName="" Shared_AnglemValue="0" MonsterId="51420" CopyMonsterId="0" MaxMonsterNum="1" LifeTime="16" DelayTime="0" Shared_PosName="eventpos" Shared_PosmValue="0:0:0" BornType="1" Pos1="142.51:12.02:157.89" Pos2="142.51:12.02:157.89" Pos3="142.51:12.02:157.89" Pos4="142.51:12.02:157.89" FinalPos="142.51:12.02:157.89" ForcePlace="0" DeltaArg="0" HPPercent="0" />
+      </Sequence>
+    </Selector>
+  </EntryTask>
+</Scene_new205>

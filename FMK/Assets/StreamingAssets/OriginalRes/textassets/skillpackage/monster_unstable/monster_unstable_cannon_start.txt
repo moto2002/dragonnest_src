@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_unstable_cannon_start</Name>
+  <ClipName>Animation/Monster_unstable/Monster_unstable_cannon_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_unstable/Monster_unstable_cannon_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_unstable/Monster_unstable_cannon_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.60000014</Not_Move_End>
+    <CanCancelAt>2.60000014</CanCancelAt>
+  </Logical>
+  <CoolDown>2.6</CoolDown>
+  <Time>2.60000014</Time>
+</XSkillData>

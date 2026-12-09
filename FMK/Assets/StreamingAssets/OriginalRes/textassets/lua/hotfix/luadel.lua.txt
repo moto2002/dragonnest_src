@@ -1,0 +1,39 @@
+--
+--  LuaParseLogin.lua
+--  Created by alexpeng on 2016/04/19 11:13:13
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+
+local func1 = function() print('测试委托1'); end
+local func2 = function(gameObj) print('测试委托2:>'..gameObj.name); end    
+local func3 = function() print('测试委托3'); end
+local func4 = function(gameObj) print('测试委托4:>'..gameObj.name); end 
+	
+function decoder(go) 
+	--local ev = go:AddComponent('TestDelegateListener');
+    --ev.onClick = func1;
+	--ev.onEvClick = func2;
+	
+	--local ev2 = go:AddComponent('LuaDelegate01');
+    --ev2.onClick = func3;
+	--ev2.onEvClick = func4;
+	
+	
+	if not IsNil(go) then
+		print(go.name)
+		local cs = go:GetComponent("LuaTestDel")
+		if cs ~= nil then
+			cs.onClick = func1
+			cs.onEvClick = func2
+		else
+			print("cs is nil")
+		end
+	else 
+		print("go is nil")
+	end
+end
+
+
+
+

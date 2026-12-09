@@ -1,0 +1,100 @@
+
+func:notice1
+notice 破坏4个守护水晶，打开巢穴中心大门！
+
+func:notice2
+notice 守护一号水晶的铁甲哥布林卫兵出现了！
+
+func:notice7
+notice 必须消灭守护卫兵，才能打破守护水晶！
+
+func:notice8
+notice 守护水晶的神秘力量消失了!
+
+func:ceshiaddbuff5012
+addbuff 5012 10002 1
+
+func:ceshiaddbuff5016
+addbuff 5016 10002 1
+
+func:ceshiaddbuff5014
+addbuff 5014 10002 1
+
+func:ceshiaddbuff5015
+addbuff 5015 10002 1
+
+func:ceshiremovebuff5012
+removebuff 5012 10002
+
+func:ceshiremovebuff5016
+removebuff 5016 10002
+
+func:ceshiremovebuff5014
+removebuff 5014 10002
+
+func:ceshiremovebuff5015
+removebuff 5015 10002
+
+func:killspawn17
+killspawn 17
+
+func:killspawn18
+killspawn 18
+
+func:killspawn19
+killspawn 19
+
+func:killspawn20
+killspawn 20
+
+func:killspawn5
+killspawn 5
+
+func:bosssummon
+notice 死亡召唤者出现了！打破4个守护水晶才能攻击它！
+
+func:bosstalk
+notice “桀！桀！桀！”
+
+func:notice3
+notice 守护二号水晶的铁甲兽人出现了！
+
+func:notice4
+notice 守护三号水晶的钢铁守卫者出现了！
+
+func:notice5
+notice 守护4号水晶的食人魔勇士出现！
+
+func:notice6
+notice 死亡召唤者逃跑了！快！追上它！
+
+func:bosstalk1
+notice “桀！桀！桀！你们居然真敢过来！”
+
+func:broocutscene
+showcutscene CutScene/Nest_1_1_Start 66.96 5.218 119.89 -130
+
+func:transferWall
+opendoor TransferWall on
+
+func:Effects
+opendoor Effects on
+
+func:transferWallbroo
+opendoor TransferWall_tow on
+
+func:ogrecutscene
+showcutscene CutScene/Nest_1_1_Start 41.30173 3.981344 39.55258 180
+
+func:transferWallcerberos
+opendoor TransferWall_three on
+
+func:notice10
+notice 去挑战地狱犬吧！！
+
+func:cerberoscutscene
+showcutscene CutScene/Nest_2_5_Start 165.755 0.02 42.14045 180
+
+
+
+

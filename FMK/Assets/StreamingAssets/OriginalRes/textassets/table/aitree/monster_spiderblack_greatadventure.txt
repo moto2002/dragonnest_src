@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Monster_spiderblack_greatadventure>
+  <EntryTask T_target="" F_heartrate="0.7" V_movedir="0:0:0" V_movedest="0:0:0" F_movespeed="0" V_bornpos="0:0:0" F_target_distance="0" F_min_keep_range="0" F_attack_range="0" F_random="0" B_IsInitialized="0" F_normal_attack_prob="0" I_type="0" F_StandProb="0.15" F_LeftProb="0.1" F_RightProb="0.1" F_ForwardProb="0" F_BackProb="0" F_AttackProb="0" F_SkillProb="0" F_KeepDistanceProb="0" F_ExpProb="0" F_TotalProb="0" F_CurrentProb="0" F_AverageAttackRange="0" F_KeepDistance="2.5" I_HeartRateCount="0" I_HeartRateMax="5" F_HeartRateMaxFloat="5" F_ratioidle="0" F_ratioleft="0" F_ratioright="0" F_ratioskill="0" F_ratiodistance="0" F_ratioexp="0">
+    <Sequence>
+      <FindTargetByDistance Shared_DistanceName="" Shared_DistancemValue="100" FilterImmortal="0" />
+      <DoSelectNearest />
+      <RandomFloat Shared_MinName="" minValue="0" Shared_MaxName="" maxValue="6" inclusive="0" Shared_StoredResultName="random" />
+      <Selector>
+        <ReturnFailure>
+          <AddBuff Shared_MonsterIdName="" Shared_MonsterIdmValue="0" Shared_BuffIdName="" Shared_BuffIdmValue="50078" Shared_BuffId2Name="" Shared_BuffId2mValue="0" Shared_AddBuffTargetName="" Shared_AddBuffTargetmValue="1" Shared_AddBuffWayName="" Shared_AddBuffWaymValue="0" Shared_PlayerProfIdName="" Shared_PlayerProfIdmValue="0" />
+        </ReturnFailure>
+        <Sequence>
+          <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="1" />
+          <FilterSkill Shared_TargetName="target" UseMP="0" UseName="1" UseHP="0" UseCoolDown="1" UseAttackField="0" UseCombo="0" UseInstall="0" SkillType="0" SkillName="Monster_spider_attack_trap_wind_greatadventure100" DetectAllPlayInAttackField="0" MaxSkillNum="0" />
+          <DoSelectSkillInOrder />
+          <DoCastSkill Shared_TargetName="target" />
+        </Sequence>
+        <Sequence>
+          <FloatComparison type="5" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="1" />
+          <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="2" />
+          <FilterSkill Shared_TargetName="target" UseMP="0" UseName="1" UseHP="0" UseCoolDown="1" UseAttackField="0" UseCombo="0" UseInstall="0" SkillType="0" SkillName="Monster_spider_attack_trap_wind_greatadventure010" DetectAllPlayInAttackField="0" MaxSkillNum="0" />
+          <DoSelectSkillInOrder />
+          <DoCastSkill Shared_TargetName="target" />
+        </Sequence>
+        <Sequence>
+          <FloatComparison type="5" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="2" />
+          <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="3" />
+          <FilterSkill Shared_TargetName="target" UseMP="0" UseName="1" UseHP="0" UseCoolDown="1" UseAttackField="0" UseCombo="0" UseInstall="0" SkillType="0" SkillName="Monster_spider_attack_trap_wind_greatadventure001" DetectAllPlayInAttackField="0" MaxSkillNum="0" />
+          <DoSelectSkillInOrder />
+          <DoCastSkill Shared_TargetName="target" />
+        </Sequence>
+        <Sequence>
+          <FloatComparison type="5" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="3" />
+          <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="4" />
+          <FilterSkill Shared_TargetName="target" UseMP="0" UseName="1" UseHP="0" UseCoolDown="1" UseAttackField="0" UseCombo="0" UseInstall="0" SkillType="0" SkillName="Monster_spider_attack_trap_wind_greatadventure110" DetectAllPlayInAttackField="0" MaxSkillNum="0" />
+          <DoSelectSkillInOrder />
+          <DoCastSkill Shared_TargetName="target" />
+        </Sequence>
+        <Sequence>
+          <FloatComparison type="5" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="4" />
+          <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="5" />
+          <FilterSkill Shared_TargetName="target" UseMP="0" UseName="1" UseHP="0" UseCoolDown="1" UseAttackField="0" UseCombo="0" UseInstall="0" SkillType="0" SkillName="Monster_spider_attack_trap_wind_greatadventure101" DetectAllPlayInAttackField="0" MaxSkillNum="0" />
+          <DoSelectSkillInOrder />
+          <DoCastSkill Shared_TargetName="target" />
+        </Sequence>
+        <Sequence>
+          <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="6" />
+          <FloatComparison type="1" Shared_Float1Name="random" float1Value="0" Shared_Float2Name="" float2Value="6" />
+          <FilterSkill Shared_TargetName="target" UseMP="0" UseName="1" UseHP="0" UseCoolDown="1" UseAttackField="0" UseCombo="0" UseInstall="0" SkillType="0" SkillName="Monster_spider_attack_trap_wind_greatadventure011" DetectAllPlayInAttackField="0" MaxSkillNum="0" />
+          <DoSelectSkillInOrder />
+          <DoCastSkill Shared_TargetName="target" />
+        </Sequence>
+      </Selector>
+    </Sequence>
+  </EntryTask>
+</Monster_spiderblack_greatadventure>

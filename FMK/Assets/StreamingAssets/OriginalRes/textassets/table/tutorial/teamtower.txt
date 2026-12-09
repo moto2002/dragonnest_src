@@ -1,0 +1,31 @@
+start tutorial
+
+step 点击日常玩法
+scond nostackui
+scond inlevel 1
+scond MainUI
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel2/SysGridV1/SysAActivity 1 1 0 25
+internaldelay 0.2
+text 点击这里进入日常玩法 -200 0
+
+step 点击日常活动
+scond inlevel 1
+forceclick DailyActivityDlg Bg/Tabs/XSys_Activity/Bg 1
+internaldelay 0.2
+
+step 进入黑暗神殿
+scond inlevel 1
+scond activityopen
+scroll Activity 530
+forceclick DailyActivityDlg Bg/ActivityHandler/Bg/ActivityPanel/Item530/JoinBtn 1
+internaldelay 0.2
+text 这里就是黑暗神殿的入口 -200 0
+
+step 引导
+scond inlevel 1
+empty
+ailin [301b0a]黑暗神殿层数越高奖励也就越丰厚哦，看看你的操作极限在哪里吧[-] -200
+audio Audio/VO/guide/guide15
+internaldelay 0.3
+
+end tutorial

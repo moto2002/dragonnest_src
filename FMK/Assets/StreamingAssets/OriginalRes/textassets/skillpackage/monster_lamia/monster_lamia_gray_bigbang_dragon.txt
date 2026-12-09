@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_lamia_gray_bigbang_dragon</Name>
+  <TypeToken>3</TypeToken>
+  <NeedTarget>false</NeedTarget>
+  <Combined>
+    <XCombinedData>
+      <Name>Monster_lamia_gray_bigbang_start</Name>
+      <End>1.50000012</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>1</Index>
+      <Name>Monster_lamia_gray_bigbang_loop</Name>
+      <End>7.5</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+    <XCombinedData>
+      <Index>2</Index>
+      <Name>Monster_lamia_gray_bigbang_end</Name>
+      <End>1.16666675</End>
+      <Override_Presentation>true</Override_Presentation>
+    </XCombinedData>
+  </Combined>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>10.167</Not_Move_End>
+    <CanCancelAt>10.167</CanCancelAt>
+  </Logical>
+  <Time>10.167</Time>
+</XSkillData>

@@ -1,0 +1,21 @@
+
+func:door
+opendoor TransferWall on
+
+func:opendoor
+opendoor Blockwall
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow_bigguy 108.94 8.01 86.32999 0 57201
+
+
+
+info:Blockwall 143.56|16.22975|161.3354|90.00001 on 50 41.22975 0.1
+
+func:talk
+talkr 72 [ffebad]又是你啊，是准备拜倒在我的美丽之下了吗，啊哈哈哈哈！
+talkl [player] [ffebad]额，真是好自恋啊。卡拉翰，你来这里是要做什么？
+talkr 72 [ffebad]小家伙，与其问这个，你难道不更想知道那个叫做察提的小姑娘和她的族人的消息吗？
+talkl [player] [ffebad]你知道察提族人的消息么？他们在哪里？
+talkr 72 [ffebad]古代图书馆西边那里有很多痕迹哦，那个小姑娘已经去找了。如果你想去的话，要留心，那里的危险和我的魅力一样致命哦！哈哈哈哈
+stoptalk

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_academic_attack_penshe_start</Name>
+  <ClipName>Animation/Player_academic/Player_academic_penshe_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_academic/Player_academic_penshe_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_academic/Player_academic_penshe_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.333333343</At>
+      <End>1.33333337</End>
+      <Fx>Effects/High_Resources/Prefabs/Academic/Player_academic_attack_penshe_Clip02</Fx>
+      <Destroy_Delay>0.5</Destroy_Delay>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>1.33333337</Time>
+</XSkillData>

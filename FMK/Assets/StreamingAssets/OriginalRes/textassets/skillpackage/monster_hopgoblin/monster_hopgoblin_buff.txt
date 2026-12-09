@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_hopgoblin_buff</Name>
+  <ClipName>Animation/Monster_hopgoblin/Monster_hopgoblin_buff</ClipName>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <End>0.866666734</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_hopgoblin_buff_Clip01</Fx>
+      <Bone>Point001_hopgoblin</Bone>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <At>1</At>
+      <End>2.13333344</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_hopgoblin_buff_Clip02</Fx>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_hopgoblin/Monster_hopgoblin_buff</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanCancelAt>2.13333344</CanCancelAt>
+    <Exstring>zhaohuan</Exstring>
+    <Exstring_At>1.2</Exstring_At>
+  </Logical>
+  <CoolDown>2.133333</CoolDown>
+  <Time>2.13333344</Time>
+</XSkillData>

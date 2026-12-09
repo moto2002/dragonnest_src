@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_dragonsycophant_puni_chainattack_nest</Name>
+  <ClipName>Animation/Monster_dragonsycophant_puni/Monster_dragonsycophant_puni_chainattack</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Result>
+    <XResultData>
+      <At>2.0333333</At>
+      <Range>30</Range>
+      <Scope>360</Scope>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_dragonsycophant_puni/Monster_dragonsycophant_puni_chainattack_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_dragonsycophant_puni/Monster_dragonsycophant_puni_chainattack_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Hit>
+    <XHitData>
+      <State>Hit_Free</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/Roles/Lzg_Ty/Ty_Freeze</Fx>
+      <CurveUsing>true</CurveUsing>
+      <FreezeDuration>0.5</FreezeDuration>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>2.86666679</Not_Move_End>
+    <CanCancelAt>2.86666679</CanCancelAt>
+  </Logical>
+  <Time>2.86666679</Time>
+  <Cast_Range_Upper>30</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

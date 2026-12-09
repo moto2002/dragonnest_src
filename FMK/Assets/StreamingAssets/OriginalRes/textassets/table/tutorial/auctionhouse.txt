@@ -1,0 +1,15 @@
+start tutorial
+
+step 开放拍卖行系统
+scond nostackui
+scond inlevel 1
+directsys 22
+econd SysOpened
+
+--step 进入拍卖行界面
+--scond inlevel 1
+--forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel1/SysGridH1/SysHAuction 1
+--internaldelay 0.5
+--text 点击这里进入交易所 -200 0
+
+end tutorial

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_archer_buff_yingyan</Name>
+  <TypeToken>0</TypeToken>
+  <ClipName>Animation/Player_archer/player_archer_buff</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.4666667</At>
+      <End>1.16666675</End>
+      <Fx>Effects/High_Resources/Prefabs/Archer/player_archer_yingnu_Clip02</Fx>
+      <Follow>false</Follow>
+    </XFxData>
+  </Fx>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Player_archer/Player_archer_buff_yingyan</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>1.16666675</Time>
+</XSkillData>

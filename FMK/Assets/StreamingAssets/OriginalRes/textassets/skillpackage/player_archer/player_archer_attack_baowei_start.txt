@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_archer_attack_baowei_start</Name>
+  <ClipName>Animation/Player_archer/Player_archer_attack_siegestance_start</ClipName>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_archer/Player_archer_attack_siegestance_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_archer/Player_archer_attack_siegestance_start_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.86666679</Not_Move_End>
+    <CanCancelAt>1.86666679</CanCancelAt>
+  </Logical>
+  <CoolDown>1.866667</CoolDown>
+  <Time>1.86666679</Time>
+</XSkillData>

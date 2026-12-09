@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_jasmin_buff_herobattlefield</Name>
+  <ClipName>Animation/Monster_jasmin/Monster_jasmin_skyline_herobattlefield</ClipName>
+  <Audio>
+    <XAudioData>
+      <Clip>Audio/Monster_jasmin/Monster_jasmin_buff_herobattlefield</Clip>
+      <Channel>Skill</Channel>
+    </XAudioData>
+  </Audio>
+  <Mob>
+    <XMobUnitData>
+      <At>0.866666734</At>
+      <TemplateID>4908</TemplateID>
+      <Offset_At_Z>2</Offset_At_Z>
+    </XMobUnitData>
+  </Mob>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.733</Not_Move_End>
+    <QTEData>
+      <XQTEData>
+        <QTE>20</QTE>
+        <End>1.733</End>
+      </XQTEData>
+    </QTEData>
+    <CanCancelAt>1.733</CanCancelAt>
+  </Logical>
+  <Time>1.733</Time>
+  <Cast_Range_Upper>15</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

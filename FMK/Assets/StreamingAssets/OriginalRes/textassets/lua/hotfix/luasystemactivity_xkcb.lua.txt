@@ -1,0 +1,269 @@
+--
+--  LuaSystemActivity_xkcb.lua
+--  Created by alexpeng on 2016/06/01 09:10:23
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+
+--炫酷翅膀   站街福利
+LuaSystemActivity_xkcb={}
+local this = LuaSystemActivity_xkcb
+require "LuaNextDayReward_data.lua"
+
+require "XSystemActivity_pb.lua"
+require "LuaOnlineRewardTableTable.lua"
+
+local Go
+local nextday_status
+local online_canclaim
+local online_remain
+
+local label_b
+local go_high 
+local spr_btn
+local go_icon
+local go_icon2
+local label_time
+
+
+function LuaSystemActivity_xkcb.OnAwake(go)
+	label_time  =  go.transform:Find("eee/Time").gameObject:GetComponent("UILabel")
+	go_icon = go.transform:Find("eee/Item").gameObject
+	go_icon2 = go.transform:Find("eee/Item2").gameObject
+	LuaNextDayReward_data.SetXKCB(this)
+end
+
+function LuaSystemActivity_xkcb.OnDestroy()
+	if not IsNil(go_icon) then go_icon.name = "Item" end
+	if not IsNil(go_icon2) then go_icon2.name ="Item2" end
+end
+
+function LuaSystemActivity_xkcb.OnTabXkcbClick(index,go)
+	-- body
+	Go = go
+	local  go_p = go.transform:Find("P").gameObject
+	local  go_t = go.transform:Find("T").gameObject
+	local  go_b = go.transform:Find("BtnGo").gameObject
+	label_b = go_b.transform:Find("T").gameObject:GetComponent("UILabel")
+	go_high = go_b.transform:Find("Highlight").gameObject
+	spr_btn = go_b:GetComponent("UISprite")
+	if not IsNil(go_p) then
+		local txture_p = go_p:GetComponent("UITexture")
+		local label_t = go_t:GetComponent("UILabel")
+		local label_rwd =  go.transform:Find("eee/T").gameObject:GetComponent("UILabel")
+		
+		if index == 2 then
+			Hotfix.SetTexture(txture_p,"atlas/UI/common/Pic/kfhd_pic_2",false)
+			label_t.text="据说杰兰特有特殊的撩妹技巧，都是因为那华丽的翅膀哦！\n在创建角色后连续三天登录同一角色，即可领取A级三件套时装中的[ff0000]杰兰特翅膀[-]\n连续七天登录，更有神奇的[ff0000]杰兰特精灵[-]可以领取哦！"
+			label_rwd.text = "翅膀奖励"
+			label_time.enabled = false
+			Hotfix.SetClickCallback(go_b,this.OnWingClick)
+			--this.ReqTime()
+			this.SafeRefreshWingBtn()
+			this.DrawIcons()
+		elseif index == 3 then
+			Hotfix.SetTexture(txture_p,"atlas/UI/common/Pic/kfhd_pic_3",false)
+			label_t.text="无需任何操作，只需站街即可享受各种福利体验！\n在创建角色后保持登录在线规定的时间即可在线奖励页面领取丰厚奖励"
+			label_rwd.text="在线奖励"
+			label_time.enabled = true
+			Hotfix.SetClickCallback(go_b,this.OnOnLineClick)
+			this.ReqOnlineTime()
+			this.DrawIcons2()
+			this.RefreshOnlineBtn()
+		end
+	else
+		print("go_p is nil")
+	end
+end
+
+--炫酷翅膀
+function  LuaSystemActivity_xkcb.DrawIcons()
+	go_icon2:SetActive(true)
+	Hotfix.DrawItemView(go_icon,9,500,true)
+	Hotfix.DrawItemView(go_icon2,11017,1,true)
+	go_icon.name="9"
+	go_icon2.name="11017"
+	Hotfix.SetClickCallback(go_icon,this.ShowIconTip)
+	Hotfix.SetClickCallback(go_icon2,this.ShowIconTip)
+end
+
+
+function LuaSystemActivity_xkcb.ShowIconTip(go)
+	Hotfix.LuaShowItemTooltipDialog(tonumber(go.name),go)
+end
+
+
+--炫酷翅膀
+function LuaSystemActivity_xkcb.ReqTime()
+	print("send ptc wing")
+	local msg = XSystemActivity_pb.NextDayRewardReport()  
+	local pb_data= msg:SerializeToString()
+	Hotfix.SendLuaPtc(1059,pb_data)
+end
+
+
+--炫酷翅膀
+function LuaSystemActivity_xkcb.GetTime(status,left)
+	print("status "..status.." left: "..left)
+	--nextday_status = status
+	this.RefreshWingBtn(status)
+end
+
+--炫酷翅膀
+function LuaSystemActivity_xkcb.SafeRefreshWingBtn( ... )
+	print("safe status:"..tostring(nextday_status))
+	local loginday,two,five,three,seven=LuaNextDayReward_data.GetInfo()
+	nextday_status=three - 1
+	this.RefreshWingBtn(nextday_status)
+end
+
+--炫酷翅膀
+function LuaSystemActivity_xkcb.RefreshWingBtn(status)
+	print("LuaSystemActivity_xkcb.RefreshWingBtn status"..status)
+	print(IsNil(Go))
+	if IsNil(Go) then return end
+	if nextday_status == 2 then 
+		label_b.text = "已领取"
+		go_high:SetActive(false)
+		spr_btn.spriteName="btn_1"
+		spr_btn.color=Color.black
+	elseif nextday_status == 1 then 
+	 	label_b.text = "领取翅膀"
+	 	go_high:SetActive(true)
+	 	spr_btn.color=Color.white
+	 	spr_btn.spriteName="btn_0"
+	 elseif nextday_status == 0 then
+	 	label_b.text  = "领取翅膀"
+	 	go_high:SetActive(false)
+	 	spr_btn.color=Color.black
+	 	spr_btn.spriteName="btn_1"
+	end
+end
+
+--炫酷翅膀
+function LuaSystemActivity_xkcb.ClaimRwd()
+	local loginday,two,five,three,seven=LuaNextDayReward_data.GetInfo()
+	if three == 2 then
+		LuaNextDayReward_data.Claims()
+	end
+end
+
+--炫酷翅膀
+function  LuaSystemActivity_xkcb.OnWingClaimRes( ... )
+	print("OnWingClaimRes")	
+	nextday_status = 2
+	this.RefreshWingBtn(2)
+end
+
+--炫酷翅膀
+function  LuaSystemActivity_xkcb.OnWingClaimErr( ... )
+	print("OnWingClaimErr")
+end
+
+--炫酷翅膀
+function LuaSystemActivity_xkcb.OnWingClick()
+	print(nextday_status)
+	if nextday_status == 0 then --NEXT_DAY_FETCH
+	  	print("status is 0")
+	  	print("当前不能领取")
+	elseif nextday_status == 1 then --SRS_FETCH
+		print("status is 1")
+		this.ClaimRwd()
+	elseif nextday_status == 2 then
+		print("你已经领取过奖励")
+	end
+end
+
+
+--站街福利
+function LuaSystemActivity_xkcb.RefreshOnlineBtn()
+	print("XSystemActivity_pb.RefreshOnlineBtn finish: "..tostring(online_canclaim))
+	if IsNil(Go) then return end
+	if not online_canclaim then
+		label_b.text = "领取奖励"
+		go_high:SetActive(false)
+		spr_btn.color=Color.black
+		spr_btn.spriteName="btn_1"
+	else
+		label_b.text = "领取奖励"
+		go_high:SetActive(true)
+		spr_btn.spriteName="btn_0"
+		spr_btn.color=Color.white
+	end
+end
+
+
+local timer_seq=0
+--站街福利
+function LuaSystemActivity_xkcb.DrawIcons2()
+	if IsNil(Go) then return end
+	local arrs = ReadOnlineRewardTableTable("Table/OnlineReward")
+	for i = 1, #arrs, 1 do
+		if i == online_index+1 then 
+			local rest =  arrs[i].reward
+			print("id: "..rest[1].." cnt: "..rest[2])
+			Hotfix.DrawItemView(go_icon,rest[1],rest[2],true)
+			go_icon.name=tostring(rest[1])
+			Hotfix.SetClickCallback(go_icon,this.ShowIconTip)
+			if Hotfix.onlineReTime <= 0 then
+				label_time.enabled=false
+			else
+				label_time.enabled=true
+				label_time.text = arrs[i].RewardTip
+			end
+		end
+	end
+	go_icon2:SetActive(false)
+end
+
+
+function  LuaSystemActivity_xkcb.ShowTimer()
+    local second = math.ceil(online_remain)
+	local min =  math.ceil(second / 60)
+	local int_sec = second % 60
+	local time = min..":"..sec
+	label_time.text = time
+	online_remain = online_remain - 1
+end
+
+
+--站街福利
+function LuaSystemActivity_xkcb.ReqOnlineTime()
+	print("send ptc online")
+	local msg = XSystemActivity_pb.OnlineRewardReport()  
+	local pb_data= msg:SerializeToString()
+	Hotfix.SendLuaPtc(36178,pb_data)
+end
+
+
+--站街福利 
+function LuaSystemActivity_xkcb.GetTOnlineTime(index,canclaim)
+	print("online index "..index.." finish: "..tostring(canclaim))
+	print("online time: "..Hotfix.onlineReTime)
+	online_index = index
+	online_canclaim = canclaim
+	this.DrawIcons2()
+	this.RefreshOnlineBtn()
+end
+
+--站街福利 status is a array  arg index 
+function LuaSystemActivity_xkcb.OnOnLineClick(index)
+	if not online_canclaim then return end
+	local msg = XSystemActivity_pb.GetOnlineRewardArg()
+	msg.index = online_index
+	local pb_data = msg:SerializeToString()  
+    TestProtol.data = pb_data
+	if TestProtol.data ~= nil then
+		Hotfix.SendLuaRPC(21137, TestProtol.data, this.OnOnLineRes, this.OnOnLineErr)
+	end
+end
+
+--站街福利 
+function LuaSystemActivity_xkcb.OnOnLineRes( ... )
+	print("LuaSystemActivity_xkcb.OnOnLineRes")
+	this.ReqOnlineTime()
+end
+
+function LuaSystemActivity_xkcb.OnOnLineErr( ... )
+	print("LuaSystemActivity_xkcb.OnOnLineErr")
+end

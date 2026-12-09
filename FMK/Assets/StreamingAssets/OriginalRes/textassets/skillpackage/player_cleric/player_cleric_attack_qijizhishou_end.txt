@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_cleric_attack_qijizhishou_end</Name>
+  <ClipName>Animation/Player_cleric/Player_cleric_attack_relicofnemesis_end</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_cleric/Player_cleric_attack_relicofnemesis_end_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_cleric/Player_cleric_attack_relicofnemesis_end_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.83333337</Not_Move_End>
+    <CanCancelAt>1.83333337</CanCancelAt>
+  </Logical>
+  <CoolDown>1.833333</CoolDown>
+  <Time>1.83333337</Time>
+</XSkillData>

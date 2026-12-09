@@ -1,0 +1,201 @@
+--
+--  LuaBfLevelRewardHandler.lua
+--  Created by alexpeng on 2016/06/11 09:40:32
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+--UI相关
+require "LuaBackflowDocument.lua"
+
+--回流活动回归礼包ui(handler)
+LuaBfLevelRewardHandler={}
+local this = LuaBfLevelRewardHandler
+
+local m_bIsVisible = false
+
+local m_rewardPool --大
+local m_itemPool	--小
+local m_scrollView 
+--called by MonoBehaviour.Awake
+function LuaBfLevelRewardHandler.Awake(go)
+	--print("Awake")
+
+	m_scrollView = go.transform:Find("ScrollView"):GetComponent("UIScrollView")
+
+	local tra = go.transform:Find("ScrollView/RewardTpl")
+	m_rewardPool = Hotfix.SetupPool(tra.parent.gameObject, tra.gameObject, 5)
+
+	tra = go.transform:Find("ItemTpl")
+	m_itemPool = Hotfix.SetupPool(tra.parent.gameObject, tra.gameObject, 4)
+
+	LuaBackflowDocument.SetLevelRewardDlg(this)
+end
+
+function LuaBfLevelRewardHandler.Start()
+	--print("Start")
+end
+
+
+function LuaBfLevelRewardHandler.OnEnable()
+	--print("LuaBfLevelRewardHandler.OnEnable")
+	m_bIsVisible = true
+	this.FillContent()
+end
+
+
+function LuaBfLevelRewardHandler.OnDisable()
+	--print("LuaBfLevelRewardHandler.OnDisable")
+	m_bIsVisible = false
+
+	if not IsNil(m_rewardPool) then
+		m_rewardPool:FakeReturnAll()
+	end
+
+	if not IsNil(m_itemPool) then
+		m_itemPool:FakeReturnAll()
+	end
+end
+
+
+function LuaBfLevelRewardHandler.OnDestroy()
+	--print("LuaBfLevelRewardHandler.OnDisable")
+	m_bIsVisible = false
+
+	if not IsNil(m_rewardPool) then
+		m_rewardPool:FakeReturnAll()
+	end
+
+	if not IsNil(m_itemPool) then
+		m_itemPool:FakeReturnAll()
+	end
+end
+
+
+function LuaBfLevelRewardHandler.OnShow()
+	--print("LuaBfLevelRewardHandler.OnShow")
+end
+
+function LuaBfLevelRewardHandler.OnHide()
+	--print("LuaBfLevelRewardHandler.OnHide")
+end
+
+function LuaBfLevelRewardHandler.IsVisible()
+	return m_bIsVisible
+end
+
+function LuaBfLevelRewardHandler.RefreshUi( ... )
+	--print("LuaBfDailyRewardHandler.RefreshUi m_bIsVisible = "..tostring(m_bIsVisible))
+
+	if m_bIsVisible == false then return end
+	this.FillContent()
+end
+
+function LuaBfLevelRewardHandler.FillContent( ... )
+	--print("LuaBfLevelRewardHandler.FillContent")
+
+	m_rewardPool:FakeReturnAll()
+	m_itemPool:FakeReturnAll()
+
+	local levelDatas = LuaBackflowDocument:GetLevelData()
+	if levelDatas == nil then return end
+
+	local go
+	for i=1,#levelDatas,1 do
+		go = m_rewardPool:FetchGameObject()
+		go.name = tostring(i)
+
+		go.transform.localScale = Vector3.one
+		go.transform.localPosition = Vector3(0,-m_rewardPool.TplHeight * (i-1),0)
+		this.FillRewardItem(go,levelDatas[i],i)
+	end
+
+	m_scrollView:ResetPosition()
+end
+
+function LuaBfLevelRewardHandler.FillRewardItem(go,data,index)
+	--print("LuaBfLevelRewardHandler.FillRewardItem  index = "..tostring(index))
+
+	if data == nil then return end
+	local lab = go.transform:Find("LevelLabel"):GetComponent("UILabel")
+	lab.text = tostring(data.num)
+	if data.taskRow ~= nil and data.taskRow.num.Length > 0 then
+		lab.text = tostring(data.taskRow.num[0])
+	end
+
+	local tra = go.transform:Find("Response")
+	local unGetGo = tra:Find("UnGet").gameObject
+	local HadGetGo = tra:Find("HadGet").gameObject
+	local getGo = tra:Find("GetButton").gameObject
+
+	unGetGo:SetActive(false)
+	HadGetGo:SetActive(false)
+	getGo:SetActive(false)
+	if data.state == 0 then
+		unGetGo:SetActive(true)
+	elseif data.state == 1 then
+		getGo:SetActive(true)
+		local btn = getGo:GetComponent("XUIButton")
+		btn.ID = index
+		Hotfix.SetClickCallback(getGo,this.OnClickGetBtn)
+	elseif data.state == 2 then
+		HadGetGo:SetActive(true)
+	end
+
+	tra = go.transform:Find("AwardList")
+	this.FillItem(tra,data)
+end
+
+function LuaBfLevelRewardHandler.FillItem(traParent,data)
+
+	if data == nil or data.backFlowRow == nil then return end
+	--print("FillItem = "..tostring(#data.backFlowRow.Rewards))
+	local go
+	for i=1,#data.backFlowRow.Rewards,2 do
+		go = m_itemPool:FetchGameObject()
+		go.name = tostring(i)
+
+		go.transform.parent = traParent
+		go.transform.localScale = Vector3.one
+		go.transform.localPosition = Vector3(m_itemPool.TplWidth * ((i - 1) / 2), 0, 0)
+
+		local id = data.backFlowRow.Rewards[i]
+		local num = 0 
+		if i+1 <= #data.backFlowRow.Rewards then
+			num = data.backFlowRow.Rewards[i+1]
+		end
+		--local id = Hotfix.ParseSeq(data.backFlowRow.Rewards,i,0) 
+		--local num = Hotfix.ParseSeq(data.backFlowRow.Rewards,i,1)
+		Hotfix.DrawItemView(go, id, num, true)
+
+		local icon = go.transform:Find("Icon"):GetComponent("UISprite")
+		icon.uid = id
+		Hotfix.SetClickCallback(icon.gameObject, this.ShowIconTip)
+	end
+end
+
+function LuaBfLevelRewardHandler.OnClickGetBtn(go)
+	--print("LuaBfLevelRewardHandler.OnClickGetBtn")
+
+	local levelDatas = LuaBackflowDocument:GetLevelData()
+	if levelDatas == nil then return end
+
+	local btn = go:GetComponent("XUIButton")
+	local index = btn.ID
+	if index > #levelDatas or index <= 0 then
+		print("Index "..index.."out of range: "..#levelDatas)
+		return
+	end
+
+	local data = levelDatas[index]
+	if data == nil then
+		print("data is nil")
+		return
+	end
+
+	LuaBackflowDocument:ReqGetActivityReward(data.actid,data.taskid)
+end
+
+function LuaBfLevelRewardHandler.ShowIconTip(go)
+	--print("LuaBfLevelRewardHandler.ShowIconTip")
+	Hotfix.LuaShowItemTooltipDialog(go:GetComponent("UISprite").uid, go)
+end

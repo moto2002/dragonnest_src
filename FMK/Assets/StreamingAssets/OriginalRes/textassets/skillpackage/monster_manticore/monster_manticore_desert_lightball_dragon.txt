@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_manticore_desert_lightball_dragon</Name>
+  <ClipName>Animation/Monster_manticore/Monster_manticore_gravityup</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_manticore/Monster_manticore_rora_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_manticore/Monster_manticore_rora_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>0.6666667</At>
+      <End>8.366667</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_manticore_desert_lightball_dragon_01</Fx>
+      <Follow>false</Follow>
+    </XFxData>
+    <XFxData>
+      <Index>1</Index>
+      <Type>FirerBased</Type>
+      <At>2.33333349</At>
+      <End>8.366667</End>
+      <Fx>Effects/FX_Particle/NPC/Lzg_Boss/Monster_manticore_desert_lightball_dragon_02</Fx>
+      <Bone>Bip01_manticore/Bip01 Pelvis_manticore/Bip01 Spine_manticore/Bip01 Spine1_manticore/Bip01 Spine2_manticore/Bip01 Spine3_manticore/Bip01 Neck_manticore/Bip01 Head_manticore/Bone_Head02_manticore</Bone>
+      <ScaleX>2</ScaleX>
+      <ScaleY>2</ScaleY>
+      <ScaleZ>2</ScaleZ>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>8.366667</Not_Move_End>
+    <CanCancelAt>8.366667</CanCancelAt>
+  </Logical>
+  <Time>8.366667</Time>
+  <Cast_Range_Upper>10</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

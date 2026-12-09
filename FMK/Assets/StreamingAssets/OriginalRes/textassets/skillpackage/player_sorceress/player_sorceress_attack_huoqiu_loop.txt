@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_sorceress_attack_huoqiu_loop</Name>
+  <ClipName>Animation/Player_sorceress/Player_sorceress_attack_disperse_roofing</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_sorceress/Player_sorceress_attack_disperse_roofing_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_sorceress/Player_sorceress_attack_disperse_roofing_side</Curve_Side>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+    <Not_Move_End>1.73199987</Not_Move_End>
+  </Logical>
+  <CoolDown>1.732</CoolDown>
+  <Time>1.732</Time>
+</XSkillData>

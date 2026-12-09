@@ -1,0 +1,24 @@
+start tutorial
+
+step 5
+scond nostackui
+scond taskscenefinished 8
+noforceclick HallDlg _canvas/TaskNaviPanel/HallTaskNaviFrame/Main/TaskFrame/Bg 1.4
+--text  -200 0
+econd TalkingNpc
+
+step 
+scond inlevel 1
+scond accepttask 9
+noforceclick HallDlg _canvas/TaskNaviPanel/HallTaskNaviFrame/Main/TaskFrame/Bg 1.4
+--text  -200 0
+econd TalkingNpc
+
+step 
+scond inlevel 1
+scond finishtask 9
+noforceclick HallDlg _canvas/TaskNaviPanel/HallTaskNaviFrame/Main/TaskFrame/Bg 1.4
+--text  -200 0
+econd TalkingNpc
+
+end tutorial

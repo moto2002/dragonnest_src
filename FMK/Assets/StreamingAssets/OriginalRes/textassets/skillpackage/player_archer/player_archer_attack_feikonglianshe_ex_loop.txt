@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Player_archer_attack_feikonglianshe_ex_loop</Name>
+  <ClipName>Animation/Player_archer/Player_archer_attack_lifttwinshot</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Result>
+    <XResultData>
+      <At>0.5666666</At>
+      <Low_Range>1</Low_Range>
+      <Range>6.5</Range>
+      <Scope>120</Scope>
+      <Offset_Z>-0.54</Offset_Z>
+      <Loop>true</Loop>
+      <Cycle>0.100000009</Cycle>
+      <Loop_Count>6</Loop_Count>
+      <Affect_Direction>AttackDir</Affect_Direction>
+    </XResultData>
+  </Result>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Player_archer/Player_archer_attack_lifttwinshot_forward</Curve_Forward>
+      <Curve_Side>Curve/Player_archer/Player_archer_attack_lifttwinshot_side</Curve_Side>
+      <Using_Up>true</Using_Up>
+      <Curve_Up>Curve/Player_archer/Player_archer_attack_lifttwinshot_h_up</Curve_Up>
+    </XChargeData>
+  </Charge>
+  <Hit>
+    <XHitData>
+      <Time_Present_Straight>0.133</Time_Present_Straight>
+      <Time_Hard_Straight>0.2</Time_Hard_Straight>
+      <Offset>0.001</Offset>
+      <State>Hit_Back</State>
+      <State_Animation>Hit_Back_Front</State_Animation>
+      <Fx>Effects/FX_Particle/NPC/xiaobing/Jz_putong</Fx>
+      <CurveUsing>true</CurveUsing>
+    </XHitData>
+  </Hit>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <CanReplacedby>-1</CanReplacedby>
+  </Logical>
+  <CoolDown>0</CoolDown>
+  <Time>1.60000014</Time>
+</XSkillData>

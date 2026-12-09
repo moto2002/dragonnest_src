@@ -1,0 +1,22 @@
+
+func:door
+opendoor TransferWall on
+
+func:door1
+opendoor TransferWall1 on
+
+func:opendoor
+opendoor Blockwall
+
+func:showcutscene
+showcutscene CutScene/cutscene_generalshow_bigguy 161.36 0 155.64 0 57811
+
+
+info:Blockwall 165.2454|3.298729|75.98572|0 on 20 28.29873 0.1
+
+func:talk
+talkr 70 [ffebad]卡拉翰，你这个佩奥利斯塔的叛徒，有什么脸回来这里？
+talkr 72 [ffebad]哎呀，对我这许久不见的大哥，你这是什么说话的口气啊，卡拉秋。
+talkr 70 [ffebad]你知不知道因为你，妈妈和我承受了怎样的苦楚！？
+talkr 72 [ffebad]这可不是我记忆里温柔的妹妹，算了，反正今天这里隔墙的耳朵多了去了，我就先走了。
+stoptalk

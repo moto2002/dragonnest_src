@@ -1,0 +1,23 @@
+start tutorial
+
+step 
+scond nostackui
+scond inlevel 1
+--ailin [301b0a][7100ff][-][-] -200
+forceclick HallDlg _canvas/MainMenuFrame/MainMenu/Panel2/SysGridV1/SysBArena 1
+internaldelay 0.2
+text 1:1 -200 0
+
+step 
+scond inlevel 1
+forceclick ArenaListDlg Bg/Panel/item4 1.5
+internaldelay 0.2
+text 1:1 200 0
+
+--step 
+--scond inlevel 1
+--forceclick ArenaDlg Bg/Close 1
+--internaldelay 0.3
+--text  -200 0
+
+end tutorial

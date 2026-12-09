@@ -1,0 +1,26 @@
+--
+--  LuaSystemActivity_xkcb.lua
+--  Created by alexpeng on 2016/06/01 09:10:23
+--  Please make sure you file start with "Hotfix" or "Lua"
+--
+
+LuaSystemActivity_hlyf={}
+local this = LuaSystemActivity_hlyf
+
+
+function LuaSystemActivity_hlyf.OnAwake(go)
+	-- body
+	print("LuaSystemActivity_hlyf click "..go.name)
+	local  go_b = go.transform:Find("BtnGo").gameObject
+    Hotfix.SetClickCallback(go_b,this.OnBtnClick)          
+end
+
+
+function LuaSystemActivity_hlyf.OnBtnClick(  )
+	-- body
+	Application.OpenURL("http://buluo.qq.com/p/barindex.html?bid=318916");
+end
+
+
+
+

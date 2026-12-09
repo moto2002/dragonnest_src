@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_queen_spider_swamp_angry_nest</Name>
+  <ClipName>Animation/Monster_queen/Monster_queen_spider_swamp_angry</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <Fx>
+    <XFxData>
+      <Type>FirerBased</Type>
+      <At>2.50000024</At>
+      <End>4.33333349</End>
+      <Fx>Effects/FX_Particle/Roles/Lzg_Ty/Ty_bossrush</Fx>
+      <ScaleX>2.8</ScaleX>
+      <ScaleY>2.8</ScaleY>
+      <ScaleZ>2.8</ScaleZ>
+      <OffsetZ>0.3</OffsetZ>
+      <Follow>false</Follow>
+    </XFxData>
+  </Fx>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>5</Not_Move_End>
+    <CanCancelAt>5</CanCancelAt>
+  </Logical>
+  <Time>5.00000048</Time>
+  <Cast_Range_Upper>40</Cast_Range_Upper>
+  <Cast_Scope>360</Cast_Scope>
+</XSkillData>

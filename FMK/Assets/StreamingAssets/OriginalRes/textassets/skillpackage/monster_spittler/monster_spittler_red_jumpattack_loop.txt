@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_spittler_red_jumpattack_loop</Name>
+  <ClipName>Animation/Monster_spittler/Monster_spittler_red_jumpattack_loop</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <End>4</End>
+      <Offset>20</Offset>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>4</Not_Move_End>
+    <CanCancelAt>4</CanCancelAt>
+  </Logical>
+  <Time>4</Time>
+</XSkillData>

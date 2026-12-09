@@ -1,0 +1,244 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb7d500c6271e1f4caa645cf49610d56, type: 3}
+  m_Name: EnemyFamilies
+  m_EditorClassIdentifier: 
+  Families:
+  - Models:
+    - monster_goblin_green
+    - monster_goblin_blue
+    - monster_goblin_red
+    - monster_goblin_gray
+    - monster_goblin_purple
+    Idle: Monster_goblin_idle
+    Attack: Monster_goblin_attack
+    Hit: Monster_goblin_hit_front_shiver
+    Dead: Monster_goblin_dead
+    Run: Monster_goblin_run
+    Ranged: 0
+    AttackInterval: 1.5
+    AttackRange: 2.5
+    SndAttack: Monster_hopgoblin_attack
+    SndDead: goblin_dead
+    HitLeft: Monster_goblin_hit_left_shiver
+    HitRight: Monster_goblin_hit_right_shiver
+    FlyChain:
+    - Monster_goblin_hit_fly_knockback
+    - Monster_goblin_hit_fly_bounce
+    - Monster_goblin_hit_fly_down
+    - Monster_goblin_hit_fly_getup
+    SndHit: Monster_hopgoblin_behit
+    FxKey: xiaolvpi_attack
+    AttackPoolFxs: []
+    Elite: 0
+    EliteSkill: 
+    HitPrefix: Monster_goblin_hit_
+    RollChain:
+    - Monster_goblin_hit_roll_start
+    - Monster_goblin_hit_roll_mid
+    - Monster_goblin_hit_roll_end
+    AttackPool: []
+    AttackRates: []
+    FamilyKey: goblin
+    DetectRadius: 8
+    LoseRadius: 14
+    MoveSpeed: 1.6
+    MaxConcurrentAttackers: 2
+    BehaviorTree: 
+  - Models:
+    - monster_hopgoblin_green
+    - monster_hopgoblin_black
+    Idle: Monster_hopgoblin_idle
+    Attack: Monster_hopgoblin_attack
+    Hit: Monster_hopgoblin_hit_front_shiver
+    Dead: Monster_hopgoblin_dead
+    Run: Monster_hopgoblin_run
+    Ranged: 0
+    AttackInterval: 1.5
+    AttackRange: 2.5
+    SndAttack: Monster_hopgoblin_attack
+    SndDead: goblin_dead
+    HitLeft: Monster_hopgoblin_hit_left_shiver
+    HitRight: Monster_hopgoblin_hit_right_shiver
+    FlyChain:
+    - Monster_hopgoblin_hit_fly_knockback
+    - Monster_hopgoblin_hit_fly_bounce
+    - Monster_hopgoblin_hit_fly_down
+    - Monster_hopgoblin_hit_fly_getup
+    SndHit: Monster_hopgoblin_behit
+    FxKey: hopgoblin_attack
+    AttackPoolFxs: []
+    Elite: 0
+    EliteSkill: 
+    HitPrefix: Monster_hopgoblin_hit_
+    RollChain: []
+    AttackPool: []
+    AttackRates: []
+    FamilyKey: hopgoblin
+    DetectRadius: 8
+    LoseRadius: 14
+    MoveSpeed: 1.6
+    MaxConcurrentAttackers: 2
+    BehaviorTree: 
+  - Models:
+    - monster_koboldwarrior_green
+    Idle: Monster_koboldwarrior_idle
+    Attack: Monster_koboldwarrior_attack
+    Hit: Monster_koboldwarrior_hit_front_shiver
+    Dead: Monster_koboldwarrior_dead
+    Run: Monster_koboldwarrior_run
+    Ranged: 0
+    AttackInterval: 2.5
+    AttackRange: 2.5
+    SndAttack: monster_koboldwarrior_attack
+    SndDead: goblin_dead
+    HitLeft: Monster_koboldwarrior_hit_left_shiver
+    HitRight: Monster_koboldwarrior_hit_right_shiver
+    FlyChain:
+    - Monster_koboldwarrior_hit_fly_knockback
+    - Monster_koboldwarrior_hit_fly_bounce
+    - Monster_koboldwarrior_hit_fly_down
+    - Monster_koboldwarrior_hit_fly_getup
+    SndHit: Monster_hopgoblin_behit
+    FxKey: koboldwarrior_att
+    AttackPoolFxs:
+    - koboldwarrior_att
+    - koboldwarrior_middleattack
+    - niutou_chongfeng_yanchen
+    Elite: 0
+    EliteSkill: 
+    HitPrefix: Monster_koboldwarrior_hit_
+    RollChain: []
+    AttackPool:
+    - Monster_koboldwarrior_attack
+    - Monster_koboldwarrior_middleattack
+    - Monster_koboldwarrior_rollingattack
+    AttackRates:
+    - 1
+    - 1.5
+    - 2
+    FamilyKey: koboldwarrior
+    DetectRadius: 8
+    LoseRadius: 14
+    MoveSpeed: 1.6
+    MaxConcurrentAttackers: 2
+    BehaviorTree: 
+  - Models:
+    - monster_koboldwarrior_green
+    Idle: Monster_koboldwarrior_idle
+    Attack: Monster_koboldwarrior_attack
+    Hit: Monster_koboldwarrior_hit_front_shiver
+    Dead: Monster_koboldwarrior_dead
+    Run: Monster_koboldwarrior_run
+    Ranged: 0
+    AttackInterval: 3.5
+    AttackRange: 2.5
+    SndAttack: monster_koboldwarrior_attack
+    SndDead: goblin_dead
+    HitLeft: Monster_koboldwarrior_hit_left_shiver
+    HitRight: Monster_koboldwarrior_hit_right_shiver
+    FlyChain:
+    - Monster_koboldwarrior_hit_fly_knockback
+    - Monster_koboldwarrior_hit_fly_bounce
+    - Monster_koboldwarrior_hit_fly_down
+    - Monster_koboldwarrior_hit_fly_getup
+    SndHit: Monster_hopgoblin_behit
+    FxKey: koboldwarrior_att
+    AttackPoolFxs: []
+    Elite: 1
+    EliteSkill: monster_broo_darktouch
+    HitPrefix: Monster_koboldwarrior_hit_
+    RollChain: []
+    AttackPool: []
+    AttackRates: []
+    FamilyKey: koboldwarrior
+    DetectRadius: 8
+    LoseRadius: 14
+    MoveSpeed: 1.6
+    MaxConcurrentAttackers: 2
+    BehaviorTree: 
+  - Models:
+    - monster_orc_green
+    Idle: Monster_orc_idle
+    Attack: Monster_orc_attack
+    Hit: Monster_orc_hit_front_shiver
+    Dead: Monster_orc_dead
+    Run: Monster_orc_run
+    Ranged: 0
+    AttackInterval: 3
+    AttackRange: 2.5
+    SndAttack: orc_shout_a
+    SndDead: orc_dead
+    HitLeft: Monster_orc_hit_left_shiver
+    HitRight: Monster_orc_hit_right_shiver
+    FlyChain:
+    - Monster_orc_hit_fly_knockback
+    - Monster_orc_hit_fly_bounce
+    - Monster_orc_hit_fly_down
+    - Monster_orc_hit_fly_getup
+    SndHit: orc_cryshort_a
+    FxKey: redorc_zhongji_01
+    AttackPoolFxs: []
+    Elite: 0
+    EliteSkill: 
+    HitPrefix: Monster_orc_hit_
+    RollChain: []
+    AttackPool:
+    - Monster_orc_attack
+    - Monster_orc_sideattack
+    - Monster_orc_heavyattack
+    - Monster_orc_dashattack
+    AttackRates:
+    - 1
+    - 1.5
+    - 2
+    - 2.5
+    FamilyKey: orc
+    DetectRadius: 8
+    LoseRadius: 14
+    MoveSpeed: 1.6
+    MaxConcurrentAttackers: 2
+    BehaviorTree: 
+  - Models:
+    - monster_koboldarcher_green
+    Idle: Monster_koboldarcher_idle
+    Attack: Monster_koboldarcher_attack
+    Hit: Monster_koboldarcher_hit_front_shiver
+    Dead: Monster_koboldarcher_dead
+    Run: Monster_koboldarcher_run
+    Ranged: 1
+    AttackInterval: 2.5
+    AttackRange: 7
+    SndAttack: 
+    SndDead: goblin_dead
+    HitLeft: Monster_koboldarcher_hit_left_shiver
+    HitRight: Monster_koboldarcher_hit_right_shiver
+    FlyChain:
+    - Monster_koboldarcher_hit_fly_knockback
+    - Monster_koboldarcher_hit_fly_bounce
+    - Monster_koboldarcher_hit_fly_down
+    - Monster_koboldarcher_hit_fly_getup
+    SndHit: Monster_hopgoblin_behit
+    FxKey: koboldarcher_yellow_att
+    AttackPoolFxs: []
+    Elite: 0
+    EliteSkill: 
+    HitPrefix: Monster_koboldarcher_hit_
+    RollChain: []
+    AttackPool: []
+    AttackRates: []
+    FamilyKey: koboldarcher
+    DetectRadius: 8
+    LoseRadius: 14
+    MoveSpeed: 1.6
+    MaxConcurrentAttackers: 2
+    BehaviorTree: 

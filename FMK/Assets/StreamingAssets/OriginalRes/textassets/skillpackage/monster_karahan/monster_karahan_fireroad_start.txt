@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XSkillData>
+  <Name>Monster_karahan_fireroad_start</Name>
+  <ClipName>Animation/Monster_karahan/Monster_karahan_fireroad_start</ClipName>
+  <NeedTarget>false</NeedTarget>
+  <ForCombinedOnly>true</ForCombinedOnly>
+  <Charge>
+    <XChargeData>
+      <Using_Curve>true</Using_Curve>
+      <Curve_Forward>Curve/Monster_karahan/Monster_karahan_fireroad_start_forward</Curve_Forward>
+      <Curve_Side>Curve/Monster_karahan/Monster_karahan_fireroad_start_side</Curve_Side>
+      <StandOnAtEnd>false</StandOnAtEnd>
+    </XChargeData>
+  </Charge>
+  <Logical>
+    <StrickenMask>Cease</StrickenMask>
+    <Not_Move_End>1.50000012</Not_Move_End>
+    <CanCancelAt>1.50000012</CanCancelAt>
+  </Logical>
+  <Time>1.50000012</Time>
+</XSkillData>
